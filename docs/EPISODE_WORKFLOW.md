@@ -23,6 +23,8 @@
 
 EP11 旧终稿缺固定角色声线；本地已用 `scripts/revise_voice_prompts.py` 从冻结 FINAL 生成 `output/runs/EP11_PRODUCTION_V1/prompts_voice_v1/` 候审版本，附 77 段硬 QC 结果。它没有重新进入 07/08 导演审核与 finalize，因此状态始终是 `UNREVIEWED_DRAFT`，不能拿旧 FINAL 的审核快照为这版准备新付费清单。未来若要用这版生成，先按新版本重新导入、独立审阅并 finalize；再准备清单、做绑定预检，最后才进入批量生成。
 
+EP11 的 77 段原【风格】已写3D机甲动画、关节和SSS，【灯光】已有按场景区分的PBR/光向。候审视觉规格 `episodes/EP11/config/visual_quality.json` 只把材质、参考图身份与特效可读性说得更具体，不改720P，也不声称能靠文字提高模型上限。`scripts/revise_voice_prompts.py --style <视觉规格.json> --out <新版本目录>` 可从冻结 FINAL 同时生成声线与视觉规格候审稿；新稿依然要重新走07/08审核才能用于生成。
+
 节奏清点示例（EP11 场次 3–5 为战斗、2/7 为喜剧；其他剧集按自己的场次标注，不照搬编号）：
 
 ```powershell

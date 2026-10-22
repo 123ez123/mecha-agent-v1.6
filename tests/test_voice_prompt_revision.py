@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-from scripts.revise_voice_prompts import build, canonical_speakers, revise_prompt
+from scripts.revise_voice_prompts import build, canonical_speakers, revise_prompt, revise_style
 from video_generate import audit_manifest
 
 
@@ -20,6 +20,16 @@ def test_voice_note_adds_no_dialogue_and_preserves_original_text():
     assert revised.count('「你好！」') == 1
     assert revised.replace('固定角色声线（文字设定，无声音素材）：\n阿呜：明亮童声。\n'
                            '同一角色跨片段保持以上声线；本句情绪、音量与口型仍按下方剧本台词时间窗。\n', '') == original
+
+
+def test_visual_style_replacement_is_limited_to_style_block():
+    original = '灯光\n夕阳侧光。\n\n风格\n原有3D动画。\n\n输出设置\n720P，16:9，5秒。\n'
+    revised = revise_style(original, '原有3D动画。', '喷漆与金属材质清楚。')
+    assert revised.replace('喷漆与金属材质清楚。', '原有3D动画。') == original
+    with pytest.raises(ValueError, match='differs'):
+        revise_style(original, '不匹配', '新风格')
+    with pytest.raises(ValueError, match='resolution'):
+        revise_style(original, '原有3D动画。', '4K画质')
 
 
 def test_missing_profile_stops_before_writing(tmp_path):

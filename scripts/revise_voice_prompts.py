@@ -1,4 +1,4 @@
-"""Create an unreviewed prompt version with stable text-only character voices.
+"""Create an unreviewed prompt version with stable text-only voices and optional visual style.
 
 This never submits video jobs and never changes a reviewed FINAL snapshot.
 """
@@ -50,7 +50,18 @@ def revise_prompt(prompt, speakers, profiles):
     return prompt[:sound.end()] + note + prompt[sound.end():], names
 
 
-def build(final_path, baseline_path, profiles_path, out_dir):
+def revise_style(prompt, previous, replacement):
+    match = re.search(r'(?m)^风格\s*\n(.*?)(?=\n\n输出设置\s*\n)', prompt, re.S)
+    if not match or prompt.count('\n风格\n') != 1:
+        raise ValueError('Expected exactly one 风格 block before 输出设置')
+    if match.group(1).strip() != previous:
+        raise ValueError('Original visual style differs from the approved replacement target')
+    if not replacement.strip() or '720P' in replacement or '4K' in replacement:
+        raise ValueError('Visual style must be nonempty and must not override output resolution')
+    return prompt[:match.start(1)] + replacement + prompt[match.end(1):]
+
+
+def build(final_path, baseline_path, profiles_path, out_dir, style_path=None):
     final_path, baseline_path, profiles_path, out_dir = map(Path, (final_path, baseline_path, profiles_path, out_dir))
     if out_dir.exists():
         raise FileExistsError(f'Output version already exists: {out_dir}')
@@ -59,6 +70,8 @@ def build(final_path, baseline_path, profiles_path, out_dir):
         raise ValueError('Input must be a reviewed FINAL snapshot')
     dialogue = json.loads(baseline_path.read_text(encoding='utf-8-sig'))['dialogue']
     profiles = json.loads(profiles_path.read_text(encoding='utf-8-sig'))['profiles']
+    style_path = Path(style_path) if style_path else None
+    style = json.loads(style_path.read_text(encoding='utf-8-sig')) if style_path else None
     prepared = []
     for item in final['items']:
         source = item['prompt_text']
@@ -68,6 +81,8 @@ def build(final_path, baseline_path, profiles_path, out_dir):
         start, end = item['lines']
         labels = [d['speaker'] for d in dialogue if start <= d['line_no'] <= end]
         revised, voices = revise_prompt(source, labels, profiles)
+        if style:
+            revised = revise_style(revised, style['previous_style'], style['replacement_style'])
         prepared.append((item['segment_id'], revised, voices))
     out_dir.mkdir(parents=True)
     rows = []
@@ -83,6 +98,10 @@ def build(final_path, baseline_path, profiles_path, out_dir):
               'voice_profiles_sha256': hashlib.sha256(profiles_path.read_bytes()).hexdigest(),
               'segments': len(rows), 'with_dialogue_voice_notes': sum(bool(row['voices']) for row in rows),
               'rows': rows}
+    if style_path:
+        report['visual_quality'] = str(style_path.resolve())
+        report['visual_quality_sha256'] = hashlib.sha256(style_path.read_bytes()).hexdigest()
+        report['visual_style_revised'] = len(rows)
     (out_dir / 'VOICE_REVISION_REPORT.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
     return report
 
@@ -92,10 +111,11 @@ def main():
     parser.add_argument('--final', default=ROOT / 'output/runs/EP11_PRODUCTION_V1/final/FINAL_PROMPTS.json')
     parser.add_argument('--baseline', default=ROOT / 'output/baseline_EP11/DIALOGUE_BASELINE.json')
     parser.add_argument('--profiles', default=ROOT / 'episodes/EP11/config/voice_profiles.json')
+    parser.add_argument('--style', help='Optional reviewed-target visual style JSON; creates a new draft only')
     parser.add_argument('--out', required=True)
     args = parser.parse_args()
-    report = build(args.final, args.baseline, args.profiles, args.out)
-    print(json.dumps({k: report[k] for k in ('status', 'video_generation', 'segments', 'with_dialogue_voice_notes')}, ensure_ascii=False))
+    report = build(args.final, args.baseline, args.profiles, args.out, args.style)
+    print(json.dumps({k: report[k] for k in ('status', 'video_generation', 'segments', 'with_dialogue_voice_notes', 'visual_style_revised') if k in report}, ensure_ascii=False))
 
 
 if __name__ == '__main__':
