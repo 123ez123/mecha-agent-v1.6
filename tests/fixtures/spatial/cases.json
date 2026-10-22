@@ -1,0 +1,113 @@
+{
+ "note": "run A 真实错例（prompts_v1 原文，只读复制）与修正版；修正版必须在严格空间模式下通过完整硬 QC。",
+ "cases": [
+  {
+   "segment_id": 4,
+   "source": "output/runs/A/prompts_v1/S004.txt",
+   "bad": "A_S004_bad.txt",
+   "fixed": "A_S004_fixed.txt",
+   "bad_mode": "legacy",
+   "segment_total": 95,
+   "expected_seconds": 12,
+   "characters": [
+    "阿呜::普通儿童形态",
+    "妈妈::日常形态",
+    "炎狮::迷你人形机甲"
+   ],
+   "dialogue_ids": [
+    "D005",
+    "D006"
+   ],
+   "defect": "CUT2 妈妈“右后方/操作台南端”罗盘矛盾；CUT3 “正面偏右/轴线南侧”与“面朝画面左”“右肩（画面右）”矛盾"
+  },
+  {
+   "segment_id": 6,
+   "source": "output/runs/A/prompts_v1/S006.txt",
+   "bad": "A_S006_bad.txt",
+   "fixed": "A_S006_fixed.txt",
+   "bad_mode": "legacy",
+   "segment_total": 95,
+   "expected_seconds": 8,
+   "characters": [
+    "阿呜::普通儿童形态",
+    "妈妈::日常形态",
+    "炎狮::迷你人形机甲"
+   ],
+   "dialogue_ids": [
+    "D009"
+   ],
+   "defect": "CUT1 从阿呜右后方（东北/轴线北侧）反打却保持两人左右不变（越轴左右未互换）"
+  },
+  {
+   "segment_id": 8,
+   "source": "output/runs/A/prompts_v1/S008.txt",
+   "bad": "A_S008_bad.txt",
+   "fixed": "A_S008_fixed.txt",
+   "bad_mode": "strict",
+   "segment_total": 95,
+   "expected_seconds": 13,
+   "characters": [
+    "阿呜::普通儿童形态",
+    "炎狮::迷你人形机甲"
+   ],
+   "dialogue_ids": [
+    "D012",
+    "D013"
+   ],
+   "defect": "洗手间 CUT2 机位在连线西侧、镜头朝东，北应在画面左，却写阿呜(南)左、炎狮(北)右；原文无可解析的相对方位，bad 样本=原文+忠实于原文的空间坐标/机位坐标声明（严格模式）"
+  },
+  {
+   "segment_id": 10,
+   "source": "output/runs/A/prompts_v1/S010.txt",
+   "bad": "A_S010_bad.txt",
+   "fixed": "A_S010_fixed.txt",
+   "bad_mode": "legacy",
+   "segment_total": 95,
+   "expected_seconds": 15,
+   "characters": [
+    "阿呜::普通儿童形态",
+    "炎狮::迷你人形机甲"
+   ],
+   "dialogue_ids": [
+    "D015",
+    "D016"
+   ],
+   "defect": "CUT1 阿呜左肩后过肩却写阿呜在画面左前景；CUT2 炎狮右后方过肩却写炎狮在画面右前景"
+  },
+  {
+   "segment_id": 12,
+   "source": "output/runs/A/prompts_v1/S012.txt",
+   "bad": "A_S012_bad.txt",
+   "fixed": "A_S012_fixed.txt",
+   "bad_mode": "legacy",
+   "segment_total": 95,
+   "expected_seconds": 9,
+   "characters": [
+    "阿呜::普通儿童形态",
+    "炎狮::迷你人形机甲"
+   ],
+   "dialogue_ids": [
+    "D019"
+   ],
+   "defect": "“炎狮坐着时头顶约到阿呜胸口高度”：25cm 坐姿≈19cm，盘腿阿呜胸口≈31cm，比值0.60"
+  },
+  {
+   "segment_id": 17,
+   "source": "output/runs/A/prompts_v1/S017.txt",
+   "bad": "A_S017_bad.txt",
+   "fixed": "A_S017_fixed.txt",
+   "bad_mode": "legacy",
+   "segment_total": 95,
+   "expected_seconds": 12,
+   "characters": [
+    "阿呜::普通儿童形态",
+    "炎狮::迷你人形机甲"
+   ],
+   "dialogue_ids": [
+    "D025",
+    "D026"
+   ],
+   "defect": "CUT2 阿呜面东，“左肩后方”在北侧，与“连线南侧”和“阿呜在画面左前景”矛盾"
+  }
+ ]
+}

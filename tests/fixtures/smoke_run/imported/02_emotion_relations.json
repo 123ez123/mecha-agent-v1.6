@@ -1,0 +1,90 @@
+{
+  "stage": "02_emotion_relations",
+  "run_id": "smoke",
+  "input_packet_sha256": "21707476f3064f1e11d3c12ef5ec75bfa356e87c70f4a6c644b32031cc4d3c21",
+  "generator": {
+    "who": "Grok Bot 内部 AI 工作者（阶段1工作者，充当导演模型；非程序 API 调用）",
+    "mode": "external_model_import",
+    "generated_at": "2026-10-20T03:07:42+00:00",
+    "seed": null,
+    "temperature": null,
+    "notes": "无可控 seed/temperature；内容由工作者阅读输入包后撰写"
+  },
+  "emotional_arc": [
+    {
+      "scene": 1,
+      "line_start": 6,
+      "line_end": 8,
+      "emotion": "轻松→意外",
+      "intensity": 2,
+      "dramatic_function": "日常铺垫，制造‘闯祸’小危机"
+    },
+    {
+      "scene": 1,
+      "line_start": 9,
+      "line_end": 11,
+      "emotion": "怒气蓄力→恐惧僵住",
+      "intensity": 4,
+      "dramatic_function": "喜剧张力顶点（预期挨骂）"
+    },
+    {
+      "scene": 1,
+      "line_start": 12,
+      "line_end": 14,
+      "emotion": "强忍的温柔+压抑怒气",
+      "intensity": 3,
+      "dramatic_function": "反转笑点并埋下‘妈妈因失忆而小心翼翼’的情感前提"
+    },
+    {
+      "scene": 1,
+      "line_start": 15,
+      "line_end": 17,
+      "emotion": "惊慌",
+      "intensity": 4,
+      "dramatic_function": "引入‘炎狮不能被发现’的喜剧引擎"
+    }
+  ],
+  "relationships": [
+    {
+      "a": "妈妈",
+      "b": "阿呜",
+      "start": "惯常会被骂的母子",
+      "end": "妈妈因心疼失忆的儿子而强忍脾气，阿呜察觉异样",
+      "event_ids": [
+        "E02",
+        "E03"
+      ]
+    },
+    {
+      "a": "阿呜",
+      "b": "炎狮",
+      "start": "炎狮不懂人类规矩",
+      "end": "阿呜开始当炎狮的‘保密监护人’",
+      "event_ids": [
+        "E04"
+      ]
+    }
+  ],
+  "comedy_beats": [
+    {
+      "event_id": "E01",
+      "mechanism": "道具反差：沉甸甸的袋子里只剩瓶底一点酱油",
+      "timing_note": "手一沉后停0.5s再给瓶底特写，让观众先于妈妈看清"
+    },
+    {
+      "event_id": "E02",
+      "mechanism": "预期落空：高举的手停在半空，怒脸硬转笑脸",
+      "timing_note": "手停住后保持约1s静止，眉毛抽动作为笑点标点"
+    },
+    {
+      "event_id": "E03",
+      "mechanism": "情绪外化：剁菜声比平时响一倍",
+      "timing_note": "阿呜自语后切到刀落，三下重刀节奏分明"
+    },
+    {
+      "event_id": "E04",
+      "mechanism": "不合时宜的礼貌：炎狮一本正经打招呼被打断",
+      "timing_note": "‘请多指……’断在半句，阿呜的手在0.3s内抓走"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+本次已完成：全部七场剧本导入、加载原世界观与 V2 Skill、导出 280 个原文单元、运行 15 项单元测试（全通过）。
+未完成：独立 Codex/LLM 模型分析、全剧分段、逐条导演级提示词、RunningHub 视频（本轮禁止付费执行）。
+阻塞原因：本地沙箱中不存在 LLM_API_KEY/LLM_MODEL 和 Codex CLI，会话里的 ChatGPT 不是可由本地 Python 自动调用的 API。
+请在已登录的 Codex 中打开本目录，只发送“给Codex的唯一指令.txt”中的话，Codex 可以使用自身模型完成剩余工作。

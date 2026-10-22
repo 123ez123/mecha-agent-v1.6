@@ -1,0 +1,202 @@
+{
+  "dry_run": true,
+  "settings": {
+    "primary": "jimeng",
+    "fallback": "runninghub",
+    "jimeng_workers": 2,
+    "runninghub_workers": 5,
+    "poll_interval_seconds": 20,
+    "max_wait_seconds": 1800,
+    "max_query_errors": 3
+  },
+  "jobs": [
+    {
+      "id": "S001",
+      "providers": {
+        "runninghub": {
+          "provider": "runninghub",
+          "job": {
+            "id": "S001",
+            "seconds": 5,
+            "ratio": "16:9",
+            "prompt": "5秒固定全身双人镜头。参考图1（红色方头机器人）在画面左侧挥右手一次，参考图2（蓝色圆头机器人）在画面右侧转头看它。保持各自外形与颜色，无对白、无字幕、无背景音乐。",
+            "images": [
+              {
+                "name": "红色方头机器人",
+                "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\api_tests\\runninghub_h3_20261021\\red_robot.png",
+                "sha256": "710b3941cdccfdd3c83a3f6211875312ac789a07e88e0568aeb4a6132931c199"
+              },
+              {
+                "name": "蓝色圆头机器人",
+                "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\api_tests\\runninghub_h3_20261021\\blue_robot.png",
+                "sha256": "78552b3832c02beab08ceb95fb30343c80e7e694ba6bd34b8c3f63fe157bc85b"
+              }
+            ],
+            "duration_source": "prompt"
+          },
+          "bindings": [
+            {
+              "slot": 1,
+              "name": "红色方头机器人",
+              "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\api_tests\\runninghub_h3_20261021\\red_robot.png",
+              "sha256": "710b3941cdccfdd3c83a3f6211875312ac789a07e88e0568aeb4a6132931c199"
+            },
+            {
+              "slot": 2,
+              "name": "蓝色圆头机器人",
+              "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\api_tests\\runninghub_h3_20261021\\blue_robot.png",
+              "sha256": "78552b3832c02beab08ceb95fb30343c80e7e694ba6bd34b8c3f63fe157bc85b"
+            }
+          ],
+          "config": {
+            "app_id": "2085304953094107137",
+            "instance_type": "plus",
+            "resolution": "720p"
+          },
+          "request": {
+            "webappId": "2085304953094107137",
+            "instanceType": "plus",
+            "nodeInfoList": [
+              {
+                "nodeId": "250",
+                "fieldName": "prompt",
+                "fieldValue": "5秒固定全身双人镜头。参考图1（红色方头机器人）在画面左侧挥右手一次，参考图2（蓝色圆头机器人）在画面右侧转头看它。保持各自外形与颜色，无对白、无字幕、无背景音乐。"
+              },
+              {
+                "nodeId": "115",
+                "fieldName": "aspect_ratio",
+                "fieldValue": "16:9 (Widescreen)"
+              },
+              {
+                "nodeId": "225",
+                "fieldName": "select",
+                "fieldValue": "2"
+              },
+              {
+                "nodeId": "205",
+                "fieldName": "select",
+                "fieldValue": "1"
+              },
+              {
+                "nodeId": "247",
+                "fieldName": "audio",
+                "fieldValue": "None"
+              },
+              {
+                "nodeId": "248",
+                "fieldName": "audio",
+                "fieldValue": "None"
+              },
+              {
+                "nodeId": "249",
+                "fieldName": "audio",
+                "fieldValue": "None"
+              },
+              {
+                "nodeId": "231",
+                "fieldName": "image",
+                "fieldValue": "UPLOAD_SLOT_1"
+              },
+              {
+                "nodeId": "232",
+                "fieldName": "image",
+                "fieldValue": "UPLOAD_SLOT_2"
+              },
+              {
+                "nodeId": "233",
+                "fieldName": "image",
+                "fieldValue": "None"
+              },
+              {
+                "nodeId": "234",
+                "fieldName": "image",
+                "fieldValue": "None"
+              },
+              {
+                "nodeId": "235",
+                "fieldName": "image",
+                "fieldValue": "None"
+              },
+              {
+                "nodeId": "236",
+                "fieldName": "image",
+                "fieldValue": "None"
+              },
+              {
+                "nodeId": "237",
+                "fieldName": "image",
+                "fieldValue": "None"
+              },
+              {
+                "nodeId": "238",
+                "fieldName": "image",
+                "fieldValue": "None"
+              },
+              {
+                "nodeId": "239",
+                "fieldName": "image",
+                "fieldValue": "None"
+              }
+            ]
+          }
+        },
+        "jimeng": {
+          "provider": "jimeng",
+          "job": {
+            "id": "S001",
+            "seconds": 5,
+            "ratio": "16:9",
+            "prompt": "5秒固定全身双人镜头。参考图1（红色方头机器人）在画面左侧挥右手一次，参考图2（蓝色圆头机器人）在画面右侧转头看它。保持各自外形与颜色，无对白、无字幕、无背景音乐。",
+            "images": [
+              {
+                "name": "红色方头机器人",
+                "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\api_tests\\runninghub_h3_20261021\\red_robot.png",
+                "sha256": "710b3941cdccfdd3c83a3f6211875312ac789a07e88e0568aeb4a6132931c199"
+              },
+              {
+                "name": "蓝色圆头机器人",
+                "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\api_tests\\runninghub_h3_20261021\\blue_robot.png",
+                "sha256": "78552b3832c02beab08ceb95fb30343c80e7e694ba6bd34b8c3f63fe157bc85b"
+              }
+            ],
+            "duration_source": "prompt"
+          },
+          "bindings": [
+            {
+              "slot": 1,
+              "name": "红色方头机器人",
+              "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\api_tests\\runninghub_h3_20261021\\red_robot.png",
+              "sha256": "710b3941cdccfdd3c83a3f6211875312ac789a07e88e0568aeb4a6132931c199"
+            },
+            {
+              "slot": 2,
+              "name": "蓝色圆头机器人",
+              "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\api_tests\\runninghub_h3_20261021\\blue_robot.png",
+              "sha256": "78552b3832c02beab08ceb95fb30343c80e7e694ba6bd34b8c3f63fe157bc85b"
+            }
+          ],
+          "config": {
+            "executable": ".tools/dreamina/dreamina.exe",
+            "resolution": "720p",
+            "model_version": "seedance2.0mini"
+          },
+          "command": [
+            "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\.tools\\dreamina\\dreamina.exe",
+            "multimodal2video",
+            "--image",
+            "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\api_tests\\runninghub_h3_20261021\\red_robot.png",
+            "--image",
+            "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\api_tests\\runninghub_h3_20261021\\blue_robot.png",
+            "--prompt",
+            "5秒固定全身双人镜头。参考图1（红色方头机器人）在画面左侧挥右手一次，参考图2（蓝色圆头机器人）在画面右侧转头看它。保持各自外形与颜色，无对白、无字幕、无背景音乐。",
+            "--duration=5",
+            "--ratio=16:9",
+            "--video_resolution=720p",
+            "--poll=0",
+            "--model_version=seedance2.0mini"
+          ]
+        }
+      }
+    }
+  ]
+}

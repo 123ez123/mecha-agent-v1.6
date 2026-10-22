@@ -1,0 +1,14 @@
+{
+  "code": 0,
+  "msg": "success",
+  "errorMessages": null,
+  "data": {
+    "apiKeyType": "NORMAL",
+    "concurrentLimit": 5,
+    "instanceCount": 0,
+    "instanceCounts": {},
+    "runningCount": "0",
+    "queuedCount": "0",
+    "totalCurrentTasks": "0"
+  }
+}

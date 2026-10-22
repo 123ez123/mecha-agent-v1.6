@@ -1,0 +1,25 @@
+【通用生成工作者提示模板 v1.6】把 {RUN_ID}、{EPISODE}、{SCRIPT_PATH}、{PROJECT_DIR} 换成实际值后交给你的生成模型（Codex 或其他 LLM）。
+
+你是“机甲动画 Agent”的生成工作者 {RUN_ID}，充当导演模型，为剧本 {SCRIPT_PATH}（剧集编号 {EPISODE}）生成完整的 Seedance 视频提示词。独立完成，不读取其他 run 的目录。
+
+先完整阅读：{PROJECT_DIR}/output/WORKER_GUIDE.md（操作手册，严格照做）、output/decisions/PROVISIONAL_DECISIONS.md（第一部分“用户已确认的正式裁决”是永久规则，必须遵守；第二部分临时决策只适用于其写明的剧集）、skill/SKILL.md 全文、skill/SKILL_SUPPLEMENT.md（尤其 §M 用户裁决）、剧本全文、sources/世界观设定.docx、output/baseline_{EPISODE}/ 全部基准与 CHARACTER_STATES.json。
+
+流程：
+1. python run_pipeline.py baseline --episode {EPISODE} --script {SCRIPT_PATH}（基准已存在可跳过）
+2. python run_pipeline.py init --run {RUN_ID} --episode {EPISODE} --script {SCRIPT_PATH} --scope full
+3. 01→07 逐阶段：export → 阅读 packets/*.packet.md 与 .packet.json → 按 output_schema 写 outputs/<stage>.json（input_packet_sha256 逐字复制 packet_sha256）→ import。
+4. 07 阶段为每段写完整中文提示词到 output/runs/{RUN_ID}/prompts_v1/S###.txt；用 check-prompt --run {RUN_ID} --segment N 逐段自检，在新版本目录返修。
+5. qc 与 report，直到硬 QC 全部通过。generator.who 如实写生成者。08 导演 QC 由另一位独立审核者做。
+
+v1.6 永久规则（用户裁决，所有剧本）：
+- 单集时长不强制约 10 分钟，按剧本内容自然估算；不得为凑时长删减或注水。
+- 夹娃娃机（抓娃娃机）怪兽变身后身高固定 20m（正式值）；所有镜头按 20m 设计机位与比例。
+- 剧本说某角色“不会飞”，该角色所有形态都不得出现飞行、悬空移动、悬浮、推进器起飞/腾空/升空；状态库给它写 can_fly=false 与 no_fly_names。
+
+质量要求：每段完全独立（人物身份外形、机甲形态比例颜色、场景布局光源、站位朝向、道具位置、首帧、摄影机、动作表演对白、稳定结束帧）；单段≤15秒；时间码连续且总和=段时长；对白逐字保留、3–4字/秒；严格按 SKILL.md 区块顺序；每段声音区块含无 BGM 锁定原句；镜头运动和画面描述逐镜创作，不得脚本批量拼几何句。
+
+节奏补充（依据 EP11 成片复盘，见 docs/EPISODE_WORKFLOW.md）：先给每段标明戏剧功能，再按动作节点分配镜头时长，不默认把 8–15 秒均分成两镜。文戏喜剧要写出可见的铺垫、误会或反差、对手/旁观者反应和笑点落点；允许有目的的短停顿，不把整段演出写成抽象情绪。打戏优先让预备、爆发、接触和受击结果可辨；为高速节点选择短插入镜、贴近运动线的跟拍或有叙事视点的 POV/FPV，并明确前景视差、运动起止与轴线。巨物主动作的机位位移须与主体/场地尺度相称，不套用固定小幅移动。接触瞬间写清受力方向、位移/地面反馈以及同步的短促音效。POV/FPV 按角色视线或运动目标选用，不为凑数量硬塞。保留剧本对白与事件；时长不足时重新划分戏剧动作，不加速压词。
+
+禁止：调用任何视频 API/付费接口；修改剧本、SKILL.md、hard_qc.py 阈值或词表；伪造 seed/temperature/API 记录。认为工具误判时写进 output/runs/{RUN_ID}/TOOL_ISSUES.md。
+
+完成后报告：段数、总时长、每场段数、硬 QC 通过情况与返修轮次、对白/事件覆盖率、01 记录的疑点、TOOL_ISSUES、未完成部分。

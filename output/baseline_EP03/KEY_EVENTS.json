@@ -1,0 +1,656 @@
+{
+  "script_sha256": "bdc7f0e6c8e39973c6d6fa7627287c5f7affeab7950a7bd5fcf303c01b385446",
+  "events": [
+    {
+      "id": "E01",
+      "scene": 1,
+      "type": "喜剧",
+      "line_nos": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "summary": "妈妈整理义卖旧玩具，把假装成玩具的迷你炎狮当旧玩具拿起端详",
+      "anchor_term": "狮子机器人",
+      "source": "manual"
+    },
+    {
+      "id": "E02",
+      "scene": 1,
+      "type": "喜剧",
+      "line_nos": [
+        11,
+        12
+      ],
+      "summary": "妈妈在炎狮胸口晶体上贴“5元”价签，炎狮面罩抽动硬忍",
+      "anchor_term": "5元",
+      "source": "manual"
+    },
+    {
+      "id": "E03",
+      "scene": 1,
+      "type": "转折",
+      "line_nos": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "summary": "妈妈抱箱去跳蚤市场；阿呜醒来发现书桌上炎狮那格空了",
+      "anchor_term": "炎狮呢",
+      "source": "manual"
+    },
+    {
+      "id": "E04",
+      "scene": 1,
+      "type": "喜剧",
+      "line_nos": [
+        18,
+        19
+      ],
+      "summary": "阿呜满屋翻找炎狮，衣服扒拉一地",
+      "anchor_term": "捉迷藏",
+      "source": "manual"
+    },
+    {
+      "id": "E05",
+      "scene": 1,
+      "type": "信息",
+      "line_nos": [
+        20,
+        21
+      ],
+      "summary": "义卖清单写着“狮子机器人一个，5元”，阿呜震惊",
+      "anchor_term": "清单",
+      "source": "manual"
+    },
+    {
+      "id": "E06",
+      "scene": 1,
+      "type": "喜剧",
+      "line_nos": [
+        22,
+        23
+      ],
+      "summary": "阿呜撞门框，额头贴小恐龙创可贴冲出门（创可贴为全集贯穿道具）",
+      "anchor_term": "创可贴",
+      "source": "manual"
+    },
+    {
+      "id": "E07",
+      "scene": 2,
+      "type": "信息",
+      "line_nos": [
+        29,
+        30,
+        31
+      ],
+      "summary": "操场跳蚤市场：角落粉色旧抓娃娃机与胖叔；炎狮带价签站摊位最前排，阿呜躲书摊后",
+      "anchor_term": "抓娃娃机",
+      "source": "manual"
+    },
+    {
+      "id": "E08",
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        32,
+        33
+      ],
+      "summary": "炎狮压低声音求救（老奶奶想买他当门挡），阿呜口误“偷”",
+      "anchor_term": "门挡",
+      "source": "manual"
+    },
+    {
+      "id": "E09",
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "summary": "阿呜钻桌布下偷拿炎狮，磕头被妈妈发现，谎称来帮忙",
+      "anchor_term": "桌布",
+      "source": "manual"
+    },
+    {
+      "id": "E10",
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        38,
+        39
+      ],
+      "summary": "妈妈惊喜让阿呜看摊后离开；大彪抢先抓走炎狮",
+      "anchor_term": "胖手",
+      "source": "manual"
+    },
+    {
+      "id": "E11",
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "summary": "大彪要五块买下炎狮；炎狮瞪大彪吓到小智；大彪嘲笑阿呜撞头",
+      "anchor_term": "订",
+      "source": "manual"
+    },
+    {
+      "id": "E12",
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        45
+      ],
+      "summary": "大彪把炎狮举过头顶，阿呜够不着挂在胳膊上像树袋熊",
+      "anchor_term": "树袋熊",
+      "source": "manual"
+    },
+    {
+      "id": "E13",
+      "scene": 2,
+      "type": "信息",
+      "line_nos": [
+        46,
+        47,
+        48
+      ],
+      "summary": "阿呜拿糖换；大彪亮出幸运硬币并说抓娃娃机爪子到顶就松（伏笔）",
+      "anchor_term": "幸运硬币",
+      "source": "manual"
+    },
+    {
+      "id": "E14",
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        49,
+        50,
+        51
+      ],
+      "summary": "小智拿“紫水晶”玻璃弹珠来换，被大彪拆穿（伏笔）",
+      "anchor_term": "弹珠",
+      "source": "manual"
+    },
+    {
+      "id": "E15",
+      "scene": 2,
+      "type": "悬念",
+      "line_nos": [
+        52,
+        53
+      ],
+      "summary": "三人吵闹中炎狮扭头看向抓娃娃机，感应到晶石气息",
+      "anchor_term": "气息",
+      "source": "manual"
+    },
+    {
+      "id": "E16",
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        54,
+        55,
+        56
+      ],
+      "summary": "大彪听见说话声，阿呜抢答在练腹语，炎狮恢复玩具姿势",
+      "anchor_term": "腹语",
+      "source": "manual"
+    },
+    {
+      "id": "E17",
+      "scene": 2,
+      "type": "变形",
+      "line_nos": [
+        57,
+        58
+      ],
+      "summary": "晶石碎片污染抓娃娃机（胖叔一踢触发），变形为四腿三钩爪的抓娃娃怪",
+      "anchor_term": "钩爪",
+      "source": "manual"
+    },
+    {
+      "id": "E18",
+      "scene": 2,
+      "type": "战斗",
+      "line_nos": [
+        59,
+        60,
+        61
+      ],
+      "summary": "抓娃娃怪喊“再来一次”掀翻摊位，市集尖叫，妈妈组织疏散",
+      "anchor_term": "再来一次",
+      "source": "manual"
+    },
+    {
+      "id": "E19",
+      "scene": 2,
+      "type": "战斗",
+      "line_nos": [
+        62,
+        63,
+        64,
+        65
+      ],
+      "summary": "巨爪抓起大彪小智丢进玻璃肚子；炎狮滑落进阿呜怀里",
+      "anchor_term": "玻璃肚子",
+      "source": "manual"
+    },
+    {
+      "id": "E20",
+      "scene": 2,
+      "type": "情感",
+      "line_nos": [
+        66,
+        67,
+        68,
+        69
+      ],
+      "summary": "妈妈边疏散边喊阿呜；阿呜躲到摊位后小声道歉，抬起手环",
+      "anchor_term": "对不起",
+      "source": "manual"
+    },
+    {
+      "id": "E21",
+      "scene": 3,
+      "type": "变形",
+      "line_nos": [
+        75,
+        76
+      ],
+      "summary": "金光中阿呜变身狮牙超人登场：“住手！”",
+      "anchor_term": "住手",
+      "source": "manual"
+    },
+    {
+      "id": "E22",
+      "scene": 3,
+      "type": "战斗",
+      "line_nos": [
+        77
+      ],
+      "summary": "巨爪砸下，狮牙超人侧滚翻躲开，地面砸出大坑",
+      "anchor_term": "侧滚",
+      "source": "manual"
+    },
+    {
+      "id": "E23",
+      "scene": 3,
+      "type": "变形",
+      "line_nos": [
+        78,
+        79,
+        80
+      ],
+      "summary": "光之剑托起炎狮巨大化为机械雄狮，胸口价签也同步变大",
+      "anchor_term": "巨大化",
+      "source": "manual"
+    },
+    {
+      "id": "E24",
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        81,
+        82,
+        83,
+        84
+      ],
+      "summary": "大彪小智吐槽“五块钱的狮子”；炎狮想撕价签，“打完再说”",
+      "anchor_term": "撕掉",
+      "source": "manual"
+    },
+    {
+      "id": "E25",
+      "scene": 3,
+      "type": "变形",
+      "line_nos": [
+        85
+      ],
+      "summary": "狮牙超人被牵引进炎狮驾驶空间",
+      "anchor_term": "驾驶空间",
+      "source": "manual"
+    },
+    {
+      "id": "E26",
+      "scene": 3,
+      "type": "悬念",
+      "line_nos": [
+        86,
+        87
+      ],
+      "summary": "妈妈远远看见大狮子胸口好像贴着自己写的价签",
+      "anchor_term": "价签",
+      "source": "manual"
+    },
+    {
+      "id": "E27",
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "summary": "巨爪抓起炎狮提到最高处后松爪摔落；狮牙超人想起“抓到顶就松爪”",
+      "anchor_term": "松爪",
+      "source": "manual"
+    },
+    {
+      "id": "E28",
+      "scene": 3,
+      "type": "变形",
+      "line_nos": [
+        93,
+        94
+      ],
+      "summary": "炎狮直立变形为炎狮神将人形机甲，价签被胸甲挤皱仍贴着",
+      "anchor_term": "炎狮神将",
+      "source": "manual"
+    },
+    {
+      "id": "E29",
+      "scene": 3,
+      "type": "战斗",
+      "line_nos": [
+        95
+      ],
+      "summary": "炎狮神将攥住总钢索，脚下犁出深沟与抓娃娃怪僵持",
+      "anchor_term": "钢索",
+      "source": "manual"
+    },
+    {
+      "id": "E30",
+      "scene": 3,
+      "type": "转折",
+      "line_nos": [
+        96,
+        97,
+        98,
+        99
+      ],
+      "summary": "屏幕发现投币口；狮牙超人提出“投币就会倒计时”，炎狮信任他的判断",
+      "anchor_term": "投币",
+      "source": "manual"
+    },
+    {
+      "id": "E31",
+      "scene": 3,
+      "type": "战斗",
+      "line_nos": [
+        100
+      ],
+      "summary": "狮牙超人被传送出去，沿机甲手臂与钢索飞奔，扒住玻璃肚子",
+      "anchor_term": "飞奔",
+      "source": "manual"
+    },
+    {
+      "id": "E32",
+      "scene": 3,
+      "type": "情感",
+      "line_nos": [
+        101,
+        102,
+        103,
+        104
+      ],
+      "summary": "大彪舍不得幸运硬币，小智劝说后交出；狮牙超人投币",
+      "anchor_term": "硬币",
+      "source": "manual"
+    },
+    {
+      "id": "E33",
+      "scene": 3,
+      "type": "转折",
+      "line_nos": [
+        105,
+        106
+      ],
+      "summary": "抓娃娃怪进入“游戏开始”倒计时僵住；狮牙超人被接回驾驶空间",
+      "anchor_term": "倒计时",
+      "source": "manual"
+    },
+    {
+      "id": "E34",
+      "scene": 3,
+      "type": "战斗",
+      "line_nos": [
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "summary": "凝出火焰大剑，合力“烈焰斩”砍断总钢索，抓娃娃怪还原为破损抓娃娃机",
+      "anchor_term": "烈焰斩",
+      "source": "manual"
+    },
+    {
+      "id": "E35",
+      "scene": 3,
+      "type": "情感",
+      "line_nos": [
+        112
+      ],
+      "summary": "大彪小智顶着毛绒玩具滚出；狮牙超人落地，炎狮神将持剑立于身后",
+      "anchor_term": "滚了出来",
+      "source": "manual"
+    },
+    {
+      "id": "E36",
+      "scene": 4,
+      "type": "喜剧",
+      "line_nos": [
+        118,
+        119,
+        120
+      ],
+      "summary": "大彪小智眼冒星星要签名（签在眼镜上）",
+      "anchor_term": "签名",
+      "source": "manual"
+    },
+    {
+      "id": "E37",
+      "scene": 4,
+      "type": "信息",
+      "line_nos": [
+        121,
+        122
+      ],
+      "summary": "弹珠滚到狮牙超人脚边；断爪弹出晶石碎片",
+      "anchor_term": "碎片",
+      "source": "manual"
+    },
+    {
+      "id": "E38",
+      "scene": 4,
+      "type": "转折",
+      "line_nos": [
+        123,
+        124
+      ],
+      "summary": "翼刃兽形掠下切换机甲形态挡在碎片前：“你们打怪我收货”",
+      "anchor_term": "收货",
+      "source": "manual"
+    },
+    {
+      "id": "E39",
+      "scene": 4,
+      "type": "战斗",
+      "line_nos": [
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "summary": "炎狮神将护住同学；翼刃突袭划伤其左肩，削掉半张价签只剩“5”",
+      "anchor_term": "划痕",
+      "source": "manual"
+    },
+    {
+      "id": "E40",
+      "scene": 4,
+      "type": "转折",
+      "line_nos": [
+        130,
+        131,
+        132,
+        133
+      ],
+      "summary": "狮牙超人趁乱掉包：拿走碎片、放下弹珠；翼刃抄走弹珠飞走",
+      "anchor_term": "掉包",
+      "source": "manual"
+    },
+    {
+      "id": "E41",
+      "scene": 4,
+      "type": "喜剧",
+      "line_nos": [
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "summary": "炎狮懊恼，狮牙超人亮出碎片；翼刃远处发现是弹珠尖叫，大彪笑得打滚",
+      "anchor_term": "弹——珠",
+      "source": "manual"
+    },
+    {
+      "id": "E42",
+      "scene": 4,
+      "type": "情感",
+      "line_nos": [
+        141,
+        142
+      ],
+      "summary": "小智原谅：能骗到坏蛋，弹珠就是真正的宝贝",
+      "anchor_term": "宝贝",
+      "source": "manual"
+    },
+    {
+      "id": "E43",
+      "scene": 4,
+      "type": "变形",
+      "line_nos": [
+        143
+      ],
+      "summary": "炎狮缩回迷你形态（左肩划痕、半张“5”价签）；阿呜躲到摊位后解除变身",
+      "anchor_term": "解除变身",
+      "source": "manual"
+    },
+    {
+      "id": "E44",
+      "scene": 4,
+      "type": "情感",
+      "line_nos": [
+        144,
+        145,
+        146
+      ],
+      "summary": "妈妈奔来搂住阿呜检查，看到额头创可贴手发抖",
+      "anchor_term": "怎么又是头",
+      "source": "manual"
+    },
+    {
+      "id": "E45",
+      "scene": 4,
+      "type": "悬念",
+      "line_nos": [
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "summary": "妈妈怀疑迷你炎狮的划痕与半张价签，阿呜谎称“同款贴纸”",
+      "anchor_term": "同款",
+      "source": "manual"
+    },
+    {
+      "id": "E46",
+      "scene": 4,
+      "type": "情感",
+      "line_nos": [
+        152,
+        153,
+        154,
+        155,
+        156,
+        157
+      ],
+      "summary": "妈妈要降价三块卖掉，阿呜坚决不卖；妈妈揭下价签：“无价之宝”",
+      "anchor_term": "无价之宝",
+      "source": "manual"
+    },
+    {
+      "id": "E47",
+      "scene": 4,
+      "type": "情感",
+      "line_nos": [
+        159,
+        160,
+        161,
+        162
+      ],
+      "summary": "傍晚房间：阿呜给炎狮左肩划痕贴小恐龙创可贴，“同款”",
+      "anchor_term": "封印符",
+      "source": "manual"
+    },
+    {
+      "id": "E48",
+      "scene": 4,
+      "type": "情感",
+      "line_nos": [
+        163,
+        164,
+        165
+      ],
+      "summary": "炎狮说听到“不卖”时胸口有点热，阿呜脸红打岔",
+      "anchor_term": "发炎",
+      "source": "manual"
+    },
+    {
+      "id": "E49",
+      "scene": 4,
+      "type": "悬念",
+      "line_nos": [
+        166,
+        167,
+        168
+      ],
+      "summary": "手环闪过四个模糊伙伴身影，阿呜心里空空，炎狮悄悄挪近（伏笔）",
+      "anchor_term": "四个",
+      "source": "manual"
+    },
+    {
+      "id": "E50",
+      "scene": 4,
+      "type": "喜剧",
+      "line_nos": [
+        169,
+        170,
+        171,
+        172
+      ],
+      "summary": "妈妈喊吃芹菜炒肉丝，阿呜崩溃，炎狮面罩嘴角上翘",
+      "anchor_term": "芹菜",
+      "source": "manual"
+    }
+  ]
+}

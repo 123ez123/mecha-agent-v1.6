@@ -1,0 +1,69 @@
+{
+  "stage": "07_prompts",
+  "run_id": "smoke",
+  "input_packet_sha256": "2d861cdbac7218963e2d255376f5e5fa07ac02af1570e9808ba3f09b1914f0c6",
+  "generator": {
+    "who": "Grok Bot 内部 AI 工作者（阶段1工作者，充当导演模型；非程序 API 调用）",
+    "mode": "external_model_import",
+    "generated_at": "2026-10-20T03:12:22+00:00",
+    "seed": null,
+    "temperature": null,
+    "notes": "无可控 seed/temperature；内容由工作者阅读输入包后撰写"
+  },
+  "prompts": [
+    {
+      "segment_id": 1,
+      "prompt_file": "prompts_v4/S001.txt",
+      "dialogue_ids": [
+        "D001"
+      ],
+      "characters": [
+        "阿呜::普通儿童形态",
+        "妈妈::日常形态",
+        "炎狮::迷你人形机甲"
+      ],
+      "self_check": "v4 返修（含导演自审空间逻辑修正 S004 CUT1）：按 HARD_QC_REPORT.v1/v2 修正摄影要素、上下文依赖、对白时长、角色展开"
+    },
+    {
+      "segment_id": 2,
+      "prompt_file": "prompts_v4/S002.txt",
+      "dialogue_ids": [
+        "D002",
+        "D003"
+      ],
+      "characters": [
+        "阿呜::普通儿童形态",
+        "妈妈::日常形态",
+        "炎狮::迷你人形机甲"
+      ],
+      "self_check": "v4 返修（含导演自审空间逻辑修正 S004 CUT1）：按 HARD_QC_REPORT.v1/v2 修正摄影要素、上下文依赖、对白时长、角色展开"
+    },
+    {
+      "segment_id": 3,
+      "prompt_file": "prompts_v4/S003.txt",
+      "dialogue_ids": [
+        "D004",
+        "D005"
+      ],
+      "characters": [
+        "阿呜::普通儿童形态",
+        "妈妈::日常形态",
+        "炎狮::迷你人形机甲"
+      ],
+      "self_check": "v4 返修（含导演自审空间逻辑修正 S004 CUT1）：按 HARD_QC_REPORT.v1/v2 修正摄影要素、上下文依赖、对白时长、角色展开"
+    },
+    {
+      "segment_id": 4,
+      "prompt_file": "prompts_v4/S004.txt",
+      "dialogue_ids": [
+        "D006"
+      ],
+      "characters": [
+        "阿呜::普通儿童形态",
+        "妈妈::日常形态",
+        "炎狮::迷你人形机甲"
+      ],
+      "self_check": "v4 返修（含导演自审空间逻辑修正 S004 CUT1）：按 HARD_QC_REPORT.v1/v2 修正摄影要素、上下文依赖、对白时长、角色展开"
+    }
+  ]
+}

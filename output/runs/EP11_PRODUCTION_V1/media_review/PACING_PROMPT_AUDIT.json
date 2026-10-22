@@ -1,0 +1,1320 @@
+{
+  "note": "Prompt-plan inventory only; thresholds are review cues, not pass/fail or proof of video motion.",
+  "groups": {
+    "all": {
+      "segments": 77,
+      "seconds": 738.0,
+      "shots": 134,
+      "seconds_per_shot": 5.51,
+      "pov_segments": 1,
+      "fpv_segments": 0,
+      "flagged_segments": [
+        "S012",
+        "S015",
+        "S016",
+        "S019",
+        "S021",
+        "S022",
+        "S023",
+        "S024",
+        "S025",
+        "S026",
+        "S027",
+        "S028",
+        "S029",
+        "S030",
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S035",
+        "S036",
+        "S037",
+        "S038",
+        "S039",
+        "S040",
+        "S041",
+        "S042",
+        "S043",
+        "S044",
+        "S045",
+        "S046",
+        "S047",
+        "S048",
+        "S049",
+        "S050",
+        "S051",
+        "S052",
+        "S053",
+        "S054",
+        "S055",
+        "S056",
+        "S057",
+        "S058",
+        "S059",
+        "S060",
+        "S061",
+        "S062",
+        "S063",
+        "S064",
+        "S065",
+        "S066",
+        "S067",
+        "S068",
+        "S075",
+        "S076"
+      ]
+    },
+    "action": {
+      "segments": 49,
+      "seconds": 447.0,
+      "shots": 85,
+      "seconds_per_shot": 5.26,
+      "pov_segments": 1,
+      "fpv_segments": 0,
+      "flagged_segments": [
+        "S021",
+        "S022",
+        "S023",
+        "S024",
+        "S025",
+        "S026",
+        "S027",
+        "S028",
+        "S029",
+        "S030",
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S035",
+        "S036",
+        "S037",
+        "S038",
+        "S039",
+        "S040",
+        "S041",
+        "S042",
+        "S043",
+        "S044",
+        "S045",
+        "S046",
+        "S047",
+        "S048",
+        "S049",
+        "S050",
+        "S051",
+        "S052",
+        "S053",
+        "S054",
+        "S055",
+        "S056",
+        "S057",
+        "S058",
+        "S059",
+        "S060",
+        "S061",
+        "S062",
+        "S063",
+        "S064",
+        "S065",
+        "S066",
+        "S067",
+        "S068"
+      ]
+    },
+    "comedy": {
+      "segments": 17,
+      "seconds": 177.0,
+      "shots": 29,
+      "seconds_per_shot": 6.1,
+      "pov_segments": 0,
+      "fpv_segments": 0,
+      "flagged_segments": [
+        "S012",
+        "S015",
+        "S016",
+        "S019",
+        "S075",
+        "S076"
+      ]
+    },
+    "other": {
+      "segments": 11,
+      "seconds": 114.0,
+      "shots": 20,
+      "seconds_per_shot": 5.7,
+      "pov_segments": 0,
+      "fpv_segments": 0,
+      "flagged_segments": []
+    }
+  },
+  "segments": [
+    {
+      "segment": "S001",
+      "scene": 1,
+      "kind": "other",
+      "seconds": 10.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.8,
+        5.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S002",
+      "scene": 1,
+      "kind": "other",
+      "seconds": 6.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        2.9,
+        3.1
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S003",
+      "scene": 1,
+      "kind": "other",
+      "seconds": 15.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        7.2,
+        7.8
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S004",
+      "scene": 1,
+      "kind": "other",
+      "seconds": 9.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.3,
+        4.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S005",
+      "scene": 1,
+      "kind": "other",
+      "seconds": 12.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        5.8,
+        6.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S006",
+      "scene": 1,
+      "kind": "other",
+      "seconds": 15.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        7.2,
+        7.8
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S007",
+      "scene": 1,
+      "kind": "other",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S008",
+      "scene": 1,
+      "kind": "other",
+      "seconds": 13.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        13.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S009",
+      "scene": 1,
+      "kind": "other",
+      "seconds": 6.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        6.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S010",
+      "scene": 2,
+      "kind": "comedy",
+      "seconds": 15.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        7.2,
+        7.8
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S011",
+      "scene": 2,
+      "kind": "comedy",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S012",
+      "scene": 2,
+      "kind": "comedy",
+      "seconds": 10.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        10.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "comedy_single_shot_over_8s"
+      ]
+    },
+    {
+      "segment": "S013",
+      "scene": 2,
+      "kind": "comedy",
+      "seconds": 13.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        6.2,
+        6.8
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S014",
+      "scene": 2,
+      "kind": "comedy",
+      "seconds": 10.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.8,
+        5.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S015",
+      "scene": 2,
+      "kind": "comedy",
+      "seconds": 13.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        13.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "comedy_single_shot_over_8s"
+      ]
+    },
+    {
+      "segment": "S016",
+      "scene": 2,
+      "kind": "comedy",
+      "seconds": 12.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        12.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "comedy_single_shot_over_8s"
+      ]
+    },
+    {
+      "segment": "S017",
+      "scene": 2,
+      "kind": "comedy",
+      "seconds": 11.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        5.3,
+        5.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S018",
+      "scene": 2,
+      "kind": "comedy",
+      "seconds": 6.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        2.9,
+        3.1
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S019",
+      "scene": 2,
+      "kind": "comedy",
+      "seconds": 10.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        10.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "comedy_single_shot_over_8s"
+      ]
+    },
+    {
+      "segment": "S020",
+      "scene": 2,
+      "kind": "comedy",
+      "seconds": 7.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.4,
+        3.6
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S021",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.3,
+        4.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S022",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 13.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        6.2,
+        6.8
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S023",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S024",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.3,
+        4.7
+      ],
+      "pov": true,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S025",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.3,
+        4.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S026",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 15.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        7.2,
+        7.8
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S027",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        9.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S028",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.3,
+        4.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S029",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.3,
+        4.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S030",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 13.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        6.2,
+        6.8
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S031",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 11.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        5.3,
+        5.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S032",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S033",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 10.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        10.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S034",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        9.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S035",
+      "scene": 3,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S036",
+      "scene": 4,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.3,
+        4.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S037",
+      "scene": 4,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        8.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S038",
+      "scene": 4,
+      "kind": "action",
+      "seconds": 10.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.8,
+        5.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S039",
+      "scene": 4,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S040",
+      "scene": 4,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S041",
+      "scene": 4,
+      "kind": "action",
+      "seconds": 13.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        6.2,
+        6.8
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S042",
+      "scene": 4,
+      "kind": "action",
+      "seconds": 7.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        5.0,
+        2.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S043",
+      "scene": 4,
+      "kind": "action",
+      "seconds": 11.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        5.3,
+        5.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S044",
+      "scene": 4,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S045",
+      "scene": 4,
+      "kind": "action",
+      "seconds": 12.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        5.8,
+        6.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S046",
+      "scene": 4,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S047",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 10.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.8,
+        5.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S048",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.3,
+        4.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S049",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S050",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S051",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        8.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S052",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.3,
+        4.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S053",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 7.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        7.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S054",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S055",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S056",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 6.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        6.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S057",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        9.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S058",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 9.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.3,
+        4.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S059",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 12.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        12.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S060",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 11.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        5.3,
+        5.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S061",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 7.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        7.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S062",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 5.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        5.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S063",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 10.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.8,
+        5.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S064",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S065",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S066",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 8.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.8,
+        4.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S067",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 6.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        6.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S068",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 15.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        15.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "action_shot_over_4s"
+      ]
+    },
+    {
+      "segment": "S069",
+      "scene": 5,
+      "kind": "action",
+      "seconds": 7.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.4,
+        3.6
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S070",
+      "scene": 6,
+      "kind": "other",
+      "seconds": 13.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        6.2,
+        6.8
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S071",
+      "scene": 6,
+      "kind": "other",
+      "seconds": 7.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.4,
+        3.6
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S072",
+      "scene": 7,
+      "kind": "comedy",
+      "seconds": 10.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        4.8,
+        5.2
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S073",
+      "scene": 7,
+      "kind": "comedy",
+      "seconds": 7.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        3.4,
+        3.6
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S074",
+      "scene": 7,
+      "kind": "comedy",
+      "seconds": 11.0,
+      "declared_shots": 2,
+      "shot_seconds": [
+        5.3,
+        5.7
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    },
+    {
+      "segment": "S075",
+      "scene": 7,
+      "kind": "comedy",
+      "seconds": 12.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        12.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "comedy_single_shot_over_8s"
+      ]
+    },
+    {
+      "segment": "S076",
+      "scene": 7,
+      "kind": "comedy",
+      "seconds": 14.0,
+      "declared_shots": 1,
+      "shot_seconds": [
+        14.0
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": [
+        "comedy_single_shot_over_8s"
+      ]
+    },
+    {
+      "segment": "S077",
+      "scene": 7,
+      "kind": "comedy",
+      "seconds": 8.0,
+      "declared_shots": 3,
+      "shot_seconds": [
+        2.0,
+        1.5,
+        4.5
+      ],
+      "pov": false,
+      "fpv": false,
+      "review_flags": []
+    }
+  ]
+}

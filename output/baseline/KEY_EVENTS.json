@@ -1,0 +1,770 @@
+{
+  "script_sha256": "e47d62b6ec9c28c97ef0b80f5b4441258894ede721cb0360e74f2b85d9a754c3",
+  "events": [
+    {
+      "id": "E01",
+      "scene": 1,
+      "type": "喜剧",
+      "line_nos": [
+        6,
+        7,
+        8
+      ],
+      "summary": "阿呜拎回酱油，瓶底开裂只剩个底",
+      "anchor_term": "酱油",
+      "source": "manual"
+    },
+    {
+      "id": "E02",
+      "scene": 1,
+      "type": "喜剧",
+      "line_nos": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "summary": "妈妈怒气蓄力举手，想起医生叮嘱硬忍住挤出微笑",
+      "anchor_term": "举起的手",
+      "source": "manual"
+    },
+    {
+      "id": "E03",
+      "scene": 1,
+      "type": "喜剧",
+      "line_nos": [
+        13,
+        14
+      ],
+      "summary": "阿呜疑惑妈妈脾气变好；妈妈剁菜声响一倍",
+      "anchor_term": "剁",
+      "source": "manual"
+    },
+    {
+      "id": "E04",
+      "scene": 1,
+      "type": "喜剧",
+      "line_nos": [
+        15,
+        16,
+        17
+      ],
+      "summary": "炎狮从阿呜肩后探头打招呼，被一把抓住藏到身后",
+      "anchor_term": "肩",
+      "source": "manual"
+    },
+    {
+      "id": "E05",
+      "scene": 1,
+      "type": "喜剧",
+      "line_nos": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "summary": "妈妈端菜问谁来了，阿呜谎称练舞台剧并模仿炎狮语气",
+      "anchor_term": "舞台剧",
+      "source": "manual"
+    },
+    {
+      "id": "E06",
+      "scene": 1,
+      "type": "喜剧",
+      "line_nos": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "summary": "阿呜背着炎狮正面僵硬、螃蟹横移逃进洗手间",
+      "anchor_term": "横",
+      "source": "manual"
+    },
+    {
+      "id": "E07",
+      "scene": 1,
+      "type": "信息",
+      "line_nos": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "summary": "洗手间：阿呜解释不能让爸妈发现炎狮（妈妈因失忆小心翼翼）",
+      "anchor_term": "窗",
+      "source": "manual"
+    },
+    {
+      "id": "E08",
+      "scene": 1,
+      "type": "喜剧",
+      "line_nos": [
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "summary": "妈妈敲门催促，炎狮爬出窗外，头顶冒问号",
+      "anchor_term": "问号",
+      "source": "manual"
+    },
+    {
+      "id": "E09",
+      "scene": 2,
+      "type": "信息",
+      "line_nos": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "summary": "炎狮讲解铠能晶石、被犼污染、碎片散落城市制造晶兽（插入画面）",
+      "anchor_term": "晶石",
+      "source": "manual"
+    },
+    {
+      "id": "E10",
+      "scene": 2,
+      "type": "信息",
+      "line_nos": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "summary": "炎狮挺胸宣告阿呜拥有守护之心，阿呜表情微妙",
+      "anchor_term": "守护之心",
+      "source": "manual"
+    },
+    {
+      "id": "E11",
+      "scene": 2,
+      "type": "转折",
+      "line_nos": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "summary": "提到四位伙伴，阿呜完全不记得，炎狮斟酌改口“暂时不在”（含第一集闪回）",
+      "anchor_term": "四位伙伴",
+      "source": "manual"
+    },
+    {
+      "id": "E12",
+      "scene": 2,
+      "type": "情感",
+      "line_nos": [
+        58,
+        59,
+        60,
+        61
+      ],
+      "summary": "阿呜拍头说失去一年记忆；炎狮心想还不是告诉他的时候",
+      "anchor_term": "记忆",
+      "source": "manual"
+    },
+    {
+      "id": "E13",
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        62,
+        63,
+        64,
+        65
+      ],
+      "summary": "敲门声，阿呜慌乱把炎狮塞进书包推到柜子后",
+      "anchor_term": "书包",
+      "source": "manual"
+    },
+    {
+      "id": "E14",
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "summary": "妈妈送苹果，阿呜喘气谎称作业太累",
+      "anchor_term": "苹果",
+      "source": "manual"
+    },
+    {
+      "id": "E15",
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        71,
+        72,
+        73,
+        74
+      ],
+      "summary": "妈妈回马枪问和谁说话，阿呜称背课文",
+      "anchor_term": "背课文",
+      "source": "manual"
+    },
+    {
+      "id": "E16",
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "summary": "炎狮问是否每次都要藏，阿呜建议扮玩具；屋外传出“什么是玩具/上学是什么”问答",
+      "anchor_term": "玩具",
+      "source": "manual"
+    },
+    {
+      "id": "E17",
+      "scene": 3,
+      "type": "信息",
+      "line_nos": [
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "summary": "上学路上黑眼圈阿呜与书包里的炎狮讨论上学与“像AI”（为场6伏笔）",
+      "anchor_term": "AI",
+      "source": "manual"
+    },
+    {
+      "id": "E18",
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "summary": "大彪小智出现，揽肩问失忆，阿呜缩开",
+      "anchor_term": "大彪",
+      "source": "manual"
+    },
+    {
+      "id": "E19",
+      "scene": 3,
+      "type": "转折",
+      "line_nos": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "summary": "“珍贵友情”回忆欺负画面；两人背身密谋后坏笑",
+      "anchor_term": "坏",
+      "source": "manual"
+    },
+    {
+      "id": "E20",
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "summary": "大彪威胁“再撞一下头”，阿呜递早餐袋求和",
+      "anchor_term": "早餐",
+      "source": "manual"
+    },
+    {
+      "id": "E21",
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "summary": "大彪咬下芹菜青椒汉堡，脸绿硬吞，大喊讨厌芹菜青椒",
+      "anchor_term": "芹菜",
+      "source": "manual"
+    },
+    {
+      "id": "E22",
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "summary": "阿呜拔腿跑；炎狮在书包颠簸；大彪干呕把汉堡塞给小智",
+      "anchor_term": "颠",
+      "source": "manual"
+    },
+    {
+      "id": "E23",
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "summary": "教室放学：大彪拍桌，阿呜献薯片",
+      "anchor_term": "薯片",
+      "source": "manual"
+    },
+    {
+      "id": "E24",
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "summary": "炎狮偷偷用绳子绑桌脚，大彪摔狗啃泥，怪阿呜",
+      "anchor_term": "绳",
+      "source": "manual"
+    },
+    {
+      "id": "E25",
+      "scene": 3,
+      "type": "情感",
+      "line_nos": [
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "summary": "阿呜确认是炎狮帮忙教训霸凌者，微笑道谢",
+      "anchor_term": "谢谢",
+      "source": "manual"
+    },
+    {
+      "id": "E26",
+      "scene": 4,
+      "type": "悬念",
+      "line_nos": [
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "summary": "路过废弃停车场，炎狮感应到晶石气息",
+      "anchor_term": "气息",
+      "source": "manual"
+    },
+    {
+      "id": "E27",
+      "scene": 4,
+      "type": "喜剧",
+      "line_nos": [
+        165,
+        166,
+        167,
+        168
+      ],
+      "summary": "小智喊声传来，阿呜躲到旧车后",
+      "anchor_term": "旧车",
+      "source": "manual"
+    },
+    {
+      "id": "E28",
+      "scene": 4,
+      "type": "转折",
+      "line_nos": [
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177
+      ],
+      "summary": "大彪踢打洒水车砸凹红白挡泥板、摆POSE，小智口误",
+      "anchor_term": "挡泥板",
+      "source": "manual"
+    },
+    {
+      "id": "E29",
+      "scene": 4,
+      "type": "变形",
+      "line_nos": [
+        178,
+        179,
+        180
+      ],
+      "summary": "洒水车被晶石污染，暗紫光、血红车灯，站起变成洒水怪",
+      "anchor_term": "站",
+      "source": "manual"
+    },
+    {
+      "id": "E30",
+      "scene": 4,
+      "type": "喜剧",
+      "line_nos": [
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187
+      ],
+      "summary": "大彪与洒水怪对眼，“洒水……”被听成要杀谁",
+      "anchor_term": "洒水",
+      "source": "manual"
+    },
+    {
+      "id": "E31",
+      "scene": 4,
+      "type": "战斗",
+      "line_nos": [
+        188,
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "summary": "洒水怪踩向大彪，追逐穿过小巷撞墙碾垃圾桶",
+      "anchor_term": "垃圾桶",
+      "source": "manual"
+    },
+    {
+      "id": "E32",
+      "scene": 4,
+      "type": "喜剧",
+      "line_nos": [
+        194,
+        195,
+        196
+      ],
+      "summary": "小智以为只针对大彪，水弹砸到身边",
+      "anchor_term": "水弹",
+      "source": "manual"
+    },
+    {
+      "id": "E33",
+      "scene": 4,
+      "type": "战斗",
+      "line_nos": [
+        197,
+        198,
+        199
+      ],
+      "summary": "逃进死胡同，洒水怪伸铁臂逼近，两人瘫坐呼救",
+      "anchor_term": "死胡同",
+      "source": "manual"
+    },
+    {
+      "id": "E34",
+      "scene": 5,
+      "type": "转折",
+      "line_nos": [
+        205,
+        206,
+        207
+      ],
+      "summary": "低位镜头：狮牙超人登场“住手！”",
+      "anchor_term": "住手",
+      "source": "manual"
+    },
+    {
+      "id": "E35",
+      "scene": 5,
+      "type": "喜剧",
+      "line_nos": [
+        208,
+        209
+      ],
+      "summary": "大彪小智见偶像双眼冒星幸福晕倒",
+      "anchor_term": "晕",
+      "source": "manual"
+    },
+    {
+      "id": "E36",
+      "scene": 5,
+      "type": "喜剧",
+      "line_nos": [
+        210,
+        211,
+        212,
+        213,
+        214,
+        215
+      ],
+      "summary": "狮牙超人冲上被一脚踢飞撞车，自嘲变身后还是弱",
+      "anchor_term": "踢飞",
+      "source": "manual"
+    },
+    {
+      "id": "E37",
+      "scene": 5,
+      "type": "变形",
+      "line_nos": [
+        216,
+        217,
+        218,
+        219,
+        220
+      ],
+      "summary": "炎狮请求激活力量，光之剑光芒托起炎狮，巨大化为机械雄狮",
+      "anchor_term": "巨大化",
+      "source": "manual"
+    },
+    {
+      "id": "E38",
+      "scene": 5,
+      "type": "战斗",
+      "line_nos": [
+        221,
+        222,
+        223,
+        224
+      ],
+      "summary": "洒水怪冲来，狮牙超人闭眼喊挡住，炎狮肩甲扛住拳头火花四溅",
+      "anchor_term": "肩",
+      "source": "manual"
+    },
+    {
+      "id": "E39",
+      "scene": 6,
+      "type": "战斗",
+      "line_nos": [
+        230
+      ],
+      "summary": "开阔处远程指挥延迟，炎狮频频挨打（喊“左边”“闪避”）",
+      "anchor_term": "左边",
+      "source": "manual"
+    },
+    {
+      "id": "E40",
+      "scene": 6,
+      "type": "转折",
+      "line_nos": [
+        231,
+        232,
+        233,
+        234
+      ],
+      "summary": "阿呜抱怨“像AI”，炎狮提议一起战斗",
+      "anchor_term": "一起",
+      "source": "manual"
+    },
+    {
+      "id": "E41",
+      "scene": 6,
+      "type": "变形",
+      "line_nos": [
+        235,
+        236,
+        237,
+        238,
+        239,
+        240
+      ],
+      "summary": "变身器金光，阿呜被牵引进炎狮体内驾驶空间",
+      "anchor_term": "驾驶",
+      "source": "manual"
+    },
+    {
+      "id": "E42",
+      "scene": 6,
+      "type": "转折",
+      "line_nos": [
+        241,
+        242,
+        243,
+        244
+      ],
+      "summary": "角力中阿呜发现左前装甲左转慢半拍（阿呜的高光决策）",
+      "anchor_term": "慢半拍",
+      "source": "manual"
+    },
+    {
+      "id": "E43",
+      "scene": 6,
+      "type": "战斗",
+      "line_nos": [
+        245,
+        246,
+        247
+      ],
+      "summary": "炎狮从左后切入冲扑，洒水怪横滑、水弹打空；后撤蓄力",
+      "anchor_term": "冲扑",
+      "source": "manual"
+    },
+    {
+      "id": "E44",
+      "scene": 6,
+      "type": "变形",
+      "line_nos": [
+        248,
+        249
+      ],
+      "summary": "机械雄狮直立变形为炎狮神将人形机甲，凝出金色大剑",
+      "anchor_term": "直立",
+      "source": "manual"
+    },
+    {
+      "id": "E45",
+      "scene": 6,
+      "type": "战斗",
+      "line_nos": [
+        250,
+        251
+      ],
+      "summary": "突进盲区上勾拳掀翻，阿呜锁定能量核心接口",
+      "anchor_term": "上勾拳",
+      "source": "manual"
+    },
+    {
+      "id": "E46",
+      "scene": 6,
+      "type": "战斗",
+      "line_nos": [
+        252,
+        253,
+        254,
+        255
+      ],
+      "summary": "守护之心共鸣，合喊“炎狮——烈焰斩！”劈中接口",
+      "anchor_term": "烈焰斩",
+      "source": "manual"
+    },
+    {
+      "id": "E47",
+      "scene": 6,
+      "type": "变形",
+      "line_nos": [
+        256,
+        257
+      ],
+      "summary": "洒水怪倒地还原为废弃洒水车，晶石碎片弹出",
+      "anchor_term": "碎片",
+      "source": "manual"
+    },
+    {
+      "id": "E48",
+      "scene": 6,
+      "type": "情感",
+      "line_nos": [
+        258,
+        259
+      ],
+      "summary": "阿呜被传送出来腿软，炎狮变回迷你，“太爽了”",
+      "anchor_term": "太爽",
+      "source": "manual"
+    },
+    {
+      "id": "E49",
+      "scene": 7,
+      "type": "转折",
+      "line_nos": [
+        265,
+        266,
+        267
+      ],
+      "summary": "翼刃兽形从天而降，切换机甲形态捏走碎片",
+      "anchor_term": "翼刃",
+      "source": "manual"
+    },
+    {
+      "id": "E50",
+      "scene": 7,
+      "type": "悬念",
+      "line_nos": [
+        268,
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "summary": "翼刃致谢收走晶石，炎狮介绍敌人；翼刃摇手指后变兽形飞走",
+      "anchor_term": "摇手指",
+      "source": "manual"
+    },
+    {
+      "id": "E51",
+      "scene": 7,
+      "type": "喜剧",
+      "line_nos": [
+        274,
+        275,
+        276,
+        277,
+        278
+      ],
+      "summary": "阿呜催抢回，炎狮“我不会飞啊”",
+      "anchor_term": "飞",
+      "source": "manual"
+    },
+    {
+      "id": "E52",
+      "scene": 7,
+      "type": "悬念",
+      "line_nos": [
+        279,
+        280,
+        281
+      ],
+      "summary": "伙伴散落城市，变身器浮现模糊图腾（下集伏笔）",
+      "anchor_term": "图腾",
+      "source": "manual"
+    }
+  ]
+}

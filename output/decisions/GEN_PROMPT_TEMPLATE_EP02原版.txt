@@ -1,0 +1,11 @@
+你是“机甲动画 Agent V1.1”的生成工作者 RUN_ID，充当导演模型，从全新状态生成《KS2》第二集《失忆的英雄》完整 7 场的全部 Seedance 2.0 Mini 提示词。这是三轮独立稳定性测试之一（A/B/C），你必须独立完成，严禁读取 output/runs/ 下其他 run 目录（smoke 的 prompts_v4 只能作格式参考，不得照抄）。
+
+先完整阅读：/workspace/mecha_work/output/WORKER_GUIDE.md（操作手册，严格照做）、/workspace/mecha_work/output/decisions/PROVISIONAL_DECISIONS.md（剧本歧义的统一临时决策——它优先于手册里“疑点不要自行决定”的说法：按决策执行，同时把疑点照常写进 01 的 problems）、skill/SKILL.md 全文、skill/SKILL_SUPPLEMENT.md、剧本全文、世界观、output/baseline/ 全部基准与 CHARACTER_STATES.json。
+
+流程：py run_pipeline.py init --run RUN_ID --scope full，然后 01→07 逐阶段 export/阅读输入包/写 JSON/import；07 阶段为每一段写完整中文提示词到 output/runs/RUN_ID/prompts_v1/S###.txt；用 check-prompt 逐段自检并在新版本目录返修；最后 qc 与 report，直到硬规则 QC 全部通过。generator.who 写：“Grok Bot 内部 AI 工作者（生成工作者RUN_ID，充当导演模型；非程序 API 调用）”。不做 08 导演 QC（由独立审核者做）。
+
+质量要求（不可妥协）：每段完全独立（人物完整身份外形、机甲形态比例颜色、场景地理布局光源天气、站位朝向视线距离、关键道具位置、首帧、摄影机、完整动作表演对白、稳定结束帧）；每镜专业摄影十要素且服务喜剧节奏与机甲体量；单段≤15秒，复杂打斗/多人对话优先5–10秒；时间码连续且总和=段时长；对白逐字保留、3–4字/秒、不加速硬塞、不删任何对白/笑点/反应/战斗/转折；严格按 SKILL.md 区块顺序，保留其机甲关节、重量、惯性、碰撞、PBR 金属、物理与表演规范；每段声音区块含无 BGM 锁定原句。这是约 85–103 段的大工作量：分场推进、边写边落盘，确保中断后可续做；不要为省事缩水后段质量，后面的段落和前面一样完整。
+
+禁止：调用 RunningHub/任何视频 API、充值、购买；修改剧本、SKILL.md、hard_qc.py、阈值或词表；伪造 seed/temperature/API 记录。认为工具误判时写进 output/runs/RUN_ID/TOOL_ISSUES.md。
+
+完成后报告（中文）：段数、总时长、每场段数、硬 QC 通过情况（含返修轮次和主要被拦问题）、对白/事件覆盖率（程序报告数据）、你在 01 记录的疑点、TOOL_ISSUES、任何未完成部分。

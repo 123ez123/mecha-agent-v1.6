@@ -1,0 +1,752 @@
+{
+  "_meta": {
+    "scale_root": "阿呜::普通儿童形态",
+    "source": "用户确认与本集参考图",
+    "episode": "EP11",
+    "inherited_from": {
+      "path": "episodes\\EP11\\config\\states.json",
+      "sha256": "0f787bc5170c780fc227d9b13b8ccec7bc09bed6f54d6c18eff7bfe04c9d1ca4"
+    },
+    "title": "EP11 角色多形态状态注册表（继承 episodes\\EP11\\config\\states.json + 本集新增，临时）",
+    "episode_additions": {
+      "new_states": [],
+      "amendments": [],
+      "notes": []
+    }
+  },
+  "states": {
+    "阿呜::普通儿童形态": {
+      "character": "阿呜",
+      "form": "普通儿童形态",
+      "aliases": [
+        "阿呜"
+      ],
+      "identity": {
+        "value": "棕色刺状短发，白色无袖连帽衫罩蓝色上衣，蓝色短裤，红白运动鞋，左腕红色手环",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "棕色刺状短发，白色无袖连帽衫罩蓝色上衣，蓝色短裤，红白运动鞋，左腕红色手环",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "棕色刺状短发，白色无袖连帽衫罩蓝色上衣，蓝色短裤，红白运动鞋，左腕红色手环",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\阿呜_戴手表版.png"
+      },
+      "provisional_size": {
+        "height_m": 1.4,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.0
+      },
+      "joints": {
+        "value": "正常人形关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "阿呜",
+        "棕色短发",
+        "白色",
+        "手环"
+      ]
+    },
+    "阿呜::狮牙超人形态": {
+      "character": "阿呜",
+      "form": "狮牙超人形态",
+      "aliases": [
+        "狮牙超人"
+      ],
+      "identity": {
+        "value": "狮牙超人红金头盔与红金装甲，黑色贴身战衣，青色目镜和胸部发光纹，持烈焰剑",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "狮牙超人红金头盔与红金装甲，黑色贴身战衣，青色目镜和胸部发光纹，持烈焰剑",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "狮牙超人红金头盔与红金装甲，黑色贴身战衣，青色目镜和胸部发光纹，持烈焰剑",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\狮牙超人_拿武器.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "正常人形关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "烈焰剑"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "狮牙超人",
+        "红金",
+        "黑色",
+        "烈焰剑"
+      ]
+    },
+    "炎狮::迷你人形态": {
+      "character": "炎狮",
+      "form": "迷你人形态",
+      "aliases": [
+        "炎狮"
+      ],
+      "identity": {
+        "value": "炎狮红金狮鬃头甲、青色目镜、胸前青色核心，短小红金四肢；20cm玩具机甲，不持巨大武器",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "炎狮红金狮鬃头甲、青色目镜、胸前青色核心，短小红金四肢；20cm玩具机甲，不持巨大武器",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "炎狮红金狮鬃头甲、青色目镜、胸前青色核心，短小红金四肢；20cm玩具机甲，不持巨大武器",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\炎狮\\炎狮_迷你人形态.png"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "炎狮",
+        "红金",
+        "青色"
+      ],
+      "can_fly": false,
+      "no_fly_names": [
+        "炎狮",
+        "炎狮神将",
+        "机械雄狮"
+      ]
+    },
+    "炎狮::巨大兽形态": {
+      "character": "炎狮",
+      "form": "巨大兽形态",
+      "aliases": [
+        "炎狮"
+      ],
+      "identity": {
+        "value": "炎狮红金机械雄狮，金色鬃甲、银色背刃、青色目镜与胸侧核心，四足承重，长尾末端金刃",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "炎狮红金机械雄狮，金色鬃甲、银色背刃、青色目镜与胸侧核心，四足承重，长尾末端金刃",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "炎狮红金机械雄狮，金色鬃甲、银色背刃、青色目镜与胸侧核心，四足承重，长尾末端金刃",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\炎狮\\炎狮兽.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "炎狮",
+        "红金",
+        "四足"
+      ],
+      "can_fly": false,
+      "no_fly_names": [
+        "炎狮",
+        "炎狮神将",
+        "机械雄狮"
+      ]
+    },
+    "炎狮::人形机甲": {
+      "character": "炎狮",
+      "form": "人形机甲",
+      "aliases": [
+        "炎狮"
+      ],
+      "identity": {
+        "value": "炎狮人形机甲，红金狮鬃头甲，青色目镜与胸口核心，厚重肩甲、红金双腿，双手持烈焰剑",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "炎狮人形机甲，红金狮鬃头甲，青色目镜与胸口核心，厚重肩甲、红金双腿，双手持烈焰剑",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "炎狮人形机甲，红金狮鬃头甲，青色目镜与胸口核心，厚重肩甲、红金双腿，双手持烈焰剑",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\炎狮\\炎狮_机甲拿武器.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "烈焰剑"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "炎狮",
+        "红金",
+        "烈焰剑"
+      ],
+      "can_fly": false,
+      "no_fly_names": [
+        "炎狮",
+        "炎狮神将",
+        "机械雄狮"
+      ]
+    },
+    "棘暴::人形机甲": {
+      "character": "棘暴",
+      "form": "人形机甲",
+      "aliases": [
+        "棘暴"
+      ],
+      "identity": {
+        "value": "棘暴灰褐厚重机甲，绿色棘龙帆状背甲和青绿核心，粗大双腿、双手重型爪刃，黑晶能量沿甲缝流动",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "棘暴灰褐厚重机甲，绿色棘龙帆状背甲和青绿核心，粗大双腿、双手重型爪刃，黑晶能量沿甲缝流动",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "棘暴灰褐厚重机甲，绿色棘龙帆状背甲和青绿核心，粗大双腿、双手重型爪刃，黑晶能量沿甲缝流动",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\棘暴\\棘暴_机甲.jpg"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "棘暴",
+        "绿色",
+        "爪刃"
+      ]
+    },
+    "翼刃::人形机甲": {
+      "character": "翼刃",
+      "form": "人形机甲",
+      "aliases": [
+        "翼刃"
+      ],
+      "identity": {
+        "value": "翼刃蓝紫色修长机甲，青色胸口核心、尖角头甲与折叠翼甲，动作冷静，指尖持暗紫源能晶石",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "翼刃蓝紫色修长机甲，青色胸口核心、尖角头甲与折叠翼甲，动作冷静，指尖持暗紫源能晶石",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "翼刃蓝紫色修长机甲，青色胸口核心、尖角头甲与折叠翼甲，动作冷静，指尖持暗紫源能晶石",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\翼刃\\翼刃_机甲.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "翼刃",
+        "蓝紫色",
+        "晶石"
+      ]
+    },
+    "狼影::巨大兽形态": {
+      "character": "狼影",
+      "form": "巨大兽形态",
+      "aliases": [
+        "狼影"
+      ],
+      "identity": {
+        "value": "狼影紫色机械狼，金色关节与爪尖，青色狭长目镜，分段紫色背甲与尾刃，四足姿态",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "狼影紫色机械狼，金色关节与爪尖，青色狭长目镜，分段紫色背甲与尾刃，四足姿态",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "狼影紫色机械狼，金色关节与爪尖，青色狭长目镜，分段紫色背甲与尾刃，四足姿态",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\狼影\\狼影_兽形机甲.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "狼影",
+        "紫色",
+        "四足"
+      ]
+    },
+    "裂空::迷你人形态": {
+      "character": "裂空",
+      "form": "迷你人形态",
+      "aliases": [
+        "裂空"
+      ],
+      "identity": {
+        "value": "裂空20cm橙白色迷你机甲，青色目镜、橙色机翼肩背、白色四肢，按人形结构缩至玩具大小，不带巨大弓箭",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "裂空20cm橙白色迷你机甲，青色目镜、橙色机翼肩背、白色四肢，按人形结构缩至玩具大小，不带巨大弓箭",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "裂空20cm橙白色迷你机甲，青色目镜、橙色机翼肩背、白色四肢，按人形结构缩至玩具大小，不带巨大弓箭",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\裂空\\裂空_大机甲版.png"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "裂空",
+        "橙白色",
+        "青色"
+      ]
+    },
+    "裂空::迷你飞机": {
+      "character": "裂空",
+      "form": "迷你飞机",
+      "aliases": [
+        "裂空"
+      ],
+      "identity": {
+        "value": "裂空20cm橙白色迷你飞机，尖鼻机头、橙色展开机翼、白色腹甲、青色驾驶窗，保持裂空身份",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "裂空20cm橙白色迷你飞机，尖鼻机头、橙色展开机翼、白色腹甲、青色驾驶窗，保持裂空身份",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "裂空20cm橙白色迷你飞机，尖鼻机头、橙色展开机翼、白色腹甲、青色驾驶窗，保持裂空身份",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\裂空\\裂空飞机_迷你版.png"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "裂空",
+        "橙白色",
+        "机翼"
+      ]
+    },
+    "雷犀::迷你人形态": {
+      "character": "雷犀",
+      "form": "迷你人形态",
+      "aliases": [
+        "雷犀"
+      ],
+      "identity": {
+        "value": "雷犀20cm黄色迷你机甲，青色目镜与胸前绿色晶体，犀角头甲、宽方肩与短腿，不携巨大盾炮",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "雷犀20cm黄色迷你机甲，青色目镜与胸前绿色晶体，犀角头甲、宽方肩与短腿，不携巨大盾炮",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "雷犀20cm黄色迷你机甲，青色目镜与胸前绿色晶体，犀角头甲、宽方肩与短腿，不携巨大盾炮",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\雷犀\\雷犀_大机甲版.png"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "雷犀",
+        "黄色",
+        "犀角"
+      ]
+    },
+    "金刚::迷你人形态": {
+      "character": "金刚",
+      "form": "迷你人形态",
+      "aliases": [
+        "金刚"
+      ],
+      "identity": {
+        "value": "金刚20cm蓝黄迷你机甲，猩猩轮廓，宽大蓝色前臂、青色目镜，黄色肩胸装甲，动作沉稳",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "金刚20cm蓝黄迷你机甲，猩猩轮廓，宽大蓝色前臂、青色目镜，黄色肩胸装甲，动作沉稳",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "金刚20cm蓝黄迷你机甲，猩猩轮廓，宽大蓝色前臂、青色目镜，黄色肩胸装甲，动作沉稳",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\金刚\\金刚_人迷你.jpg"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "金刚",
+        "蓝黄",
+        "青色"
+      ]
+    },
+    "店员::日常": {
+      "character": "店员",
+      "form": "日常",
+      "aliases": [
+        "店员"
+      ],
+      "identity": {
+        "value": "店员年轻人，橙色帽子与橙色短袖制服，蓝色挂绳工牌，黑色长裤",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "店员年轻人，橙色帽子与橙色短袖制服，蓝色挂绳工牌，黑色长裤",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "店员年轻人，橙色帽子与橙色短袖制服，蓝色挂绳工牌，黑色长裤",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\E11玩具店店员.jpg"
+      },
+      "provisional_size": {
+        "height_m": 1.65,
+        "provisional": true,
+        "approved": false,
+        "source": "临时场面调度"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.1785714285714286
+      },
+      "joints": {
+        "value": "正常人形关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "店员",
+        "橙色",
+        "工牌"
+      ]
+    },
+    "路人::群像": {
+      "character": "路人",
+      "form": "群像",
+      "aliases": [
+        "路人"
+      ],
+      "identity": {
+        "value": "路人为人类成人与儿童群像，现代便服，正常人类比例；临时成人高度约1.65m",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "路人为人类成人与儿童群像，现代便服，正常人类比例；临时成人高度约1.65m",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "路人为人类成人与儿童群像，现代便服，正常人类比例；临时成人高度约1.65m",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "K:\\KS4\\04_assets\\EP11\\人物\\通用路人\\一堆通用路人.jpg"
+      },
+      "provisional_size": {
+        "height_m": 1.65,
+        "provisional": true,
+        "approved": false,
+        "source": "临时场面调度"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.1785714285714286
+      },
+      "joints": {
+        "value": "正常人形关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "动态伤痕按剧本逐段传递"
+      },
+      "transform_lineage": {
+        "value": "迷你20cm与巨大20m分别注册；阿呜1.4m变身20m"
+      },
+      "required_tokens": [
+        "路人",
+        "便服"
+      ]
+    }
+  }
+}

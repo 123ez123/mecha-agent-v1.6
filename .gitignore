@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.tools/
+.local_state/
+*.pyc
+
+# Generated media, provider responses, task ledgers, and local run snapshots.
+# The source/workflow archive keeps lightweight baselines and decisions.
+/output/runs/
+/output/deliveries/
+/output/api_tests/
+
+# Local editor and OS state.
+.DS_Store
+Thumbs.db

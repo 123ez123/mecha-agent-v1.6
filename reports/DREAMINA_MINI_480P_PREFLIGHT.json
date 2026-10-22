@@ -1,0 +1,5 @@
+{
+  "exit_code": 0,
+  "stdout": "{\n  \"submit_id\": \"\",\n  \"gen_status\": \"fail\",\n  \"fail_reason\": \"video_resolution 480p requires model_version seedance2.5\"\n}\n",
+  "stderr": ""
+}

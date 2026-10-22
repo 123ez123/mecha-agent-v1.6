@@ -1,0 +1,221 @@
+{
+  "code": 0,
+  "msg": "success",
+  "errorMessages": null,
+  "data": {
+    "descriptionEn": null,
+    "curl": "curl --location --request POST 'https://www.runninghub.cn/task/openapi/ai-app/run' \\\n--header 'Host: www.runninghub.cn' \\\n--header 'Content-Type: application/json' \\\n--data-raw '{\n    \"webappId\": \"2085304953094107137\",\n    \"apiKey\": \"[REDACTED]\",\n    \"instanceType\": \"plus\",\n    \"nodeInfoList\": [\n        {\n            \"nodeId\": \"250\",\n            \"fieldName\": \"prompt\",\n            \"fieldValue\": \"一镜到底低空环绕滑行镜头，黏土二次元少女悬浮在蓬松黏土云海之上，长发、纱裙为蓬松黏土塑形，细碎星光黏土颗粒缓缓飘落，镜头环绕主体缓慢前移，由全景环绕拉近至人物特写，淡紫、浅蓝梦幻渐变配色，黏土云朵柔软蓬松，人物衣摆发丝轻柔飘动，立体柔光，空灵浪漫，定格画面丝滑流畅，人物样貌全程统一。\",\n            \"description\": \"输入文本\"\n        },\n        {\n            \"nodeId\": \"115\",\n            \"fieldName\": \"aspect_ratio\",\n            \"fieldData\": \"[\\\"COMBO\\\", {\\\"default\\\": \\\"1:1 (Square)\\\", \\\"options\\\": [\\\"1:1 (Square)\\\", \\\"2:3 (Portrait Photo)\\\", \\\"3:2 (Photo)\\\", \\\"3:4 (Portrait Standard)\\\", \\\"4:3 (Standard)\\\", \\\"9:16 (Portrait Widescreen)\\\", \\\"16:9 (Widescreen)\\\", \\\"21:9 (Ultrawide)\\\"], \\\"tooltip\\\": \\\"The aspect ratio for the output dimensions.\\\", \\\"multiselect\\\": false}]\",\n            \"fieldValue\": \"4:3 (Standard)\",\n            \"description\": \"设置比例\"\n        },\n        {\n            \"nodeId\": \"225\",\n            \"fieldName\": \"select\",\n            \"fieldValue\": \"1\",\n            \"description\": \"分辨率\"\n        },\n        {\n            \"nodeId\": \"205\",\n            \"fieldName\": \"select\",\n            \"fieldValue\": \"11\",\n            \"description\": \"时长（秒）\"\n        },\n        {\n            \"nodeId\": \"247\",\n            \"fieldName\": \"audio\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传音频1（选填）\"\n        },\n        {\n            \"nodeId\": \"248\",\n            \"fieldName\": \"audio\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传音频2（选填）\"\n        },\n        {\n            \"nodeId\": \"249\",\n            \"fieldName\": \"audio\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传音频3（选填）\"\n        },\n        {\n            \"nodeId\": \"231\",\n            \"fieldName\": \"image\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传图像1（选填）\"\n        },\n        {\n            \"nodeId\": \"232\",\n            \"fieldName\": \"image\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传图像2（选填）\"\n        },\n        {\n            \"nodeId\": \"233\",\n            \"fieldName\": \"image\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传图像3（选填）\"\n        },\n        {\n            \"nodeId\": \"234\",\n            \"fieldName\": \"image\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传图像4（选填）\"\n        },\n        {\n            \"nodeId\": \"235\",\n            \"fieldName\": \"image\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传图像5（选填）\"\n        },\n        {\n            \"nodeId\": \"236\",\n            \"fieldName\": \"image\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传图像6（选填）\"\n        },\n        {\n            \"nodeId\": \"237\",\n            \"fieldName\": \"image\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传图像7（选填）\"\n        },\n        {\n            \"nodeId\": \"238\",\n            \"fieldName\": \"image\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传图像8（选填）\"\n        },\n        {\n            \"nodeId\": \"239\",\n            \"fieldName\": \"image\",\n            \"fieldValue\": \"None\",\n            \"description\": \"上传图像9（选填）\"\n        }\n    ]\n}'",
+    "accessEncrypted": false,
+    "webappName": "加速版-MiniMax H3｜多参图像音频生视频",
+    "description": "<p>加速版-MiniMax H3｜多参图像音频生视频</p>",
+    "statisticsInfo": {
+      "likeCount": "221",
+      "downloadCount": "0",
+      "useCount": "65437",
+      "pv": "0",
+      "collectCount": "612"
+    },
+    "nodeInfoList": [
+      {
+        "nodeId": "250",
+        "nodeName": "CR Prompt Text",
+        "fieldName": "prompt",
+        "fieldValue": "一镜到底低空环绕滑行镜头，黏土二次元少女悬浮在蓬松黏土云海之上，长发、纱裙为蓬松黏土塑形，细碎星光黏土颗粒缓缓飘落，镜头环绕主体缓慢前移，由全景环绕拉近至人物特写，淡紫、浅蓝梦幻渐变配色，黏土云朵柔软蓬松，人物衣摆发丝轻柔飘动，立体柔光，空灵浪漫，定格画面丝滑流畅，人物样貌全程统一。",
+        "fieldData": "[\"STRING\", {\"default\": \"prompt\", \"multiline\": true}]",
+        "fieldType": "STRING",
+        "description": "输入文本",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "115",
+        "nodeName": "ResolutionSelector",
+        "fieldName": "aspect_ratio",
+        "fieldValue": "4:3 (Standard)",
+        "fieldData": "[\"COMBO\", {\"default\": \"1:1 (Square)\", \"options\": [\"1:1 (Square)\", \"2:3 (Portrait Photo)\", \"3:2 (Photo)\", \"3:4 (Portrait Standard)\", \"4:3 (Standard)\", \"9:16 (Portrait Widescreen)\", \"16:9 (Widescreen)\", \"21:9 (Ultrawide)\"], \"tooltip\": \"The aspect ratio for the output dimensions.\", \"multiselect\": false}]",
+        "fieldType": "LIST",
+        "description": "设置比例",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "225",
+        "nodeName": "ImpactSwitch",
+        "fieldName": "select",
+        "fieldValue": "1",
+        "fieldData": "[{\"name\":\"input2\",\"index\":2,\"description\":\"720P\",\"fastIndex\":2},{\"name\":\"input1\",\"index\":1,\"description\":\"480P\",\"fastIndex\":1}]",
+        "fieldType": "SWITCH",
+        "description": "分辨率",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "205",
+        "nodeName": "ImpactSwitch",
+        "fieldName": "select",
+        "fieldValue": "11",
+        "fieldData": "[{\"name\":\"input9\",\"index\":9,\"description\":\"13s\",\"fastIndex\":9},{\"name\":\"input8\",\"index\":8,\"description\":\"12s\",\"fastIndex\":8},{\"name\":\"input7\",\"index\":7,\"description\":\"11s\",\"fastIndex\":7},{\"name\":\"input6\",\"index\":6,\"description\":\"10s\",\"fastIndex\":6},{\"name\":\"input5\",\"index\":5,\"description\":\"9s\",\"fastIndex\":5},{\"name\":\"input4\",\"index\":4,\"description\":\"8s\",\"fastIndex\":4},{\"name\":\"input3\",\"index\":3,\"description\":\"7s\",\"fastIndex\":3},{\"name\":\"input2\",\"index\":2,\"description\":\"6s\",\"fastIndex\":2},{\"name\":\"input1\",\"index\":1,\"description\":\"5s\",\"fastIndex\":1},{\"name\":\"input10\",\"index\":10,\"description\":\"14s\",\"fastIndex\":10},{\"name\":\"input11\",\"index\":11,\"description\":\"15s\",\"fastIndex\":11}]",
+        "fieldType": "SWITCH",
+        "description": "时长（秒）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "247",
+        "nodeName": "LoadAudio",
+        "fieldName": "audio",
+        "fieldValue": "None",
+        "fieldData": "[\"COMBO\", {\"options\": [\"None\"], \"multiselect\": false, \"audio_upload\": true}]",
+        "fieldType": "AUDIO",
+        "description": "上传音频1（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "248",
+        "nodeName": "LoadAudio",
+        "fieldName": "audio",
+        "fieldValue": "None",
+        "fieldData": "[\"COMBO\", {\"options\": [\"None\"], \"multiselect\": false, \"audio_upload\": true}]",
+        "fieldType": "AUDIO",
+        "description": "上传音频2（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "249",
+        "nodeName": "LoadAudio",
+        "fieldName": "audio",
+        "fieldValue": "None",
+        "fieldData": "[\"COMBO\", {\"options\": [\"None\"], \"multiselect\": false, \"audio_upload\": true}]",
+        "fieldType": "AUDIO",
+        "description": "上传音频3（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "231",
+        "nodeName": "LoadImage",
+        "fieldName": "image",
+        "fieldValue": "None",
+        "fieldData": "[[\"example.png\", \"None\", \"example.png\", \"keep_this_dic\"], {\"image_upload\": true}]",
+        "fieldType": "IMAGE",
+        "description": "上传图像1（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "232",
+        "nodeName": "LoadImage",
+        "fieldName": "image",
+        "fieldValue": "None",
+        "fieldData": "[[\"example.png\", \"None\", \"example.png\", \"keep_this_dic\"], {\"image_upload\": true}]",
+        "fieldType": "IMAGE",
+        "description": "上传图像2（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "233",
+        "nodeName": "LoadImage",
+        "fieldName": "image",
+        "fieldValue": "None",
+        "fieldData": "[[\"example.png\", \"None\", \"example.png\", \"keep_this_dic\"], {\"image_upload\": true}]",
+        "fieldType": "IMAGE",
+        "description": "上传图像3（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "234",
+        "nodeName": "LoadImage",
+        "fieldName": "image",
+        "fieldValue": "None",
+        "fieldData": "[[\"example.png\", \"None\", \"example.png\", \"keep_this_dic\"], {\"image_upload\": true}]",
+        "fieldType": "IMAGE",
+        "description": "上传图像4（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "235",
+        "nodeName": "LoadImage",
+        "fieldName": "image",
+        "fieldValue": "None",
+        "fieldData": "[[\"example.png\", \"None\", \"example.png\", \"keep_this_dic\"], {\"image_upload\": true}]",
+        "fieldType": "IMAGE",
+        "description": "上传图像5（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "236",
+        "nodeName": "LoadImage",
+        "fieldName": "image",
+        "fieldValue": "None",
+        "fieldData": "[[\"example.png\", \"None\", \"example.png\", \"keep_this_dic\"], {\"image_upload\": true}]",
+        "fieldType": "IMAGE",
+        "description": "上传图像6（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "237",
+        "nodeName": "LoadImage",
+        "fieldName": "image",
+        "fieldValue": "None",
+        "fieldData": "[[\"example.png\", \"None\", \"example.png\", \"keep_this_dic\"], {\"image_upload\": true}]",
+        "fieldType": "IMAGE",
+        "description": "上传图像7（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "238",
+        "nodeName": "LoadImage",
+        "fieldName": "image",
+        "fieldValue": "None",
+        "fieldData": "[[\"example.png\", \"None\", \"example.png\", \"keep_this_dic\"], {\"image_upload\": true}]",
+        "fieldType": "IMAGE",
+        "description": "上传图像8（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      },
+      {
+        "nodeId": "239",
+        "nodeName": "LoadImage",
+        "fieldName": "image",
+        "fieldValue": "None",
+        "fieldData": "[[\"example.png\", \"None\", \"example.png\", \"keep_this_dic\"], {\"image_upload\": true}]",
+        "fieldType": "IMAGE",
+        "description": "上传图像9（选填）",
+        "descriptionCn": null,
+        "descriptionEn": null
+      }
+    ],
+    "covers": [
+      {
+        "id": "2085553777213530113",
+        "objName": "8ec74153b07d45eb5c1df30f268c52ed/2026-08-07/29293fd90d54f7fba0209c521d0cea9b.mp4",
+        "url": "https://rh-images.xiaoyaoyou.com/8ec74153b07d45eb5c1df30f268c52ed/2026-08-07/29293fd90d54f7fba0209c521d0cea9b.mp4",
+        "thumbnailUri": "https://rh-images.xiaoyaoyou.com/8ec74153b07d45eb5c1df30f268c52ed/2026-08-07/29293fd90d54f7fba0209c521d0cea9b.mp4?imageMogr2/format/jpeg/ignore-error/1",
+        "imageWidth": null,
+        "imageHeight": null
+      }
+    ],
+    "tags": [
+      {
+        "id": "1871151815242543200",
+        "name": "文生视频",
+        "nameEn": "Text-to-Video",
+        "labels": null
+      },
+      {
+        "id": "1871151815242543199",
+        "name": "图生视频",
+        "nameEn": "Image-to-Video",
+        "labels": null
+      }
+    ]
+  }
+}

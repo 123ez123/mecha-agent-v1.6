@@ -1,0 +1,895 @@
+{
+ "_doc": "EP03 基准人工判定层（Grok Bot 内部 AI 工作者 2026-10-20 判定；未经用户批准）。说话者全部由程序解析；此处只记录人工补充/判定。",
+ "dialogue_overrides": {},
+ "implied_dialogue": [
+  {
+   "line_no": 59,
+   "speaker": "抓娃娃怪（喇叭电子音）",
+   "spoken": "再来一次——再来一次——",
+   "delivery": "刺耳电子音（动作段内引号）",
+   "reason": "动作行内引号中的可听喇叭电子音，按 EP02 L230 先例补为可听对白（人工判定，待用户确认）"
+  },
+  {
+   "line_no": 105,
+   "speaker": "抓娃娃怪（喇叭电子音）",
+   "spoken": "游戏开始——倒计时，十、九、八……",
+   "delivery": "欢快电子音（动作段内引号）",
+   "reason": "同上；倒计时是“投币”计策的关键可听信息"
+  },
+  {
+   "line_no": 108,
+   "speaker": "抓娃娃怪（喇叭电子音）",
+   "spoken": "三、二……",
+   "delivery": "电子音倒计时（动作段内引号）",
+   "reason": "同上"
+  },
+  {
+   "line_no": 111,
+   "speaker": "抓娃娃怪（喇叭电子音）",
+   "spoken": "游戏……结束……",
+   "delivery": "拖长的最后电子音（动作段内引号）",
+   "reason": "同上"
+  }
+ ],
+ "events": [
+  {
+   "scene": 1,
+   "type": "喜剧",
+   "line_nos": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "summary": "妈妈整理义卖旧玩具，把假装成玩具的迷你炎狮当旧玩具拿起端详",
+   "anchor_term": "狮子机器人"
+  },
+  {
+   "scene": 1,
+   "type": "喜剧",
+   "line_nos": [
+    11,
+    12
+   ],
+   "summary": "妈妈在炎狮胸口晶体上贴“5元”价签，炎狮面罩抽动硬忍",
+   "anchor_term": "5元"
+  },
+  {
+   "scene": 1,
+   "type": "转折",
+   "line_nos": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "summary": "妈妈抱箱去跳蚤市场；阿呜醒来发现书桌上炎狮那格空了",
+   "anchor_term": "炎狮呢"
+  },
+  {
+   "scene": 1,
+   "type": "喜剧",
+   "line_nos": [
+    18,
+    19
+   ],
+   "summary": "阿呜满屋翻找炎狮，衣服扒拉一地",
+   "anchor_term": "捉迷藏"
+  },
+  {
+   "scene": 1,
+   "type": "信息",
+   "line_nos": [
+    20,
+    21
+   ],
+   "summary": "义卖清单写着“狮子机器人一个，5元”，阿呜震惊",
+   "anchor_term": "清单"
+  },
+  {
+   "scene": 1,
+   "type": "喜剧",
+   "line_nos": [
+    22,
+    23
+   ],
+   "summary": "阿呜撞门框，额头贴小恐龙创可贴冲出门（创可贴为全集贯穿道具）",
+   "anchor_term": "创可贴"
+  },
+  {
+   "scene": 2,
+   "type": "信息",
+   "line_nos": [
+    29,
+    30,
+    31
+   ],
+   "summary": "操场跳蚤市场：角落粉色旧抓娃娃机与胖叔；炎狮带价签站摊位最前排，阿呜躲书摊后",
+   "anchor_term": "抓娃娃机"
+  },
+  {
+   "scene": 2,
+   "type": "喜剧",
+   "line_nos": [
+    32,
+    33
+   ],
+   "summary": "炎狮压低声音求救（老奶奶想买他当门挡），阿呜口误“偷”",
+   "anchor_term": "门挡"
+  },
+  {
+   "scene": 2,
+   "type": "喜剧",
+   "line_nos": [
+    34,
+    35,
+    36,
+    37
+   ],
+   "summary": "阿呜钻桌布下偷拿炎狮，磕头被妈妈发现，谎称来帮忙",
+   "anchor_term": "桌布"
+  },
+  {
+   "scene": 2,
+   "type": "喜剧",
+   "line_nos": [
+    38,
+    39
+   ],
+   "summary": "妈妈惊喜让阿呜看摊后离开；大彪抢先抓走炎狮",
+   "anchor_term": "胖手"
+  },
+  {
+   "scene": 2,
+   "type": "喜剧",
+   "line_nos": [
+    40,
+    41,
+    42,
+    43,
+    44
+   ],
+   "summary": "大彪要五块买下炎狮；炎狮瞪大彪吓到小智；大彪嘲笑阿呜撞头",
+   "anchor_term": "订"
+  },
+  {
+   "scene": 2,
+   "type": "喜剧",
+   "line_nos": [
+    45
+   ],
+   "summary": "大彪把炎狮举过头顶，阿呜够不着挂在胳膊上像树袋熊",
+   "anchor_term": "树袋熊"
+  },
+  {
+   "scene": 2,
+   "type": "信息",
+   "line_nos": [
+    46,
+    47,
+    48
+   ],
+   "summary": "阿呜拿糖换；大彪亮出幸运硬币并说抓娃娃机爪子到顶就松（伏笔）",
+   "anchor_term": "幸运硬币"
+  },
+  {
+   "scene": 2,
+   "type": "喜剧",
+   "line_nos": [
+    49,
+    50,
+    51
+   ],
+   "summary": "小智拿“紫水晶”玻璃弹珠来换，被大彪拆穿（伏笔）",
+   "anchor_term": "弹珠"
+  },
+  {
+   "scene": 2,
+   "type": "悬念",
+   "line_nos": [
+    52,
+    53
+   ],
+   "summary": "三人吵闹中炎狮扭头看向抓娃娃机，感应到晶石气息",
+   "anchor_term": "气息"
+  },
+  {
+   "scene": 2,
+   "type": "喜剧",
+   "line_nos": [
+    54,
+    55,
+    56
+   ],
+   "summary": "大彪听见说话声，阿呜抢答在练腹语，炎狮恢复玩具姿势",
+   "anchor_term": "腹语"
+  },
+  {
+   "scene": 2,
+   "type": "变形",
+   "line_nos": [
+    57,
+    58
+   ],
+   "summary": "晶石碎片污染抓娃娃机（胖叔一踢触发），变形为四腿三钩爪的抓娃娃怪",
+   "anchor_term": "钩爪"
+  },
+  {
+   "scene": 2,
+   "type": "战斗",
+   "line_nos": [
+    59,
+    60,
+    61
+   ],
+   "summary": "抓娃娃怪喊“再来一次”掀翻摊位，市集尖叫，妈妈组织疏散",
+   "anchor_term": "再来一次"
+  },
+  {
+   "scene": 2,
+   "type": "战斗",
+   "line_nos": [
+    62,
+    63,
+    64,
+    65
+   ],
+   "summary": "巨爪抓起大彪小智丢进玻璃肚子；炎狮滑落进阿呜怀里",
+   "anchor_term": "玻璃肚子"
+  },
+  {
+   "scene": 2,
+   "type": "情感",
+   "line_nos": [
+    66,
+    67,
+    68,
+    69
+   ],
+   "summary": "妈妈边疏散边喊阿呜；阿呜躲到摊位后小声道歉，抬起手环",
+   "anchor_term": "对不起"
+  },
+  {
+   "scene": 3,
+   "type": "变形",
+   "line_nos": [
+    75,
+    76
+   ],
+   "summary": "金光中阿呜变身狮牙超人登场：“住手！”",
+   "anchor_term": "住手"
+  },
+  {
+   "scene": 3,
+   "type": "战斗",
+   "line_nos": [
+    77
+   ],
+   "summary": "巨爪砸下，狮牙超人侧滚翻躲开，地面砸出大坑",
+   "anchor_term": "侧滚"
+  },
+  {
+   "scene": 3,
+   "type": "变形",
+   "line_nos": [
+    78,
+    79,
+    80
+   ],
+   "summary": "光之剑托起炎狮巨大化为机械雄狮，胸口价签也同步变大",
+   "anchor_term": "巨大化"
+  },
+  {
+   "scene": 3,
+   "type": "喜剧",
+   "line_nos": [
+    81,
+    82,
+    83,
+    84
+   ],
+   "summary": "大彪小智吐槽“五块钱的狮子”；炎狮想撕价签，“打完再说”",
+   "anchor_term": "撕掉"
+  },
+  {
+   "scene": 3,
+   "type": "变形",
+   "line_nos": [
+    85
+   ],
+   "summary": "狮牙超人被牵引进炎狮驾驶空间",
+   "anchor_term": "驾驶空间"
+  },
+  {
+   "scene": 3,
+   "type": "悬念",
+   "line_nos": [
+    86,
+    87
+   ],
+   "summary": "妈妈远远看见大狮子胸口好像贴着自己写的价签",
+   "anchor_term": "价签"
+  },
+  {
+   "scene": 3,
+   "type": "喜剧",
+   "line_nos": [
+    88,
+    89,
+    90,
+    91,
+    92
+   ],
+   "summary": "巨爪抓起炎狮提到最高处后松爪摔落；狮牙超人想起“抓到顶就松爪”",
+   "anchor_term": "松爪"
+  },
+  {
+   "scene": 3,
+   "type": "变形",
+   "line_nos": [
+    93,
+    94
+   ],
+   "summary": "炎狮直立变形为炎狮神将人形机甲，价签被胸甲挤皱仍贴着",
+   "anchor_term": "炎狮神将"
+  },
+  {
+   "scene": 3,
+   "type": "战斗",
+   "line_nos": [
+    95
+   ],
+   "summary": "炎狮神将攥住总钢索，脚下犁出深沟与抓娃娃怪僵持",
+   "anchor_term": "钢索"
+  },
+  {
+   "scene": 3,
+   "type": "转折",
+   "line_nos": [
+    96,
+    97,
+    98,
+    99
+   ],
+   "summary": "屏幕发现投币口；狮牙超人提出“投币就会倒计时”，炎狮信任他的判断",
+   "anchor_term": "投币"
+  },
+  {
+   "scene": 3,
+   "type": "战斗",
+   "line_nos": [
+    100
+   ],
+   "summary": "狮牙超人被传送出去，沿机甲手臂与钢索飞奔，扒住玻璃肚子",
+   "anchor_term": "飞奔"
+  },
+  {
+   "scene": 3,
+   "type": "情感",
+   "line_nos": [
+    101,
+    102,
+    103,
+    104
+   ],
+   "summary": "大彪舍不得幸运硬币，小智劝说后交出；狮牙超人投币",
+   "anchor_term": "硬币"
+  },
+  {
+   "scene": 3,
+   "type": "转折",
+   "line_nos": [
+    105,
+    106
+   ],
+   "summary": "抓娃娃怪进入“游戏开始”倒计时僵住；狮牙超人被接回驾驶空间",
+   "anchor_term": "倒计时"
+  },
+  {
+   "scene": 3,
+   "type": "战斗",
+   "line_nos": [
+    107,
+    108,
+    109,
+    110,
+    111
+   ],
+   "summary": "凝出火焰大剑，合力“烈焰斩”砍断总钢索，抓娃娃怪还原为破损抓娃娃机",
+   "anchor_term": "烈焰斩"
+  },
+  {
+   "scene": 3,
+   "type": "情感",
+   "line_nos": [
+    112
+   ],
+   "summary": "大彪小智顶着毛绒玩具滚出；狮牙超人落地，炎狮神将持剑立于身后",
+   "anchor_term": "滚了出来"
+  },
+  {
+   "scene": 4,
+   "type": "喜剧",
+   "line_nos": [
+    118,
+    119,
+    120
+   ],
+   "summary": "大彪小智眼冒星星要签名（签在眼镜上）",
+   "anchor_term": "签名"
+  },
+  {
+   "scene": 4,
+   "type": "信息",
+   "line_nos": [
+    121,
+    122
+   ],
+   "summary": "弹珠滚到狮牙超人脚边；断爪弹出晶石碎片",
+   "anchor_term": "碎片"
+  },
+  {
+   "scene": 4,
+   "type": "转折",
+   "line_nos": [
+    123,
+    124
+   ],
+   "summary": "翼刃兽形掠下切换机甲形态挡在碎片前：“你们打怪我收货”",
+   "anchor_term": "收货"
+  },
+  {
+   "scene": 4,
+   "type": "战斗",
+   "line_nos": [
+    125,
+    126,
+    127,
+    128,
+    129
+   ],
+   "summary": "炎狮神将护住同学；翼刃突袭划伤其左肩，削掉半张价签只剩“5”",
+   "anchor_term": "划痕"
+  },
+  {
+   "scene": 4,
+   "type": "转折",
+   "line_nos": [
+    130,
+    131,
+    132,
+    133
+   ],
+   "summary": "狮牙超人趁乱掉包：拿走碎片、放下弹珠；翼刃抄走弹珠飞走",
+   "anchor_term": "掉包"
+  },
+  {
+   "scene": 4,
+   "type": "喜剧",
+   "line_nos": [
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140
+   ],
+   "summary": "炎狮懊恼，狮牙超人亮出碎片；翼刃远处发现是弹珠尖叫，大彪笑得打滚",
+   "anchor_term": "弹——珠"
+  },
+  {
+   "scene": 4,
+   "type": "情感",
+   "line_nos": [
+    141,
+    142
+   ],
+   "summary": "小智原谅：能骗到坏蛋，弹珠就是真正的宝贝",
+   "anchor_term": "宝贝"
+  },
+  {
+   "scene": 4,
+   "type": "变形",
+   "line_nos": [
+    143
+   ],
+   "summary": "炎狮缩回迷你形态（左肩划痕、半张“5”价签）；阿呜躲到摊位后解除变身",
+   "anchor_term": "解除变身"
+  },
+  {
+   "scene": 4,
+   "type": "情感",
+   "line_nos": [
+    144,
+    145,
+    146
+   ],
+   "summary": "妈妈奔来搂住阿呜检查，看到额头创可贴手发抖",
+   "anchor_term": "怎么又是头"
+  },
+  {
+   "scene": 4,
+   "type": "悬念",
+   "line_nos": [
+    147,
+    148,
+    149,
+    150,
+    151
+   ],
+   "summary": "妈妈怀疑迷你炎狮的划痕与半张价签，阿呜谎称“同款贴纸”",
+   "anchor_term": "同款"
+  },
+  {
+   "scene": 4,
+   "type": "情感",
+   "line_nos": [
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+   ],
+   "summary": "妈妈要降价三块卖掉，阿呜坚决不卖；妈妈揭下价签：“无价之宝”",
+   "anchor_term": "无价之宝"
+  },
+  {
+   "scene": 4,
+   "type": "情感",
+   "line_nos": [
+    159,
+    160,
+    161,
+    162
+   ],
+   "summary": "傍晚房间：阿呜给炎狮左肩划痕贴小恐龙创可贴，“同款”",
+   "anchor_term": "封印符"
+  },
+  {
+   "scene": 4,
+   "type": "情感",
+   "line_nos": [
+    163,
+    164,
+    165
+   ],
+   "summary": "炎狮说听到“不卖”时胸口有点热，阿呜脸红打岔",
+   "anchor_term": "发炎"
+  },
+  {
+   "scene": 4,
+   "type": "悬念",
+   "line_nos": [
+    166,
+    167,
+    168
+   ],
+   "summary": "手环闪过四个模糊伙伴身影，阿呜心里空空，炎狮悄悄挪近（伏笔）",
+   "anchor_term": "四个"
+  },
+  {
+   "scene": 4,
+   "type": "喜剧",
+   "line_nos": [
+    169,
+    170,
+    171,
+    172
+   ],
+   "summary": "妈妈喊吃芹菜炒肉丝，阿呜崩溃，炎狮面罩嘴角上翘",
+   "anchor_term": "芹菜"
+  }
+ ],
+ "new_states": {
+  "抓娃娃机::原形态": {
+   "character": "抓娃娃机",
+   "form": "原形态（被污染前）",
+   "aliases": [
+    "抓娃娃机",
+    "粉色旧抓娃娃机"
+   ],
+   "identity": {
+    "value": "操场角落的粉色旧抓娃娃机，胖叔看管；“爪子一到顶就松开”",
+    "source": "EP03 S:29,48"
+   },
+   "colors": {
+    "value": "粉色机身，透明玻璃箱，彩灯",
+    "source": "S:29；彩灯 S:58"
+   },
+   "features": {
+    "value": "玻璃箱里堆满毛绒玩具，顶部机械爪，正面投币口",
+    "source": "S:29,58"
+   },
+   "reference_image": {
+    "status": "MISSING"
+   },
+   "provisional_size": {
+    "height_cm": 180,
+    "provisional": true,
+    "source": "临时"
+   },
+   "relative_scale": {
+    "relative_to": "阿呜::普通儿童形态",
+    "ratio": 1.33
+   },
+   "joints": {
+    "value": "机械爪滑轨",
+    "source": "临时"
+   },
+   "weapons": {
+    "value": "无",
+    "source": "—"
+   },
+   "damage": {
+    "value": "无",
+    "source": "—"
+   },
+   "transform_lineage": {
+    "value": "被晶石碎片污染后变形为 抓娃娃怪::晶兽形态",
+    "source": "S:57-58"
+   },
+   "required_tokens": [
+    "抓娃娃机",
+    "粉色",
+    "玻璃箱",
+    "毛绒玩具",
+    "临时"
+   ],
+   "scenes": [
+    2
+   ],
+   "episode": "EP03"
+  },
+  "抓娃娃怪::晶兽形态": {
+   "character": "抓娃娃怪",
+   "form": "晶兽形态",
+   "aliases": [
+    "抓娃娃怪",
+    "晶兽"
+   ],
+   "identity": {
+    "value": "被晶石碎片污染的抓娃娃机晶兽，喇叭重复电子音“再来一次”，守“投币→倒计时”的规矩",
+    "source": "EP03 S:57-111"
+   },
+   "colors": {
+    "value": "粉色机身泛暗紫光，彩灯变血红色（投币后变绿色）",
+    "source": "S:57-58,105"
+   },
+   "features": {
+    "value": "底座伸出四条粗短金属腿，顶上机械爪伸长为三根巨大钩爪（由一根总钢索连接），玻璃箱成为圆鼓鼓的透明肚子（内有毛绒玩具），胸前投币口一闪一闪像嘴",
+    "source": "S:58,65,95-97"
+   },
+   "reference_image": {
+    "status": "MISSING"
+   },
+   "provisional_size": {
+    "standing_height_m": 20,
+    "provisional": false,
+    "approved": true,
+    "source": "用户裁决 2026-10-20（SKILL_SUPPLEMENT §M2）：抓娃娃机变身后的怪兽身高固定 20m，正式值"
+   },
+   "relative_scale": {
+    "relative_to": "阿呜::普通儿童形态",
+    "ratio": 14.8,
+    "note": "正式：站高20m，约为阿呜（1.35m）的14.8倍、炎狮神将（12m，临时）的1.67倍；可提起肩高约6m的机械雄狮"
+   },
+   "joints": {
+    "value": "四条金属腿关节、钩爪关节",
+    "source": "临时"
+   },
+   "weapons": {
+    "value": "三根巨大钩爪（抓取、砸地）",
+    "source": "S:59,62,77,88"
+   },
+   "damage": {
+    "value": "总钢索被烈焰斩砍断",
+    "source": "S:111"
+   },
+   "transform_lineage": {
+    "value": "由 抓娃娃机::原形态 变形；被击败后缩小还原为 抓娃娃机::恢复形态",
+    "source": "S:58,111"
+   },
+   "required_tokens": [
+    "抓娃娃怪",
+    "金属腿",
+    "钩爪",
+    "玻璃",
+    "投币口"
+   ],
+   "scenes": [
+    2,
+    3
+   ],
+   "episode": "EP03",
+   "ambiguity": "已由用户裁决：变身后身高固定20m（§M2）"
+  },
+  "抓娃娃机::恢复形态": {
+   "character": "抓娃娃机",
+   "form": "恢复形态（净化后，破损）",
+   "aliases": [
+    "破损的抓娃娃机"
+   ],
+   "identity": {
+    "value": "被击败后还原的抓娃娃机",
+    "source": "EP03 S:111"
+   },
+   "colors": {
+    "value": "粉色机身，彩灯坏了一半",
+    "source": "S:111"
+   },
+   "features": {
+    "value": "机械爪断成两截耷拉着，玻璃箱正面一道长长的斜裂缝；顶盖可弹开",
+    "source": "S:111-112"
+   },
+   "reference_image": {
+    "status": "MISSING"
+   },
+   "provisional_size": {
+    "height_cm": 180,
+    "provisional": true,
+    "source": "临时"
+   },
+   "relative_scale": {
+    "relative_to": "阿呜::普通儿童形态",
+    "ratio": 1.33
+   },
+   "joints": {
+    "value": "—",
+    "source": "临时"
+   },
+   "weapons": {
+    "value": "无",
+    "source": "—"
+   },
+   "damage": {
+    "value": "爪断两截、玻璃斜裂缝、彩灯坏一半",
+    "source": "S:111"
+   },
+   "transform_lineage": {
+    "value": "由 抓娃娃怪::晶兽形态 还原",
+    "source": "S:111"
+   },
+   "required_tokens": [
+    "抓娃娃机",
+    "粉色",
+    "斜",
+    "临时"
+   ],
+   "scenes": [
+    3,
+    4
+   ],
+   "episode": "EP03"
+  },
+  "胖叔::日常形态": {
+   "character": "胖叔",
+   "form": "日常形态",
+   "aliases": [
+    "胖叔"
+   ],
+   "identity": {
+    "value": "看管抓娃娃机的胖大叔，无台词",
+    "source": "EP03 S:29,57"
+   },
+   "colors": {
+    "value": "临时：灰色背心外套、深色长裤",
+    "source": "临时"
+   },
+   "features": {
+    "value": "圆胖身材，坐小板凳打哈欠；踢机器后吓得连滚带爬",
+    "source": "S:29,57"
+   },
+   "reference_image": {
+    "status": "MISSING"
+   },
+   "provisional_size": {
+    "height_cm": 172,
+    "provisional": true,
+    "source": "临时"
+   },
+   "relative_scale": {
+    "relative_to": "阿呜::普通儿童形态",
+    "ratio": 1.27
+   },
+   "joints": {
+    "value": "人类",
+    "source": "临时"
+   },
+   "weapons": {
+    "value": "无",
+    "source": "—"
+   },
+   "damage": {
+    "value": "无",
+    "source": "—"
+   },
+   "transform_lineage": {
+    "value": "无",
+    "source": "—"
+   },
+   "required_tokens": [
+    "胖叔",
+    "临时"
+   ],
+   "scenes": [
+    2
+   ],
+   "episode": "EP03"
+  },
+  "市集群众::群演": {
+   "character": "市集群众",
+   "form": "群演",
+   "aliases": [
+    "市集群众",
+    "小朋友和家长"
+   ],
+   "identity": {
+    "value": "跳蚤市场的小朋友与家长",
+    "source": "EP03 S:29,60"
+   },
+   "colors": {
+    "value": "临时：日常便服",
+    "source": "临时"
+   },
+   "features": {
+    "value": "远景/中景群演，尖叫疏散",
+    "source": "S:60,66"
+   },
+   "reference_image": {
+    "status": "MISSING"
+   },
+   "provisional_size": {
+    "height_cm": 135,
+    "provisional": true,
+    "source": "临时"
+   },
+   "relative_scale": {
+    "relative_to": "阿呜::普通儿童形态",
+    "ratio": 1.0,
+    "note": "儿童约135cm，家长约165cm（临时）"
+   },
+   "joints": {
+    "value": "人类",
+    "source": "临时"
+   },
+   "weapons": {
+    "value": "无",
+    "source": "—"
+   },
+   "damage": {
+    "value": "无",
+    "source": "—"
+   },
+   "transform_lineage": {
+    "value": "无",
+    "source": "—"
+   },
+   "required_tokens": [
+    "群",
+    "临时"
+   ],
+   "scenes": [
+    2
+   ],
+   "episode": "EP03"
+  }
+ },
+ "state_amendments": [],
+ "state_notes": [
+  "继承自 EP02 的状态 scenes 字段指 EP02 场次，EP03 中仅作参考。",
+  "EP03 动态标记（不新建状态，提示词按段写明）：阿呜额头小恐龙创可贴（L23 起，变身时被头盔遮住 L75，解除变身后露出 L143）；炎狮胸口“5元”圆形价签（L11 贴上，巨大化时同步变大 L80，人形时被挤皱 L93，被翼刃削掉一半只剩“5” L128，L156 被妈妈揭下）；炎狮神将/迷你炎狮左肩划痕（L128 起，L160 贴上小恐龙创可贴）。",
+  "翼刃（机甲/兽）、狮牙超人、驾驶空间、炎狮三形态均沿用 EP02 状态库尺寸（临时）。"
+ ],
+ "notes": [
+  "场1“景：阿呜家阿呜房间、客厅”一场两地点；场4“景：学校操场；阿呜家阿呜房间”含“转场”到傍晚房间：分段时需按地点拆段，待确认是否拆为两场。",
+  "新称谓“铠兽”（L21 远古铠兽武将、L79 铠兽战士、L93/L107 铠兽图腾、L165 铠兽）与 EP02“神武铠兽/神武机神”等称呼的关系待确认；提示词按状态库统一称呼。",
+  "L94 炎狮自称“神武机甲形态——炎狮神将”，与状态库 炎狮::人形战斗机甲 对应（别名 炎狮神将）。",
+  "抓娃娃怪变身后身高 20m（用户已裁决，§M2）；需能提起肩高约6m的机械雄狮（L88）。",
+  "L59/L105/L108/L111 喇叭电子音按可听对白补入（manual），待用户确认是否计入对白。",
+  "胖叔无台词；市集群众为群演。"
+ ]
+}

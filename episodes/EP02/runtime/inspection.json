@@ -1,0 +1,34 @@
+{
+  "world": {
+    "exists": true,
+    "filename": "世界观设定.docx",
+    "characters": [
+      "阿呜",
+      "狮心",
+      "银铃",
+      "猩吉",
+      "非攻",
+      "九尾",
+      "棘暴",
+      "翼刃",
+      "犼"
+    ],
+    "note": "来自世界观；没有凭空设定机体厘米尺寸"
+  },
+  "skill": {
+    "exists": true,
+    "name": "seedance-3d-mecha-independent-director-pro",
+    "has_15s_limit": true,
+    "has_structure": true,
+    "music_rule": true
+  },
+  "script": {
+    "exists": true,
+    "filename": "第二集_失忆的英雄.txt",
+    "units": 280
+  },
+  "assets": {},
+  "state_locks": {},
+  "status": "READY_TO_ANALYZE",
+  "note": "世界观/Skill/单集剧本已导入；当前缺少正式角色参考图与形态尺寸，概念提示词必须标注为临时设定。"
+}

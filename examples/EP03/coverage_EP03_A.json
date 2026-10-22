@@ -1,0 +1,12 @@
+{
+ "segments": 80,
+ "total_seconds": 745,
+ "declared_seconds": 745,
+ "dialogue_total": 73,
+ "dialogue_text_missing": [],
+ "dialogue_line_missing": [],
+ "events_total": 50,
+ "events_line_missing": [],
+ "events_anchor_missing": [],
+ "hard_qc_pass": 80
+}

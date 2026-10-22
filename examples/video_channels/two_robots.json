@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "S001",
+      "seconds": 5,
+      "ratio": "16:9",
+      "prompt": "5秒固定全身双人镜头。{{asset:红色方头机器人}}在画面左侧挥右手一次，{{asset:蓝色圆头机器人}}在画面右侧转头看它。保持各自外形与颜色，无对白、无字幕、无背景音乐。",
+      "images": [
+        {
+          "name": "红色方头机器人",
+          "path": "../../output/api_tests/runninghub_h3_20261021/red_robot.png"
+        },
+        {
+          "name": "蓝色圆头机器人",
+          "path": "../../output/api_tests/runninghub_h3_20261021/blue_robot.png"
+        }
+      ]
+    }
+  ]
+}

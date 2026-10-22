@@ -1,0 +1,21 @@
+{
+  "runninghub": {
+    "app_id": "2085304953094107137",
+    "instance_type": "plus",
+    "resolution": "720p"
+  },
+  "jimeng": {
+    "executable": ".tools/dreamina/dreamina.exe",
+    "resolution": "720p",
+    "model_version": "seedance2.0mini"
+  },
+  "batch": {
+    "primary": "jimeng",
+    "fallback": "runninghub",
+    "jimeng_workers": 2,
+    "runninghub_workers": 5,
+    "poll_interval_seconds": 20,
+    "max_wait_seconds": 1800,
+    "max_query_errors": 3
+  }
+}

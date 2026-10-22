@@ -1,0 +1,199 @@
+{
+  "stage": "06_continuity",
+  "run_id": "smoke",
+  "input_packet_sha256": "da7a0f6f488e69fc1c0d55f356b9150d3afbb135c2c1251882bac585f842ad5f",
+  "generator": {
+    "who": "Grok Bot 内部 AI 工作者（阶段1工作者，充当导演模型；非程序 API 调用）",
+    "mode": "external_model_import",
+    "generated_at": "2026-10-20T03:11:58+00:00",
+    "seed": null,
+    "temperature": null,
+    "notes": "无可控 seed/temperature；内容由工作者阅读输入包后撰写"
+  },
+  "segments": [
+    {
+      "id": 1,
+      "start_state": {
+        "阿呜::普通儿童形态": {
+          "position": "餐厅入口，画面右侧，正走进来",
+          "facing": "朝画面左（厨房方向）",
+          "holding": "右手拎白色塑料袋（内有酱油瓶）",
+          "condition": "轻松，书包未背；炎狮趴在其背上"
+        },
+        "妈妈::日常形态": {
+          "position": "开放式厨房操作台前，画面左侧",
+          "facing": "背对镜头朝灶台",
+          "holding": "锅铲",
+          "condition": "系墨绿围裙，心情平常"
+        },
+        "炎狮::迷你人形机甲": {
+          "position": "趴在阿呜后背肩胛处",
+          "facing": "脸贴阿呜后背",
+          "holding": "无",
+          "condition": "隐藏，妈妈看不见"
+        }
+      },
+      "end_state": {
+        "阿呜::普通儿童形态": {
+          "position": "餐厅与厨房之间，画面右侧，距妈妈约1.2m",
+          "facing": "朝画面左看妈妈",
+          "holding": "空手（袋子已交给妈妈）",
+          "condition": "还没意识到闯祸"
+        },
+        "妈妈::日常形态": {
+          "position": "厨房操作台前，画面左侧，转身朝向阿呜",
+          "facing": "朝画面右",
+          "holding": "左手提着漏光的塑料袋",
+          "condition": "脸色刚沉下来，准备发火"
+        },
+        "炎狮::迷你人形机甲": {
+          "position": "趴在阿呜后背肩胛处",
+          "facing": "脸贴阿呜后背",
+          "holding": "无",
+          "condition": "隐藏，妈妈看不见"
+        }
+      },
+      "screen_direction": "摄影轴线沿厨房—餐厅入口东西向，摄影机在南侧（餐桌一侧）；妈妈恒在画面左、阿呜恒在画面右，不越轴",
+      "lighting": "傍晚：窗外橙色夕阳从画面右后方斜入，厨房顶灯暖白补光",
+      "transitions": []
+    },
+    {
+      "id": 2,
+      "start_state": {
+        "阿呜::普通儿童形态": {
+          "position": "餐厅与厨房之间，画面右侧，距妈妈约1.2m",
+          "facing": "朝画面左看妈妈",
+          "holding": "空手（袋子已交给妈妈）",
+          "condition": "还没意识到闯祸"
+        },
+        "妈妈::日常形态": {
+          "position": "厨房操作台前，画面左侧，转身朝向阿呜",
+          "facing": "朝画面右",
+          "holding": "左手提着漏光的塑料袋",
+          "condition": "脸色刚沉下来，准备发火"
+        },
+        "炎狮::迷你人形机甲": {
+          "position": "趴在阿呜后背肩胛处",
+          "facing": "脸贴阿呜后背",
+          "holding": "无",
+          "condition": "隐藏，妈妈看不见"
+        }
+      },
+      "end_state": {
+        "阿呜::普通儿童形态": {
+          "position": "同一位置，画面右侧，距妈妈约1.2m",
+          "facing": "正面朝妈妈",
+          "holding": "空手，双手举在胸前",
+          "condition": "缩脖僵住"
+        },
+        "妈妈::日常形态": {
+          "position": "画面左侧，面向阿呜",
+          "facing": "朝画面右",
+          "holding": "左手提袋，右手高举停在半空",
+          "condition": "怒容定格"
+        },
+        "炎狮::迷你人形机甲": {
+          "position": "趴在阿呜后背肩胛处",
+          "facing": "脸贴阿呜后背",
+          "holding": "无",
+          "condition": "隐藏，妈妈看不见"
+        }
+      },
+      "screen_direction": "摄影轴线沿厨房—餐厅入口东西向，摄影机在南侧（餐桌一侧）；妈妈恒在画面左、阿呜恒在画面右，不越轴",
+      "lighting": "傍晚：窗外橙色夕阳从画面右后方斜入，厨房顶灯暖白补光",
+      "transitions": []
+    },
+    {
+      "id": 3,
+      "start_state": {
+        "阿呜::普通儿童形态": {
+          "position": "同一位置，画面右侧，距妈妈约1.2m",
+          "facing": "正面朝妈妈",
+          "holding": "空手，双手举在胸前",
+          "condition": "缩脖僵住"
+        },
+        "妈妈::日常形态": {
+          "position": "画面左侧，面向阿呜",
+          "facing": "朝画面右",
+          "holding": "左手提袋，右手高举停在半空",
+          "condition": "怒容定格"
+        },
+        "炎狮::迷你人形机甲": {
+          "position": "趴在阿呜后背肩胛处",
+          "facing": "脸贴阿呜后背",
+          "holding": "无",
+          "condition": "隐藏，妈妈看不见"
+        }
+      },
+      "end_state": {
+        "阿呜::普通儿童形态": {
+          "position": "画面右侧原地",
+          "facing": "望向妈妈背影",
+          "holding": "空手，右手挠头后放下",
+          "condition": "疑惑"
+        },
+        "妈妈::日常形态": {
+          "position": "转回厨房操作台，画面左侧",
+          "facing": "背对阿呜朝砧板",
+          "holding": "右手菜刀",
+          "condition": "用力剁芹菜，压抑怒气"
+        },
+        "炎狮::迷你人形机甲": {
+          "position": "趴在阿呜后背肩胛处",
+          "facing": "脸贴阿呜后背",
+          "holding": "无",
+          "condition": "隐藏，妈妈看不见"
+        }
+      },
+      "screen_direction": "摄影轴线沿厨房—餐厅入口东西向，摄影机在南侧（餐桌一侧）；妈妈恒在画面左、阿呜恒在画面右，不越轴",
+      "lighting": "傍晚：窗外橙色夕阳从画面右后方斜入，厨房顶灯暖白补光",
+      "transitions": []
+    },
+    {
+      "id": 4,
+      "start_state": {
+        "阿呜::普通儿童形态": {
+          "position": "画面右侧原地",
+          "facing": "望向妈妈背影",
+          "holding": "空手，右手挠头后放下",
+          "condition": "疑惑"
+        },
+        "妈妈::日常形态": {
+          "position": "转回厨房操作台，画面左侧",
+          "facing": "背对阿呜朝砧板",
+          "holding": "右手菜刀",
+          "condition": "用力剁芹菜，压抑怒气"
+        },
+        "炎狮::迷你人形机甲": {
+          "position": "趴在阿呜后背肩胛处",
+          "facing": "脸贴阿呜后背",
+          "holding": "无",
+          "condition": "隐藏，妈妈看不见"
+        }
+      },
+      "end_state": {
+        "阿呜::普通儿童形态": {
+          "position": "画面右侧原地",
+          "facing": "正面朝妈妈背影",
+          "holding": "右手反扣身后按住炎狮",
+          "condition": "身体紧绷"
+        },
+        "妈妈::日常形态": {
+          "position": "厨房操作台，画面左侧",
+          "facing": "背对阿呜",
+          "holding": "菜刀",
+          "condition": "未察觉，仍在切菜"
+        },
+        "炎狮::迷你人形机甲": {
+          "position": "被阿呜按在其后腰背后",
+          "facing": "朝下",
+          "holding": "无",
+          "condition": "被藏住，话没说完"
+        }
+      },
+      "screen_direction": "摄影轴线沿厨房—餐厅入口东西向，摄影机在南侧（餐桌一侧）；妈妈恒在画面左、阿呜恒在画面右，不越轴",
+      "lighting": "傍晚：窗外橙色夕阳从画面右后方斜入，厨房顶灯暖白补光",
+      "transitions": []
+    }
+  ]
+}

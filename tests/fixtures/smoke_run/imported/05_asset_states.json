@@ -1,0 +1,28 @@
+{
+  "stage": "05_asset_states",
+  "run_id": "smoke",
+  "input_packet_sha256": "d298ca5b136a02a9f47b3547753277d6ba81cc19ee1632649e4bfbed3742e32d",
+  "generator": {
+    "who": "Grok Bot 内部 AI 工作者（阶段1工作者，充当导演模型；非程序 API 调用）",
+    "mode": "external_model_import",
+    "generated_at": "2026-10-20T03:11:58+00:00",
+    "seed": null,
+    "temperature": null,
+    "notes": "无可控 seed/temperature；内容由工作者阅读输入包后撰写"
+  },
+  "states_used": [
+    "阿呜::普通儿童形态",
+    "妈妈::日常形态",
+    "炎狮::迷你人形机甲"
+  ],
+  "new_states": {},
+  "amendments": [],
+  "props": [
+    "酱油瓶与塑料袋（瓶底开裂、几乎漏光）",
+    "菜刀与木砧板、待切的芹菜（临时：场1 L14 切菜对象未写明，取 L18 芹菜炒肉丝的芹菜）",
+    "餐桌上几道家常菜"
+  ],
+  "sets": [
+    "阿呜家餐厅/开放式厨房（傍晚，暖色室内光；临时布局：画面左为开放式厨房操作台，画面右为餐厅入口与餐桌）"
+  ]
+}

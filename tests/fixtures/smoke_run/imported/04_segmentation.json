@@ -1,0 +1,106 @@
+{
+  "stage": "04_segmentation",
+  "run_id": "smoke",
+  "input_packet_sha256": "9b6d43261cb2b2c715aa9b0ef9ab178ee07f7aaeb8b23b3e466cb77745b54ef9",
+  "generator": {
+    "who": "Grok Bot 内部 AI 工作者（阶段1工作者，充当导演模型；非程序 API 调用）",
+    "mode": "external_model_import",
+    "generated_at": "2026-10-20T03:11:58+00:00",
+    "seed": null,
+    "temperature": null,
+    "notes": "无可控 seed/temperature；内容由工作者阅读输入包后撰写"
+  },
+  "segments": [
+    {
+      "id": 1,
+      "scene": 1,
+      "line_start": 6,
+      "line_end": 8,
+      "seconds": 9,
+      "dialogue_ids": [
+        "D001"
+      ],
+      "event_ids": [
+        "E01"
+      ],
+      "characters": [
+        "阿呜::普通儿童形态",
+        "妈妈::日常形态",
+        "炎狮::迷你人形机甲"
+      ],
+      "emotion": "轻松→意外",
+      "dramatic_purpose": "建立温馨餐厅与母子日常，揭示酱油几乎漏光的小闯祸",
+      "camera_intent": "先建立餐厅空间与两人站位，再用插入特写让观众看清瓶底裂口",
+      "split_reason": "以妈妈‘当场变脸’为落点结束，下一段从怒吼开始"
+    },
+    {
+      "id": 2,
+      "scene": 1,
+      "line_start": 9,
+      "line_end": 11,
+      "seconds": 8,
+      "dialogue_ids": [
+        "D002",
+        "D003"
+      ],
+      "event_ids": [
+        "E02"
+      ],
+      "characters": [
+        "阿呜::普通儿童形态",
+        "妈妈::日常形态",
+        "炎狮::迷你人形机甲"
+      ],
+      "emotion": "怒气蓄力→恐惧僵住",
+      "dramatic_purpose": "喜剧张力顶点：妈妈举手要发作，阿呜吓僵，手停在半空",
+      "camera_intent": "低角度放大妈妈气势，反打阿呜僵住的小体量",
+      "split_reason": "手停在半空是完整的‘悬停’落点，强忍转笑放到下一段"
+    },
+    {
+      "id": 3,
+      "scene": 1,
+      "line_start": 12,
+      "line_end": 14,
+      "seconds": 14,
+      "dialogue_ids": [
+        "D004",
+        "D005"
+      ],
+      "event_ids": [
+        "E02",
+        "E03"
+      ],
+      "characters": [
+        "阿呜::普通儿童形态",
+        "妈妈::日常形态",
+        "炎狮::迷你人形机甲"
+      ],
+      "emotion": "强忍的温柔+压抑怒气",
+      "dramatic_purpose": "妈妈硬挤微笑说没关系；阿呜低声疑惑；剁菜声加倍外化怒气",
+      "camera_intent": "妈妈面部近景承担表演，切到阿呜反应，再用剁菜特写做笑点标点",
+      "split_reason": "剁菜三刀是本拍落点；炎狮探头为新的事件（v2：冒烟QC发现妈妈慢速台词+阿呜自语+三刀剁菜在13秒内塞不下，延长为14秒，不删内容）"
+    },
+    {
+      "id": 4,
+      "scene": 1,
+      "line_start": 15,
+      "line_end": 17,
+      "seconds": 7,
+      "dialogue_ids": [
+        "D006"
+      ],
+      "event_ids": [
+        "E04"
+      ],
+      "characters": [
+        "阿呜::普通儿童形态",
+        "妈妈::日常形态",
+        "炎狮::迷你人形机甲"
+      ],
+      "emotion": "惊慌",
+      "dramatic_purpose": "炎狮一本正经打招呼被打断，阿呜一把抓住藏到身后",
+      "camera_intent": "妈妈背对切菜的前景+阿呜肩后探头的中景，抓藏用急推强调",
+      "split_reason": "炎狮被藏好、妈妈尚未转身为落点"
+    }
+  ]
+}

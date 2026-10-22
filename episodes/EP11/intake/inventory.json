@@ -1,0 +1,222 @@
+{
+  "episode": "EP11",
+  "script_source": "K:\\KS4\\02_script\\E11\\KS2剧本11集「是敌是友」V3_0821_终.docx",
+  "script_sha256": "94f046f3ad40005656855489ccf1aa9955e298113ad441d5be31a39cf84a790f",
+  "docx_structure": {
+    "insertions": 0,
+    "deletions": 0,
+    "images": [
+      "word/media/",
+      "word/media/image1.png",
+      "word/media/image2.png",
+      "word/media/image3.png"
+    ],
+    "tables": 0
+  },
+  "assets_source": "K:/KS4/04_assets/EP11",
+  "ignored_files": [
+    "K:\\KS4\\04_assets\\EP11\\人物\\Thumbs.db",
+    "K:\\KS4\\04_assets\\EP11\\场景\\废弃大楼\\Thumbs.db"
+  ],
+  "assets": [
+    {
+      "id": "A01",
+      "path": "K:\\KS4\\04_assets\\EP11\\人物\\03_狮牙超人三视图.png",
+      "relative": "人物\\03_狮牙超人三视图.png",
+      "bytes": 10203154,
+      "modified": 1784856055.0,
+      "width": 5200,
+      "height": 3003,
+      "format": "PNG",
+      "sha256": "799573e2cd953ccd03d6e824f78d21fa0727d41d71c9bc1171636bb9cb13ec70"
+    },
+    {
+      "id": "A02",
+      "path": "K:\\KS4\\04_assets\\EP11\\人物\\E11玩具店店员.jpg",
+      "relative": "人物\\E11玩具店店员.jpg",
+      "bytes": 1921490,
+      "modified": 1791617655.0,
+      "width": 5504,
+      "height": 3072,
+      "format": "JPEG",
+      "sha256": "01291fa0db95344f4aed4184324db2347e2051054dd9bc09ac6ee3c2805cc95a"
+    },
+    {
+      "id": "A03",
+      "path": "K:\\KS4\\04_assets\\EP11\\人物\\大彪角色模卡.png",
+      "relative": "人物\\大彪角色模卡.png",
+      "bytes": 4358927,
+      "modified": 1782717718.0,
+      "width": 2752,
+      "height": 1536,
+      "format": "PNG",
+      "sha256": "bed498aaaf347bf5491e7dd219a9cfcc8ec6c8a0e5de2dd2c7df9e4825265f09"
+    },
+    {
+      "id": "A04",
+      "path": "K:\\KS4\\04_assets\\EP11\\人物\\小智角色模卡.png",
+      "relative": "人物\\小智角色模卡.png",
+      "bytes": 5108345,
+      "modified": 1782725083.0,
+      "width": 2752,
+      "height": 1536,
+      "format": "PNG",
+      "sha256": "7111fd2326460358fa85c83abc8b95710017dee192908c5ea55d7fbdfdc705e1"
+    },
+    {
+      "id": "A05",
+      "path": "K:\\KS4\\04_assets\\EP11\\人物\\清洁机器人晶兽模卡.png",
+      "relative": "人物\\清洁机器人晶兽模卡.png",
+      "bytes": 19976188,
+      "modified": 1789870070.0,
+      "width": 5000,
+      "height": 4000,
+      "format": "PNG",
+      "sha256": "f13f19c25ead52593004391508e5b860b327c2e83ac96f734df22908bbc387b0"
+    },
+    {
+      "id": "A06",
+      "path": "K:\\KS4\\04_assets\\EP11\\人物\\清洁机器人模卡.png",
+      "relative": "人物\\清洁机器人模卡.png",
+      "bytes": 13810934,
+      "modified": 1789869148.0,
+      "width": 5000,
+      "height": 4000,
+      "format": "PNG",
+      "sha256": "6c8640edaa1609b097c7fab5d41df8ea288bf9277565b3cd4a381a4d81c314bb"
+    },
+    {
+      "id": "A07",
+      "path": "K:\\KS4\\04_assets\\EP11\\人物\\通用路人\\一堆通用路人.jpg",
+      "relative": "人物\\通用路人\\一堆通用路人.jpg",
+      "bytes": 1257644,
+      "modified": 1786331386.3212876,
+      "width": 5999,
+      "height": 3582,
+      "format": "JPEG",
+      "sha256": "92d54ff7f6e39876a566cd087df6dbc53f534b5163cc70ba19702bac2d8d7451"
+    },
+    {
+      "id": "A08",
+      "path": "K:\\KS4\\04_assets\\EP11\\人物\\阿呜_戴手表版.png",
+      "relative": "人物\\阿呜_戴手表版.png",
+      "bytes": 16345859,
+      "modified": 1787563501.0,
+      "width": 5563,
+      "height": 3410,
+      "format": "PNG",
+      "sha256": "b3b14b96d02f6f4e2da5074b6582481925cab04958879dda7390295275235587"
+    },
+    {
+      "id": "A09",
+      "path": "K:\\KS4\\04_assets\\EP11\\人物\\阿呜_无手表版.png",
+      "relative": "人物\\阿呜_无手表版.png",
+      "bytes": 16773954,
+      "modified": 1787120963.1864724,
+      "width": 5563,
+      "height": 3410,
+      "format": "PNG",
+      "sha256": "3f5de6b3785a0dbc564f9255d5616c2ef50caf412fdce1b9f520eebf37dc7638"
+    },
+    {
+      "id": "A10",
+      "path": "K:\\KS4\\04_assets\\EP11\\人物\\阿呜妈妈.png",
+      "relative": "人物\\阿呜妈妈.png",
+      "bytes": 7155992,
+      "modified": 1787119944.0,
+      "width": 3840,
+      "height": 2160,
+      "format": "PNG",
+      "sha256": "9c2e3baba88e8d843b5702597bd890a9bcd4e621017d0f8daf31f224ef0492cb"
+    },
+    {
+      "id": "A11",
+      "path": "K:\\KS4\\04_assets\\EP11\\场景\\广场玩具店外\\广场玩具店外.jpg",
+      "relative": "场景\\广场玩具店外\\广场玩具店外.jpg",
+      "bytes": 3796619,
+      "modified": 1791538644.0,
+      "width": 5504,
+      "height": 3072,
+      "format": "JPEG",
+      "sha256": "9c48c60d1a3c05fe6f19ca3a40fbf02600c5fc0f6fad93693ea9853691f4ca37"
+    },
+    {
+      "id": "A12",
+      "path": "K:\\KS4\\04_assets\\EP11\\场景\\广场玩具店外\\广场玩具店外反打.jpg",
+      "relative": "场景\\广场玩具店外\\广场玩具店外反打.jpg",
+      "bytes": 3605431,
+      "modified": 1791604103.0,
+      "width": 5504,
+      "height": 3072,
+      "format": "JPEG",
+      "sha256": "dd3af944a1dba71388cb2c00696cee93e279991cd036226a0103cdfe99411e3d"
+    },
+    {
+      "id": "A13",
+      "path": "K:\\KS4\\04_assets\\EP11\\场景\\废弃大楼\\废弃大楼俯瞰.png",
+      "relative": "场景\\废弃大楼\\废弃大楼俯瞰.png",
+      "bytes": 11311604,
+      "modified": 1791537027.0,
+      "width": 3840,
+      "height": 2161,
+      "format": "PNG",
+      "sha256": "eae2c5a7ea6f2b50be780b6c64db7be13c52e4957ed4bc2d6be74bf48cb02db2"
+    },
+    {
+      "id": "A14",
+      "path": "K:\\KS4\\04_assets\\EP11\\场景\\废弃大楼\\废弃大楼顶层.jpg",
+      "relative": "场景\\废弃大楼\\废弃大楼顶层.jpg",
+      "bytes": 3219773,
+      "modified": 1791535308.0,
+      "width": 5504,
+      "height": 3072,
+      "format": "JPEG",
+      "sha256": "d8ed14c60cb1148a03800d2356dbecb75ab83ac6202a372b461eb758a7d56cb1"
+    },
+    {
+      "id": "A15",
+      "path": "K:\\KS4\\04_assets\\EP11\\场景\\玩具店\\玩具店.jpg",
+      "relative": "场景\\玩具店\\玩具店.jpg",
+      "bytes": 8621497,
+      "modified": 1791612261.0,
+      "width": 5504,
+      "height": 3072,
+      "format": "JPEG",
+      "sha256": "407df0fcbd595d2a0dee3dfc877dd126c35fbecc8af278b6e3684a8baa189476"
+    },
+    {
+      "id": "A16",
+      "path": "K:\\KS4\\04_assets\\EP11\\场景\\玩具店\\玩具店反打.jpg",
+      "relative": "场景\\玩具店\\玩具店反打.jpg",
+      "bytes": 3171810,
+      "modified": 1791614388.0,
+      "width": 5504,
+      "height": 3072,
+      "format": "JPEG",
+      "sha256": "0d98d26019ad7db38d7d67b81aa2d589bee5acc3bd7191deef011edcb00a10f4"
+    },
+    {
+      "id": "A17",
+      "path": "K:\\KS4\\04_assets\\EP11\\场景\\玩具店\\玩具店正面图.jpg",
+      "relative": "场景\\玩具店\\玩具店正面图.jpg",
+      "bytes": 3420304,
+      "modified": 1791614015.0,
+      "width": 5504,
+      "height": 3072,
+      "format": "JPEG",
+      "sha256": "4574f4c0afc7ff17261a780fbf4ee43265849139762aa31173f91587ffd5e976"
+    },
+    {
+      "id": "A18",
+      "path": "K:\\KS4\\04_assets\\EP11\\道具\\秒表.png",
+      "relative": "道具\\秒表.png",
+      "bytes": 4866807,
+      "modified": 1785738293.3909945,
+      "width": 2752,
+      "height": 1536,
+      "format": "PNG",
+      "sha256": "037c6f895dd076340d7e97a664690046046079a0252ab64155214ef822897094"
+    }
+  ],
+  "selection_rule": "Latest revision within the same identity/state/view; different states and camera views remain separate; max9 selected images per segment, major assets prioritized"
+}

@@ -1,0 +1,25 @@
+{
+  "stage": "03_duration_estimate",
+  "run_id": "smoke",
+  "input_packet_sha256": "f87337c9ca8c838f51355619b6688bbc93285a0be1692fb4c24a2809323dee6a",
+  "generator": {
+    "who": "Grok Bot 内部 AI 工作者（阶段1工作者，充当导演模型；非程序 API 调用）",
+    "mode": "external_model_import",
+    "generated_at": "2026-10-20T03:07:42+00:00",
+    "seed": null,
+    "temperature": null,
+    "notes": "无可控 seed/temperature；内容由工作者阅读输入包后撰写"
+  },
+  "per_scene": [
+    {
+      "scene": 1,
+      "dialogue_seconds": 18.5,
+      "action_seconds": 15.5,
+      "pause_seconds": 6.0,
+      "total_seconds": 40.0,
+      "basis": "冒烟范围 L6–L17：6句对白共55字，按3.5字/秒约15.7s，另加口型闭合/语气拖长约2.8s≈18.5s；动作：进门与接袋(3s)、瓶底揭示(2s)、举手停住(2.5s)、眉毛抽动深呼吸(2s)、剁菜(2s)、炎狮探头(2s)、抓藏(2s)≈15.5s；反应停顿与笑点落稳约6s。"
+    }
+  ],
+  "total_seconds": 40.0,
+  "deviation_note": "仅冒烟范围，不与全集10分钟目标比较；全集程序启发式估算约930秒（15.5分钟），明显超过世界观‘正片约10分钟’，需用户决定是否删改（本工作者不删内容）。"
+}

@@ -1,0 +1,49 @@
+{
+  "episode": "EP11",
+  "authority": "用户在当前会话明确指定；覆盖冲突的旧比例资料与临时米数",
+  "human": {
+    "阿呜": {
+      "height_m": 1.4,
+      "identity": "小学生"
+    },
+    "狮牙超人": {
+      "transformed_height_m": 20
+    }
+  },
+  "robot_scale": {
+    "mini_m": 0.2,
+    "transformed_m": 20,
+    "characters": [
+      "炎狮",
+      "雷犀",
+      "裂空",
+      "金刚",
+      "棘暴",
+      "翼刃",
+      "狼影"
+    ],
+    "forms": [
+      "兽形态",
+      "人形机甲"
+    ],
+    "note": "20米为用户统一巨大形态尺度；兽形姿态尺寸不擅自细化为肩高或体长"
+  },
+  "staging": {
+    "mini": "玩具尺度，可站阿呜肩膀；与阿呜同框约身高1/7，20cm为数值基准，脚踝处为视觉描述",
+    "rooftop_villains": "棘暴、翼刃均为20米巨大形态；匹配大尺度屋面，不缩小反派迁就场景",
+    "wolf_rescue": "狼影救场依剧情使用巨大兽形态；不加入狼影驾驶员或驾驶舱戏",
+    "weapon_references": "持武器的造型为变身后的巨大形态，不当作迷你持武器形态",
+    "cockpit": "使用本集人形驾驶室参考；不擅自新增缩小变身设定，内外空间不以违背已定尺度的普通座椅同框表达"
+  },
+  "weapon": {
+    "光剑": "烈焰剑",
+    "same_weapon": true,
+    "visuals": "依对应持有者参考呈现，不因同名混用整套角色造型"
+  },
+  "stock_sequences": "无库存惯用镜，需按资产新生成",
+  "max_reference_images_per_segment": 9,
+  "asset_root": "K:\\KS4\\04_assets\\EP11",
+  "asset_inventory": "inventory_updated.json",
+  "asset_count": 44,
+  "status": "材料与比例已确认；未提交视频任务；尚需完成拆镜、提示词及审核"
+}
