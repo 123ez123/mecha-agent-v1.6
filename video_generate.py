@@ -8,6 +8,38 @@ from mecha_tools import video_batch as B
 from mecha_tools import video_assembly as A
 
 
+def audit_manifest(path):
+    """Read-only, per-segment evidence of uploaded image order and prompt slots."""
+    path = Path(path).resolve()
+    manifest = V.read(path)
+    problems = []
+    if manifest.get('source_final_sha256'):
+        source = Path(manifest['source_final'])
+        if not source.is_file() or V.hashlib.sha256(source.read_bytes()).hexdigest() != manifest['source_final_sha256']:
+            problems.append('Final prompt source changed after manifest preparation')
+    if not isinstance(manifest.get('jobs'), list):
+        raise V.VideoError('Manifest jobs must be an array')
+    rows = []
+    seen = set()
+    for job in manifest['jobs']:
+        ident = job.get('id')
+        if ident in seen:
+            rows.append({'id': ident, 'error': 'Duplicate job ID'})
+            continue
+        seen.add(ident)
+        try:
+            normalized = V.normalize_job(job, path.parent)
+            binding = V.audit_image_bindings(normalized['prompt'], normalized['images'])
+            rows.append({'id': ident, 'seconds': normalized['seconds'], 'image_count': len(binding['slots']),
+                         'bindings': binding['slots'], 'warnings': binding['warnings']})
+        except Exception as exc:
+            rows.append({'id': ident, 'error': str(exc)})
+    errors = sum('error' in row for row in rows) + len(problems)
+    return {'ok': errors == 0, 'manifest': str(path), 'jobs': len(rows),
+            'errors': errors, 'warnings': sum(len(row.get('warnings', [])) for row in rows),
+            'problems': problems, 'rows': rows}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
@@ -26,6 +58,9 @@ def main():
     p.add_argument('--final', required=True)
     p.add_argument('--assets', required=True, help='JSON mapping segment ID to named local asset files')
     p.add_argument('--out', required=True)
+    p = sub.add_parser('audit', help='Read-only image/slot and prompt-duration preflight; no generation')
+    p.add_argument('--manifest', required=True)
+    p.add_argument('--out', help='Optional JSON report path')
     p = sub.add_parser('batch', help='Concurrent jimeng-first queue with RunningHub fallback')
     p.add_argument('--manifest', required=True)
     p.add_argument('--state-dir')
@@ -43,7 +78,11 @@ def main():
     p.add_argument('--execute', action='store_true')
     a = parser.parse_args()
     try:
-        if a.action == 'batch':
+        if a.action == 'audit':
+            result = audit_manifest(a.manifest)
+            if a.out:
+                V.write(a.out, result)
+        elif a.action == 'batch':
             result = B.run(a.manifest, a.state_dir, execute=a.execute, overrides={
                 'jimeng_workers': a.jimeng_workers, 'runninghub_workers': a.runninghub_workers,
                 'poll_interval_seconds': a.poll_interval, 'max_wait_seconds': a.max_wait},
@@ -95,7 +134,11 @@ def main():
             state_root = a.state_dir or manifest.parent / 'video_tasks'
             result = V.submit(matches[0], a.provider, manifest.parent, state_root,
                               execute=a.action == 'submit' and a.execute)
-        print(json.dumps(V.clean(result), ensure_ascii=False, indent=2))
+        shown = ({k: result[k] for k in ('ok', 'manifest', 'jobs', 'errors', 'warnings', 'problems')}
+                 | {'report': str(Path(a.out).resolve())} if a.action == 'audit' and a.out else result)
+        print(json.dumps(V.clean(shown), ensure_ascii=False, indent=2))
+        if a.action == 'audit' and not result['ok']:
+            raise SystemExit(1)
     except Exception as exc:
         print(json.dumps({'ok': False, 'error': str(exc)}, ensure_ascii=False))
         raise SystemExit(1)

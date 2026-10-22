@@ -76,6 +76,28 @@ def prompt_seconds(prompt):
     return int(seconds)
 
 
+def audit_image_bindings(prompt, images):
+    """Check that every uploaded image has an unambiguous prompt-side slot."""
+    slots = []
+    errors = []
+    warnings = []
+    for index, image in enumerate(images, 1):
+        token = f'参考图{index}'
+        cited = bool(re.search(rf'参考图\s*{index}(?!\d)', prompt))
+        named = f'{token}（{image["name"]}）' in prompt
+        wrong_names = [other['name'] for other in images if other['name'] != image['name']
+                       and f'{token}（{other["name"]}）' in prompt]
+        if not cited:
+            errors.append(f'Uploaded image slot {index} ({image["name"]}) is not referenced in prompt')
+        if wrong_names:
+            errors.append(f'Image slot {index} ({image["name"]}) is labelled as {wrong_names[0]} in prompt')
+        if cited and not named and not wrong_names:
+            warnings.append(f'Image slot {index} ({image["name"]}) uses only its index; add its name for review')
+        slots.append({'slot': index, 'name': image['name'], 'path': image['path'],
+                      'sha256': image['sha256'], 'cited': cited, 'named': named})
+    return {'slots': slots, 'errors': errors, 'warnings': warnings}
+
+
 def normalize_job(job, base):
     job = dict(job)
     if not re.fullmatch(r'[A-Za-z0-9_-]+', str(job.get('id', ''))):
@@ -126,6 +148,9 @@ def normalize_job(job, base):
             raise VideoError(f'Image reference {match[1]} has no uploaded asset')
     if re.search(r'@(?:video|audio|视频|音频)', prompt, re.I):
         raise VideoError('Audio/video reference uploads are not implemented in this adapter')
+    binding_audit = audit_image_bindings(prompt, images)
+    if binding_audit['errors']:
+        raise VideoError('; '.join(binding_audit['errors']))
     job.update(prompt=prompt, images=images, ratio='16:9')
     return job
 
@@ -143,7 +168,8 @@ def plan(job, provider, base=ROOT):
     if provider == 'runninghub' and cfg['resolution'] not in ('480p', '720p'):
         raise RejectedError('RunningHub resolution must be 480p or 720p')
     bindings = [{'slot': i, **image} for i, image in enumerate(job['images'], 1)]
-    result = {'provider': provider, 'job': job, 'bindings': bindings, 'config': cfg}
+    result = {'provider': provider, 'job': job, 'bindings': bindings, 'config': cfg,
+              'binding_audit': audit_image_bindings(job['prompt'], job['images'])}
     if provider == 'runninghub':
         nodes = [{'nodeId': '250', 'fieldName': 'prompt', 'fieldValue': job['prompt']},
                  {'nodeId': '115', 'fieldName': 'aspect_ratio', 'fieldValue': '16:9 (Widescreen)'},

@@ -27,6 +27,20 @@ def test_bindings_follow_asset_order_for_both_providers(job, tmp_path):
         result = V.plan(job, provider, tmp_path)
         assert result['job']['prompt'] == '生成规格：总时长5秒。参考图1（红机器人）挥手，参考图2转头'
         assert [b['name'] for b in result['bindings']] == ['红机器人', '蓝机器人']
+        assert [b['cited'] for b in result['binding_audit']['slots']] == [True, True]
+        assert result['binding_audit']['errors'] == []
+
+
+def test_uploaded_image_without_prompt_slot_is_rejected(job, tmp_path):
+    job['prompt'] = '生成规格：总时长5秒。{{asset:红机器人}}挥手'
+    with pytest.raises(V.VideoError, match='slot 2'):
+        V.plan(job, 'jimeng', tmp_path)
+
+
+def test_named_prompt_slot_must_not_point_to_other_image(job, tmp_path):
+    job['prompt'] = '生成规格：总时长5秒。参考图1（蓝机器人）挥手，参考图2（蓝机器人）转头'
+    with pytest.raises(V.VideoError, match='labelled as'):
+        V.plan(job, 'runninghub', tmp_path)
 
 
 def test_runninghub_duration_is_option_index_and_unused_slots_clear(job, tmp_path):
