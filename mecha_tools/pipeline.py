@@ -11,13 +11,15 @@
   qc/ reports/ final/
 """
 from __future__ import annotations
-import hashlib, json, os, re, shutil, datetime as dt
+import hashlib, json, os, re, shutil, datetime as dt, copy
 from pathlib import Path
 from typing import Any
 import jsonschema
 from .stages import STAGES, resolve, COMMON_SYS, QC_DIMENSIONS, QC_SEG_MIN, QC_AVG_MIN
 from .skill_spec import SKILL, MUSIC_LOCK
 from . import hard_qc
+from . import director_policy
+from .project_profile import load as load_project, from_run as project_from_run
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNS = ROOT / 'output' / 'runs'
@@ -26,7 +28,42 @@ EP_BASE_ROOT = ROOT / 'output'          # 新剧集基准：EP_BASE_ROOT/baselin
 WORLD = ROOT / 'sources' / '世界观设定.docx'
 SCRIPT = ROOT / 'episodes' / 'EP02' / 'script' / '第二集_失忆的英雄.txt'
 SUPPLEMENT = ROOT / 'skill' / 'SKILL_SUPPLEMENT.md'
+DIRECTOR_POLICY = ROOT / 'config' / 'director_v1_7.json'
 CONTENT_KINDS = {'dialogue', 'action', 'transition'}
+
+GENERIC_SYS = (
+    '你是本项目的资深导演兼故事编辑，为机器可读视频制作流程的一个阶段产出 JSON。'
+    '项目名称、目标观众、视觉风格、世界规则和角色状态只从本输入包获取；不得继承其他项目的角色或设定。'
+    '尊重剧本原文与项目 Skill；疑点记录并提交决定，不擅改剧情、台词或事件顺序。'
+    '只输出一个合法 JSON 对象，包含 stage、run_id、input_packet_sha256 和 generator。'
+)
+GENERIC_TASKS = {
+    '02_emotion_relations': '给出情绪弧线与人物关系变化，引用剧本行号和事件 ID；若有喜剧桥段再说明机制与节奏，没有则 comedy_beats 写空数组。',
+    '03_duration_estimate': '按对白字数、换气/反应停顿、动作与镜头完成时间逐场估算；总时长由本项目剧本和世界观决定，不套用其他项目的集长。',
+    '04_segmentation': '按戏剧动作切分独立 4–15 秒整数片段；行号连续覆盖，对白 ID 各一次且顺序不变；复杂动作/密集对白优先短段。同场地点/时间或闪回变化使用 transition_in 标注。',
+    '07_prompts': '严格按本项目 Skill 的固定区块顺序和补充规则写完整独立中文提示词。dialogue_ids/characters 与分段一致；使用本项目角色状态、世界观、参考资产与视觉风格。每个 CUT 写时码、景别、FOV/焦距、俯仰、机位坐标与运动；场地写空间坐标、边界、场景物。比例按本项目状态库核算，台词逐字准确，声音写无 BGM 硬锁。',
+    '08_director_qc': '独立导演 QC：仅依据本项目世界观、剧本、状态库和最终提示词按 10 维度逐段评分。硬 QC 的空间人工核对项须在 spatial_manual_review 中逐段确认并写依据；发现矛盾如实扣分或阻断。',
+}
+
+
+def stage_spec(stage: str, profile: dict | None) -> dict:
+    if profile is None:
+        return STAGES[stage]
+    spec = copy.deepcopy(STAGES[stage])
+    spec['task'] = GENERIC_TASKS.get(stage, spec['task'])
+    if stage == '08_director_qc':
+        required = spec['schema']['properties']['segments']['items']['properties']['scores']['required']
+        required[required.index('人物机甲比例一致性')] = '角色与场景比例一致性'
+    return spec
+
+
+def run_stage_spec(stage: str, cfg: dict) -> dict:
+    return director_policy.apply_spec(stage_spec(stage, project_from_run(cfg)), stage,
+                                      cfg.get('director_policy'))
+
+
+def qc_dimensions(profile: dict | None) -> list[str]:
+    return [d if d != '人物机甲比例一致性' or profile is None else '角色与场景比例一致性' for d in QC_DIMENSIONS]
 
 
 class PipelineError(RuntimeError):
@@ -64,50 +101,92 @@ def log(run_id: str, rec: dict):
         f.write(json.dumps(rec, ensure_ascii=False) + '\n')
 
 
-def base_dir(episode: str = 'EP02') -> Path:
-    """EP02 → output/baseline/（历史路径）；其他剧集 → output/baseline_<EP>/。"""
+def base_dir(episode: str = 'EP02', project: dict | None = None) -> Path:
+    """旧项目沿用基准路径；新项目按 project_id 和 episode 双重隔离。"""
     if not re.fullmatch(r'[A-Za-z0-9_\-]+', episode or ''):
         raise PipelineError('episode 只能含字母数字下划线横线')
+    if project is not None:
+        return ROOT / 'output' / 'projects' / project['id'] / f'baseline_{episode}'
     return BASE if episode == 'EP02' else EP_BASE_ROOT / f'baseline_{episode}'
 
 
-def script_path(episode: str = 'EP02') -> Path:
-    if episode == 'EP02':
+def script_path(episode: str = 'EP02', project: dict | None = None) -> Path:
+    if project is None and episode == 'EP02':
         return SCRIPT
-    b = rj(base_dir(episode) / 'SCRIPT_BASELINE.json')
+    b = rj(base_dir(episode, project) / 'SCRIPT_BASELINE.json')
     if not b or not b.get('script_path'):
         raise PipelineError(f'剧集 {episode} 尚无基准，先运行：python run_pipeline.py baseline --episode {episode} --script <剧本路径>')
     p = Path(b['script_path'])
     return p if p.is_absolute() else ROOT / p
 
 
-def baseline(episode: str = 'EP02') -> dict:
-    bd = base_dir(episode)
+def baseline(episode: str = 'EP02', project: dict | None = None) -> dict:
+    bd = base_dir(episode, project)
     b = rj(bd / 'SCRIPT_BASELINE.json')
     if not b:
         raise PipelineError(f'缺少 {bd.relative_to(ROOT) if ROOT in bd.parents else bd}/SCRIPT_BASELINE.json，请先运行 python run_pipeline.py baseline --episode {episode} --script <剧本路径>')
-    if b['script_sha256'] != sha(script_path(episode).read_bytes()):
+    if project is not None and b.get('project_id') != project['id']:
+        raise PipelineError('基准项目 ID 与项目配置不一致')
+    if project is not None and (b.get('project_profile') != str(project['path']) or
+                                b.get('project_profile_sha256') != sha(project['path'].read_bytes())):
+        raise PipelineError('项目配置与基准建立时不同；请重新生成该项目 baseline')
+    if project is not None:
+        current = {kind: sha(path.read_bytes()) for kind, path in project['paths'].items()}
+        if b.get('project_material_hashes') != current:
+            raise PipelineError('项目世界观/Skill/状态种子已变化；请重新生成该项目 baseline')
+    if b['script_sha256'] != sha(script_path(episode, project).read_bytes()):
         raise PipelineError('剧本已变化，baseline 失效，请重新生成 baseline 并人工复核')
     return b
 
 
-def build_baseline(episode: str, script: str, manual: str | None = None, states_from: str | None = None) -> dict:
-    """生成剧集基准到 base_dir(episode)；状态库默认继承 EP02（output/baseline/CHARACTER_STATES.json）。"""
+def build_baseline(episode: str, script: str, manual: str | None = None, states_from: str | None = None,
+                   project: str | None = None) -> dict:
+    """旧项目沿用 EP02 状态源；新项目只接受属于自身的状态源。"""
     from . import baseline as BL
-    return BL.build_episode(episode, Path(script), Path(manual) if manual else None,
-                            Path(states_from) if states_from else BASE / 'CHARACTER_STATES.json', out=base_dir(episode))
+    profile = load_project(project) if project else None
+    seed = profile['paths']['states_seed'] if profile else BASE / 'CHARACTER_STATES.json'
+    state_source = Path(states_from) if states_from else seed
+    state_doc = rj(state_source)
+    if profile and (not isinstance(state_doc, dict) or state_doc.get('_meta', {}).get('project') != profile['id']):
+        raise PipelineError(f'状态库不属于项目 {profile["id"]}：{state_source}')
+    result = BL.build_episode(episode, Path(script), Path(manual) if manual else None,
+                              state_source, out=base_dir(episode, profile),
+                              project_id=profile['id'] if profile else None)
+    if profile:
+        bp = base_dir(episode, profile) / 'SCRIPT_BASELINE.json'
+        data = rj(bp)
+        data.update(project_profile=str(profile['path']), project_profile_sha256=sha(profile['path'].read_bytes()),
+                    project_material_hashes={kind: sha(path.read_bytes()) for kind, path in profile['paths'].items()})
+        wj(bp, data)
+    return result
 
 
 def episode_of(run_id: str) -> str:
     return cfg_of(run_id).get('episode', 'EP02')
 
 
-def world_text() -> str:
+def world_text(path: Path = WORLD) -> str:
+    if path.suffix.lower() in ('.txt', '.md'):
+        return path.read_text(encoding='utf-8-sig')
     from docx import Document
-    d = Document(WORLD)
-    parts = [p.text for p in d.paragraphs if p.text.strip()]
+    from docx.oxml.ns import qn
+    d = Document(path)
+    # python-docx Paragraph.text omits w:ins descendants. Read final-display
+    # text without accepting/rejecting revisions or changing the source DOCX.
+    def visible_text(node):
+        if node.tag in (qn('w:del'), qn('w:moveFrom')):
+            return ''
+        if node.tag == qn('w:t'):
+            return node.text or ''
+        if node.tag == qn('w:tab'):
+            return '\t'
+        if node.tag in (qn('w:br'), qn('w:cr')):
+            return '\n'
+        return ''.join(visible_text(child) for child in node)
+    paragraphs = d._element.body.xpath('.//w:p[not(ancestor::w:tbl) and not(ancestor::w:del) and not(ancestor::w:moveFrom)]')
+    parts = [text for p in paragraphs if (text := visible_text(p)).strip()]
     for t in d.tables:
-        parts.extend(' | '.join(c.text.strip() for c in r.cells) for r in t.rows)
+        parts.extend(' | '.join('\n'.join(visible_text(p._p) for p in c.paragraphs).strip() for c in r.cells) for r in t.rows)
     return '\n'.join(parts)
 
 
@@ -129,30 +208,45 @@ SPATIAL_RULES = 'v1.4'
 
 
 def init_run(run_id: str, scope: str = 'full', note: str = '', episode: str = 'EP02', script: str | None = None,
-             spatial_strict: bool = True) -> dict:
-    """episode/script：任意剧本。script 给出且该剧集尚无基准时先自动生成基准（output/baseline_<EP>/）。
+             spatial_strict: bool = True, project: str | None = None) -> dict:
+    """episode/script：按项目建立基准；新项目传 --project，旧项目路径保持不变。
     spatial_strict=True（默认，v1.2 起）：提示词必须写机器可读空间声明，缺失即硬 QC 不合格。"""
     d = run_dir(run_id)
+    profile = load_project(project) if project else None
     if (d / 'run.json').exists():
         raise PipelineError(f'run {run_id} 已存在（每个 run 独立，不覆盖；如需重来请换 run_id）')
     if script is not None:
         sp = Path(script)
         if not sp.exists():
             raise PipelineError(f'剧本不存在：{script}')
-        if not (base_dir(episode) / 'SCRIPT_BASELINE.json').exists():
-            build_baseline(episode, str(sp))
-        elif sha(sp.read_bytes()) != sha(script_path(episode).read_bytes()):
+        if not (base_dir(episode, profile) / 'SCRIPT_BASELINE.json').exists():
+            build_baseline(episode, str(sp), project=project)
+        elif sha(sp.read_bytes()) != sha(script_path(episode, profile).read_bytes()):
             raise PipelineError(f'{episode} 已有基准，但 --script 与基准登记的剧本内容不同；请先重新生成基准并人工复核')
-    b = baseline(episode)
+    b = baseline(episode, profile)
     lines = parse_scope(scope, b)
     for sub in ('packets', 'outputs', 'imported', 'rejected', 'qc', 'reports', 'final', 'states'):
         (d / sub).mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(base_dir(episode) / 'CHARACTER_STATES.json', d / 'states' / 'CHARACTER_STATES.json')
-    cfg = {'run_id': run_id, 'episode': episode, 'script_path': str(script_path(episode).relative_to(ROOT)) if ROOT in script_path(episode).resolve().parents else str(script_path(episode)),
+    shutil.copyfile(base_dir(episode, profile) / 'CHARACTER_STATES.json', d / 'states' / 'CHARACTER_STATES.json')
+    spath = script_path(episode, profile)
+    skill_path = profile['paths']['skill'] if profile else SKILL
+    world_path = profile['paths']['world'] if profile else WORLD
+    cfg = {'run_id': run_id, 'episode': episode, 'script_path': str(spath.relative_to(ROOT)) if ROOT in spath.resolve().parents else str(spath),
            'scope': scope, 'content_lines': lines, 'created_at': now(), 'note': note,
            'spatial_rules': SPATIAL_RULES if spatial_strict else 'legacy', 'spatial_strict': bool(spatial_strict),
-           'script_sha256': b['script_sha256'], 'skill_sha256': sha(SKILL.read_bytes()),
-           'world_sha256': sha(WORLD.read_bytes()), 'aspect_ratio': '16:9', 'bound_assets': {}}
+           'script_sha256': b['script_sha256'], 'skill_sha256': sha(skill_path.read_bytes()),
+           'world_sha256': sha(world_path.read_bytes()), 'aspect_ratio': '16:9', 'bound_assets': {}}
+    if profile:
+        cfg.update(project_id=profile['id'], project_profile=str(profile['path']),
+                   project_profile_sha256=sha(profile['path'].read_bytes()),
+                   supplement_sha256=sha(profile['paths']['supplement'].read_bytes()))
+    elif DIRECTOR_POLICY.exists():
+        # Copy the policy into new runs, so later edits cannot silently change
+        # a production already planned or reviewed. Foreign projects opt in separately.
+        cfg['director_policy'] = rj(DIRECTOR_POLICY)
+        reference = SKILL.parent / 'references' / 'DIRECTOR_V1_7.md'
+        if reference.exists():
+            cfg['director_policy_reference'] = reference.read_text(encoding='utf-8')
     wj(d / 'run.json', cfg)
     log(run_id, {'event': 'init', 'episode': episode, 'scope': scope, 'content_lines': len(lines), 'spatial_strict': bool(spatial_strict)})
     return cfg
@@ -174,23 +268,27 @@ def states_of(run_id: str) -> dict:
 
 
 def scoped_baseline(run_id: str) -> dict:
-    c = cfg_of(run_id); b = baseline(c.get('episode', 'EP02'))
+    c = cfg_of(run_id); b = baseline(c.get('episode', 'EP02'), project_from_run(c))
     ls = set(c['content_lines'])
     return {'dialogue': [d for d in b['dialogue'] if d['line_no'] in ls],
             'events': [e for e in b['events'] if set(e['line_nos']) & ls],
             'scenes': sorted({l['scene'] for l in b['lines'] if l['line_no'] in ls})}
 
 
-def numbered_script(lines_filter: set[int] | None = None, episode: str = 'EP02') -> str:
+def numbered_script(lines_filter: set[int] | None = None, episode: str = 'EP02', project: dict | None = None) -> str:
     out = []
-    for i, l in enumerate(script_path(episode).read_text(encoding='utf-8-sig').splitlines(), 1):
+    for i, l in enumerate(script_path(episode, project).read_text(encoding='utf-8-sig').splitlines(), 1):
         if l.strip() and (lines_filter is None or i in lines_filter):
             out.append(f'L{i:03d}｜{l}')
     return '\n'.join(out)
 
 
 def export_packet(run_id: str, stage: str, segments: list[int] | None = None) -> dict:
-    stage = resolve(stage); c = cfg_of(run_id); spec = STAGES[stage]
+    stage = resolve(stage); c = cfg_of(run_id); profile = project_from_run(c); spec = run_stage_spec(stage, c)
+    system_prompt = (GENERIC_SYS + f'当前项目：{profile["title"]}；目标观众：{profile["audience"]}；视觉风格：{profile["visual_style"]}。') if profile else COMMON_SYS
+    skill_path = profile['paths']['skill'] if profile else SKILL
+    world_path = profile['paths']['world'] if profile else WORLD
+    supplement_path = profile['paths']['supplement'] if profile else SUPPLEMENT
     ups = {}
     for dep in spec['deps']:
         u = imported(run_id, dep)
@@ -201,18 +299,18 @@ def export_packet(run_id: str, stage: str, segments: list[int] | None = None) ->
     packet = {
         'packet_version': '1.0', 'stage': stage, 'stage_title': spec['title'], 'run_id': run_id, 'exported_at': now(),
         'scope': c['scope'], 'scope_content_lines': c['content_lines'], 'target_segments': segments,
-        'system_prompt': COMMON_SYS, 'task': spec['task'],
+        'system_prompt': system_prompt, 'task': spec['task'],
         'hard_rules_summary': {
             'max_seconds_per_segment': 15, 'min_seconds_per_segment': 4, 'integer_seconds': True,
             'music_lock_sentence': MUSIC_LOCK, 'dialogue_speed_cps': '3–4 字/秒（硬上限 4 字/秒，换人停顿≥0.3s）',
             'aspect_ratio': c['aspect_ratio'], 'bound_assets': c['bound_assets'] or '无（不得出现任何 @image/@video/@audio 标签）'},
         'materials': {
-            'worldview_text': world_text(),
+            'worldview_text': world_text(world_path),
             'episode': c.get('episode', 'EP02'),
-            'script_full_numbered': numbered_script(episode=c.get('episode', 'EP02')),
-            'script_scope_numbered': numbered_script(set(c['content_lines']), c.get('episode', 'EP02')),
-            'skill_v2_full_text': SKILL.read_text(encoding='utf-8'),
-            'skill_supplement_full_text': SUPPLEMENT.read_text(encoding='utf-8') if SUPPLEMENT.exists() else '',
+            'script_full_numbered': numbered_script(episode=c.get('episode', 'EP02'), project=profile),
+            'script_scope_numbered': numbered_script(set(c['content_lines']), c.get('episode', 'EP02'), profile),
+            'skill_v2_full_text': skill_path.read_text(encoding='utf-8'),
+            'skill_supplement_full_text': supplement_path.read_text(encoding='utf-8') if supplement_path.exists() else '',
             'character_states': states_of(run_id),
             'dialogue_baseline_in_scope': sb['dialogue'],
             'key_events_in_scope': sb['events'],
@@ -222,13 +320,19 @@ def export_packet(run_id: str, stage: str, segments: list[int] | None = None) ->
         'output_schema': spec['schema'],
         'output_instructions': f'把 JSON 写入 output/runs/{run_id}/outputs/{stage}.json，然后运行：python run_pipeline.py import --run {run_id} --stage {stage} --file output/runs/{run_id}/outputs/{stage}.json --generator "<你的身份>"',
     }
+    if profile:
+        packet['materials']['project'] = {'id': profile['id'], 'title': profile['title'],
+                                          'audience': profile['audience'], 'visual_style': profile['visual_style']}
+    if c.get('director_policy'):
+        packet['materials']['director_policy'] = c['director_policy']
+        packet['materials']['director_policy_reference'] = c.get('director_policy_reference', '')
     if stage == '08_director_qc':
         packet['review_snapshot'] = review_snapshot(run_id)
     packet['packet_sha256'] = sha({k: v for k, v in packet.items() if k != 'exported_at'})
     d = run_dir(run_id)
     wj(d / 'packets' / f'{stage}.packet.json', packet)
     md = [f'# 输入包 {stage}（{spec["title"]}） run={run_id}', f'packet_sha256: `{packet["packet_sha256"]}`', '',
-          '## System prompt', COMMON_SYS, '', '## 任务', spec['task'], '',
+          '## System prompt', system_prompt, '', '## 任务', spec['task'], '',
           '## 硬规则摘要', '```json', json.dumps(packet['hard_rules_summary'], ensure_ascii=False, indent=1), '```',
           f'## 本 run 范围内剧本（{c.get("episode", "EP02")}，带行号）', '```', packet['materials']['script_scope_numbered'], '```',
           '## 范围内对白基准', '```json', json.dumps(sb['dialogue'], ensure_ascii=False, indent=1), '```',
@@ -251,7 +355,7 @@ def _segments(run_id):
 
 def validate_semantic(run_id: str, stage: str, doc: dict) -> tuple[list[str], list[str]]:
     E, W = [], []
-    c = cfg_of(run_id); b = baseline(c.get('episode', 'EP02')); sb = scoped_baseline(run_id)
+    c = cfg_of(run_id); profile = project_from_run(c); b = baseline(c.get('episode', 'EP02'), profile); sb = scoped_baseline(run_id)
     ls = c['content_lines']; lset = set(ls)
     st = states_of(run_id)['states']
     line_scene = {l['line_no']: l['scene'] for l in b['lines']}
@@ -416,7 +520,7 @@ def validate_semantic(run_id: str, stage: str, doc: dict) -> tuple[list[str], li
             E.append('QC 工作者身份（generator.who）与 07 提示词生成者完全相同，不是独立 QC')
         for sgm in doc['segments']:
             sc = sgm['scores']
-            if set(sc) != set(QC_DIMENSIONS):
+            if set(sc) != set(qc_dimensions(profile)):
                 E.append(f'片段{sgm["segment_id"]} 维度不完整')
             if abs(sum(sc.values()) * 1 - sgm['total']) > 0.01:
                 E.append(f'片段{sgm["segment_id"]} total {sgm["total"]} ≠ 维度和 {sum(sc.values())}')
@@ -430,6 +534,12 @@ def validate_semantic(run_id: str, stage: str, doc: dict) -> tuple[list[str], li
         miss = spatial_review_missing(hq, doc) if hq else []
         if miss:
             W.append(f'硬 QC 要求人工核对空间/比例的片段 {miss} 未在 spatial_manual_review 中确认（confirmed=true + note），finalize 将拒绝 FINAL')
+    if c.get('director_policy'):
+        texts = ({p['segment_id']: prompt_text_of(run_id, p)
+                  for p in (imported(run_id, '07_prompts') or {}).get('prompts', [])}
+                 if stage == '08_director_qc' else None)
+        E.extend(director_policy.validate(c['director_policy'], stage, doc,
+                                         texts=texts, full_episode=c['scope'] == 'full'))
     return E, W
 
 
@@ -454,7 +564,7 @@ def import_stage(run_id: str, stage: str, file: str, generator: str | None = Non
                 cur = imported(run_id, dep)
                 if cur is None or sha(cur) != h:
                     errors.append(f'上游 {dep} 在导出后已变更，本阶段输入包过期，请重新 export')
-        v = jsonschema.Draft202012Validator(STAGES[stage]['schema'])
+        v = jsonschema.Draft202012Validator(run_stage_spec(stage, cfg_of(run_id))['schema'])
         for e in sorted(v.iter_errors(doc), key=lambda e: list(e.path)):
             errors.append(f'schema: {"/".join(map(str, e.path)) or "<root>"}: {e.message[:200]}')
         if doc.get('run_id') not in (None, run_id):
@@ -502,15 +612,16 @@ def prompt_text_of(run_id: str, p: dict) -> str:
 def review_snapshot(run_id: str, texts: dict | None = None) -> dict:
     """Bind audits to actual prompt text, upstream data, assets and rules."""
     cfg = cfg_of(run_id)
+    profile = project_from_run(cfg)
     pr = imported(run_id, '07_prompts') or {'prompts': []}
     if texts is None:
         texts = {p['segment_id']: prompt_text_of(run_id, p) for p in pr['prompts']}
-    files = [SKILL, SUPPLEMENT, WORLD, ROOT / 'config' / 'context_terms.json']
+    files = ([profile['path'], *profile['paths'].values()] if profile else [SKILL, SUPPLEMENT, WORLD]) + [ROOT / 'config' / 'context_terms.json']
     return {'stage_hashes': {stage: sha(imported(run_id, stage)) for stage in STAGES if stage != '08_director_qc'},
             'prompt_hashes': {str(sid): sha(text.encode('utf-8')) for sid, text in texts.items()},
             'states_hash': sha(states_of(run_id)), 'run_hash': sha(cfg),
-            'script_hash': sha(script_path(cfg.get('episode', 'EP02')).read_bytes()),
-            'materials': {p.name: sha(p.read_bytes()) for p in files if p.exists()}}
+            'script_hash': sha(script_path(cfg.get('episode', 'EP02'), profile).read_bytes()),
+            'materials': {str(p) if profile else p.name: sha(p.read_bytes()) for p in files if p.exists()}}
 
 
 def run_qc(run_id: str) -> dict:
@@ -523,7 +634,7 @@ def run_qc(run_id: str) -> dict:
 
 def evaluate_run(run_id: str, prompt_dir: str | None = None) -> dict:
     """纯计算（不写任何文件）：逐段硬 QC + 跨段追踪 + 全集级检查。prompt_dir 用于只读重扫（如 prompts_v4）。"""
-    d = run_dir(run_id); c = cfg_of(run_id); b = baseline(c.get('episode', 'EP02'))
+    d = run_dir(run_id); c = cfg_of(run_id); profile = project_from_run(c); b = baseline(c.get('episode', 'EP02'), profile)
     segs = {s['id']: s for s in _segments(run_id)}
     pr = imported(run_id, '07_prompts')
     if not pr:
@@ -531,6 +642,12 @@ def evaluate_run(run_id: str, prompt_dir: str | None = None) -> dict:
     S = states_of(run_id)
     cont = {cs['id']: cs for cs in (imported(run_id, '06_continuity') or {}).get('segments', [])}
     per, ep_err, ep_warn = {}, [], []
+    if c.get('director_policy'):
+        # Also check the actual imported plan during QC. A migrated old plan
+        # must not skip the new budget merely by avoiding a fresh 04 import.
+        ep_err.extend(director_policy.validate(c['director_policy'], '04_segmentation',
+                                               {'segments': list(segs.values())},
+                                               full_episode=c['scope'] == 'full'))
     total = len(segs)
     texts = {}
     for p in pr['prompts']:
@@ -539,6 +656,7 @@ def evaluate_run(run_id: str, prompt_dir: str | None = None) -> dict:
                'characters': s['characters'], 'dialogue_ids': s['dialogue_ids'], 'states': S,
                'dialogue_baseline': b['dialogue'], 'bound_assets': c['bound_assets'], 'aspect_ratio': c['aspect_ratio'],
                'spatial_strict': bool(c.get('spatial_strict', False)), 'spatial_rules': c.get('spatial_rules', 'legacy'),
+               'legacy_world': profile is None,
                'transitions': (cont.get(s['id']) or {}).get('transitions') or []}
         txt = (d / prompt_dir / f'S{s["id"]:03d}.txt').read_text(encoding='utf-8-sig') if prompt_dir else prompt_text_of(run_id, p)
         texts[s['id']] = txt
@@ -720,9 +838,9 @@ def status(run_id: str) -> dict:
     return {'run': run_id, 'scope': c['scope'], 'stages': st, 'hard_qc': (rj(d / 'qc' / 'HARD_QC_REPORT.json') or {}).get('all_pass')}
 
 
-def estimate_heuristic(scope_run: str | None = None, episode: str = 'EP02') -> dict:
+def estimate_heuristic(scope_run: str | None = None, episode: str = 'EP02', project: str | None = None) -> dict:
     """纯程序启发式估算（非模型判断）：对白 3.5 字/秒 + 每句 0.5s；动作行按字数/10 秒，最少 1.5s。"""
-    b = baseline(episode)
+    b = baseline(episode, load_project(project) if project else None)
     per = {}
     for l in b['lines']:
         if l['kind'] not in CONTENT_KINDS: continue

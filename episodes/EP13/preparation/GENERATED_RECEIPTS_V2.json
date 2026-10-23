@@ -1,0 +1,376 @@
+[
+  {
+    "asset_id": "G_mother",
+    "id": "mother",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-49caf928-2dc5-4902-bba7-01a366521801.png",
+    "prompt": "Use case: identity-preserve. 为EP13制作阿呜妈妈度假形态的三视图资产，参考图是唯一身份和画风标准。保留同一棕色侧分短发成年妈妈的脸、眼睛、身材、原有红色白领白裙边连衣裙、红鞋及柔和3D动画材质。只增加剧本要求的浅麦色宽檐太阳帽和黑色墨镜（墨镜戴在眼前）。干净浅灰底，正面、侧面、背面全身三视图并排，比例一致，无其他角色、无文字无水印。不是新角色设计。输出为可供多参考视频引用的制作资产。",
+    "refs": [
+      "K:/KS4/04_assets/EP13/人物/阿呜妈妈.png"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "同一短棕发红裙妈妈，太阳帽墨镜与三视图齐；附件细节为临时制作设定。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_mother_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_mother_v1.png",
+    "sha256": "f93e0620d2964380ab986aa26619cd78c03713b7d7220441ca4def3b4dbd9f37",
+    "reference_hashes": {
+      "K:/KS4/04_assets/EP13/人物/阿呜妈妈.png": "9c2e3baba88e8d843b5702597bd890a9bcd4e621017d0f8daf31f224ef0492cb"
+    },
+    "planned_shot_groups": [
+      "SC02_E02",
+      "SC03_E12",
+      "SC05_E27"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  },
+  {
+    "asset_id": "G_beach_reverse",
+    "id": "beach_reverse",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-1b6834d3-f883-492a-882b-27d1ee87fbe1.png",
+    "prompt": "Use case: stylized-concept. EP13海滩日常活动区的朝岸反打背景资产，16:9单张，不要拼图。第一张为同一地点正打，第二张海滩全景只控制建筑与海岸空间。摄影机移到近海湿沙一侧，离地1.4米，朝向内陆停车场入口和椰林，前景留空沙地供角色后期表演；背景应见白蓝入口门、低矮红瓦海滨房屋、椰树与停在路侧的蓝白小巴。可见原来的彩色伞与躺椅的另一侧，救生塔放在画面边侧，远景内陆绿山。海在摄影机身后，不能把海面仍放在正前方，不能水平镜像原图充当反打。无人物无机甲无文字水印，无额外沙雕烘焙。保持暖沙、青绿海滨植物、真实PBR表面和原图儿童3D动画环境风格。此图是候选机位，保持结构可辨。",
+    "refs": [
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg",
+      "K:/KS4/04_assets/EP13/场景/海滩场景/海滩全景图.png"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "已看朝岸视角，入口/椰林/红瓦房/小巴可见，海不在正前；局部构筑物几何与正打还需06机位复核。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_beach_reverse_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_beach_reverse_v1.png",
+    "sha256": "414f31571644827c2b6f3c0219bb01db452b9067aee5afe29a1695bf1eb9e35f",
+    "reference_hashes": {
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg": "a009162a1856b24379505f6d691fa1e50bc2e0cee7cb2ce262d996fa85c0bc7b",
+      "K:/KS4/04_assets/EP13/场景/海滩场景/海滩全景图.png": "9a45a32a83e15d65e6b770e7d52904cf71af365d5ff7e4002d198ad7a3e14e7b"
+    },
+    "planned_shot_groups": [
+      "SC03_E04",
+      "SC03_E08",
+      "SC03_E10",
+      "SC03_E12",
+      "SC05_E26"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  },
+  {
+    "asset_id": "G_beach_sunset",
+    "id": "beach_sunset",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-3633b52d-7850-4744-ab93-d59e06e9318c.png",
+    "prompt": "Use case: lighting-weather. EP13场5黄昏清理后的同一海滩背景，16:9单张。第一张日常活动区作为编辑目标，保持相机位置、岸线、救生塔、椰树、伞、房屋、岩石的实际位置和身份。只改为温暖金色夕照，低太阳从画面右后方射入，海面金色闪光，长阴影柔和。移除前景沙堡，沙滩已清理，无垃圾无人物无机器人，无文字水印。风格保持原图3D动画电影的PBR环境材质。不要额外改变为其他海滩。",
+    "refs": [
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "原救生塔/椰树/伞/礁石位置可辨，沙堡已去，金色黄昏可用；实际太阳在画面右侧前方，不照抄提示词的右后光。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_beach_sunset_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_beach_sunset_v1.png",
+    "sha256": "192078906416e50d60b0f1188e141f1366cd1757de8fec28b5ccee2c6d79b651",
+    "reference_hashes": {
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg": "a009162a1856b24379505f6d691fa1e50bc2e0cee7cb2ce262d996fa85c0bc7b"
+    },
+    "planned_shot_groups": [
+      "SC05_E27"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  },
+  {
+    "asset_id": "G_cliff_sunset",
+    "id": "cliff_sunset",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-7ea6de5a-6df1-429d-8540-098822a13873.png",
+    "prompt": "Use case: lighting-weather. EP13场6翼刃观察用黄昏海崖背景资产。以这张海崖观察点为编辑目标，保留机位、海湾岸线、岩层、左侧步道和树林、远处建筑与山的空间位置。只改为金色黄昏和较长阴影，右方海面金光，前景礁石平台空着供后期翼刃站立。没有人物、机甲或动物，没有文字水印。16:9单张。保持同一3D动画电影风格和真实环境材质。",
+    "refs": [
+      "K:/KS4/04_assets/EP13/场景/海滩场景/海崖观察点.jpg"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "原海湾/左步道/前景平台可辨，黄昏金光；视线到人物的对应关系待06验证。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_cliff_sunset_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_cliff_sunset_v1.png",
+    "sha256": "bf094663025e65c5ada22089bb720ba529f6e9fddf6a85d9bbe01ae98a22c381",
+    "reference_hashes": {
+      "K:/KS4/04_assets/EP13/场景/海滩场景/海崖观察点.jpg": "66224ea52c49f5c8a12d011882eb3acd5867e02e1b58b7374bd17cb482006f25"
+    },
+    "planned_shot_groups": [
+      "SC06_E28"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  },
+  {
+    "asset_id": "G_gull",
+    "id": "gull",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-2b6132d7-1be9-4c22-8bb2-42188596c924.png",
+    "prompt": "Use case: stylized-concept. EP13普通海鸥角色参考资产，柔和儿童3D动画电影风格，与参考海滩的写实PBR环境兼容，非真人照片，非机甲。单只白灰海鸥，黑色翼尖，浅黄色喙，橙黄色脚，无服装。中性浅灰背景，站立侧面、正面与展翅飞行三个清晰视图，身份一致。用自然鸟眼和姿态表现轻微傲气，不长人类嘴唇，不出现飞机、人物或文字水印。用于裂空追逐，一张动物设计参考板。",
+    "refs": [
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "白灰羽/黑翼尖/黄色喙足，鸟体一致无机甲；拟人眉眼属临时风格细节，不加人类台词。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_gull_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_gull_v1.png",
+    "sha256": "f989565e6c04cf0f59aba66d9c5f51b663e3f01b9245d6c76631dedcec24dcf0",
+    "reference_hashes": {
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg": "a009162a1856b24379505f6d691fa1e50bc2e0cee7cb2ce262d996fa85c0bc7b"
+    },
+    "planned_shot_groups": [
+      "SC03_E05"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  },
+  {
+    "asset_id": "G_crab",
+    "id": "crab",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-83b3c543-eb2a-4788-a428-13784ad8008e.png",
+    "prompt": "Use case: stylized-concept. EP13普通大螃蟹参考资产。柔和儿童3D动画环境风格，真实甲壳PBR细节，红棕色甲壳、两只粗壮可夹物钳、自然蟹腿和眼柄，不是拟人机甲。中性浅沙色背景，完整正面、侧面与俯视三个视图；同一只螃蟹，普通海滩动物大小，不出现人类身体或夸张人脸，无文字水印。用于20厘米迷你雷犀较劲后被夹头的戏，保持可读双钳。",
+    "refs": [
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "红棕硬壳、双钳和蟹腿三视图可辨；眼柄有动画化处理，尺寸由镜头对照锁定。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_crab_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_crab_v1.png",
+    "sha256": "7adc5a4a6ed607a51339c5d93b418fe5e93f1db20aff131b40134480fa724d32",
+    "reference_hashes": {
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg": "a009162a1856b24379505f6d691fa1e50bc2e0cee7cb2ce262d996fa85c0bc7b"
+    },
+    "planned_shot_groups": [
+      "SC03_E06",
+      "SC03_E09"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  },
+  {
+    "asset_id": "G_sand_lion",
+    "id": "sand_lion",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-8436e416-a075-49f8-bc05-89a6da71fc67.png",
+    "prompt": "Use case: stylized-concept. EP13阿呜堆的炎狮雏形沙雕关键资产。参考1为日常海滩背景与材质，参考2只控制炎狮头冠和大致轮廓，不照搬金属机体。单一场景画面，地面近景拍一个儿童刚堆成的粗糙沙质炎狮雏形，高约35厘米，简化尖角狮冠和短臂、圆粗身体，都完全由湿沙塑成；沙雕旁地上放一把小型蓝色塑料儿童沙铲。海滩前景空沙地，远处原有伞和救生塔虚化。中午暖阳，3D动画PBR湿沙颗粒。没有真机甲、人物或文字，沙雕未被撞坏。16:9。",
+    "refs": [
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg",
+      "K:/KS4/04_assets/EP11/人物/炎狮/炎狮_迷你人形态.png"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "沙质炎狮雏形与蓝塑料铲可辨，非金属机甲；背景用于沙雕近景，不能替代整场机位。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_sand_lion_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_sand_lion_v1.png",
+    "sha256": "ce68d1640b93bb1b52a3305dad5f8d380c278454fde745ad9ab0fa0f82c3ccab",
+    "reference_hashes": {
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg": "a009162a1856b24379505f6d691fa1e50bc2e0cee7cb2ce262d996fa85c0bc7b",
+      "K:/KS4/04_assets/EP11/人物/炎狮/炎狮_迷你人形态.png": "412e8f4770beffd9e1561793a354f32670443fa53d8b135e08460ec436164176"
+    },
+    "planned_shot_groups": [
+      "SC03_E08",
+      "SC03_E09"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  },
+  {
+    "asset_id": "G_father_camera",
+    "id": "father_camera",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-e5df074d-9b8d-40a5-b2c5-25da54c14294.png",
+    "prompt": "Use case: identity-preserve. EP13爸爸度假拍照形态资产。参考图片是唯一身份标准，保持原来眼镜、棕发、红格衬衫、土黄摄影马甲、蓝牛仔裤、棕靴和胸前小圆挂表；只按本集剧本添加一台挂在脖子黑色肩带上的小型黑色相机，置于胸腹前，不挡脸，圆挂表可以位于相机上方。浅灰白背景，全身正面、侧面、背面三视图，加一张头肩特写。无其他人物、无文字水印。保持原有儿童3D动画电影的身份和皮肤衣服材质。",
+    "refs": [
+      "K:/KS4/04_assets/EP01/人物/主要人物/阿呜爸爸.png"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "保留眼镜/格衬衫/马甲/挂表，黑相机与肩带可辨；按本轮补入爸爸原卡同身份采用。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_father_camera_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_father_camera_v1.png",
+    "sha256": "e7eca79ff116b3740f0b5509c2365c417d088708a1085c18dea45bbee6b7c234",
+    "reference_hashes": {
+      "K:/KS4/04_assets/EP01/人物/主要人物/阿呜爸爸.png": "ba81dccf0ce3f48cd393e71a78c106efc060546db95855868680a57ef8bbcd86"
+    },
+    "planned_shot_groups": [
+      "SC02_E02",
+      "SC03_E12",
+      "SC05_E27"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  },
+  {
+    "asset_id": "G_bottle",
+    "id": "bottle",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-389cb3f3-7048-44d1-ae70-7a332ee0adc1.png",
+    "prompt": "Use case: stylized-concept. EP13男生饮用、抛弃并砸到阿呜额头的普通塑料汽水瓶，作为关键道具身份参考。单个透明PET瓶，约500毫升，蓝色塑料旋盖，蓝白无字标签，带轻微凹痕，瓶中已空，无品牌无可读文字。浅灰背景，正面、侧面、倒地三个同一瓶视图，3D动画PBR塑料材质，匹配参考海滩的光质。只画瓶子，无人物无机器人无水印。",
+    "refs": [
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "透明空瓶、蓝盖蓝白无字标签，立/倒视图；道具设计为临时，不是原文确定配色。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_bottle_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_bottle_v1.png",
+    "sha256": "720e22591407c8091fcdffff640001ef2aba909863a287dde338b9c702517af3",
+    "reference_hashes": {
+      "K:/KS4/04_assets/EP13/场景/海滩场景/日常活动区.jpg": "a009162a1856b24379505f6d691fa1e50bc2e0cee7cb2ce262d996fa85c0bc7b"
+    },
+    "planned_shot_groups": [
+      "SC03_E10",
+      "SC03_E11"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  },
+  {
+    "asset_id": "G_net",
+    "id": "net",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-afb59491-0c86-402a-861f-ef2ee9d26ca1.png",
+    "prompt": "Use case: precise-object-edit. 提取参考图中的粗绳渔网，制作EP13同一张可搬运废旧渔网的道具参考资产。保留棕色粗绳、方形网眼、两侧较粗边绳及少量破损，网应是绳网而非金属链或能量网。去掉海滩和岩石，浅灰底，整张网平铺展开一幅，右下角小幅卷起状态参考。无固定岩石无人物，无文字水印，3D动画PBR绳纤维。此图只控制外观，物理总长将在镜头尺度中指定，不烘焙尺寸标尺。",
+    "refs": [
+      "K:/KS4/04_assets/EP13/场景/海滩场景/礁石滩战斗区1.jpg"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "棕色粗绳网眼和破损可辨，无金属/能量质感；只绑定网身份，20米巨物绊网实际长度与结点待06。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_net_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_net_v1.png",
+    "sha256": "765aaed029c0ce92a5de293b0268081bcd1163feb02803b53a3a47d4fbc2d1f6",
+    "reference_hashes": {
+      "K:/KS4/04_assets/EP13/场景/海滩场景/礁石滩战斗区1.jpg": "a5a00d9b6c9115ed24a14a68faacc14a8fd36230d19c19d484808b9a5595d713"
+    },
+    "planned_shot_groups": [
+      "SC04_E14",
+      "SC04_E17",
+      "SC04_E18"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  },
+  {
+    "asset_id": "G_garbage_base",
+    "id": "garbage_base",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-b96ccdf1-e616-4abd-8a06-ca9e2972edd7.png",
+    "prompt": "Use case: identity-preserve. EP13垃圾晶兽独立基础形态资产。参考图只取右侧垃圾晶兽的正背面为身份标准，左边红金炎狮完全排除，不出现在输出中。保留原怪兽厚重轮廓、废轮胎、混色瓶罐、水管、垃圾层、紫色目镜，嘴部是固定刚性锯齿状孔洞结构不做活嘴设计。按剧本修改为战斗初期核心被厚垃圾层彻底遮住：胸部原本发光的紫色晶石位置必须覆盖多层废木板和塑料废品，正面看不到晶石也不透紫光；不要删掉体内存在核心的设定，只是画面中不可见。双臂都还是粗壮垃圾拳，没有重锤。中性深灰底，正面全身、背面全身和侧面全身三个视图，同一只垃圾晶兽，无文字无其他角色。维持原本3D动画电影PBR垃圾材质。",
+    "refs": [
+      "K:/KS4/03_desgin/E13/角色/E13垃圾晶怪.jpg"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "排除左侧炎狮、胸部核心完全遮盖、双拳无锤；刚性齿形开口继承原设计，不作肉质嘴部动画。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_garbage_base_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_garbage_base_v1.png",
+    "sha256": "19906b1c3ffad96f6b39822db9a2a41d5790865f0852e74d1934e4b16ce492c1",
+    "reference_hashes": {
+      "K:/KS4/03_desgin/E13/角色/E13垃圾晶怪.jpg": "9f5fc6da150294746af130e70eca2d9c3d1b37059f180f5130a9b916babec5f6"
+    },
+    "planned_shot_groups": [
+      "SC03_E11",
+      "SC04_E13",
+      "SC04_E15",
+      "SC04_E16",
+      "SC04_E17"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  },
+  {
+    "asset_id": "G_garbage_hammer",
+    "id": "garbage_hammer",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-870bdc01-536c-478b-9848-8973ce6b70b1.png",
+    "prompt": "Use case: identity-preserve. EP13垃圾晶兽强化重锤形态资产。参考图只取右侧垃圾晶兽，绝对不画左侧炎狮。保留废轮胎、水管、塑料瓶罐拼合的原怪兽轮廓、紫色目镜、固定刚性齿形面罩。按剧本L181强化：怪兽自身右臂远端由新增垃圾聚合成一只巨大的不规则垃圾重锤，右臂和锤头相连，不是左手，不生成第二把锤。胸口核心仍被厚厚木板、塑料、瓶罐垃圾层盖住，完全不可见、不能透紫光。中性深灰底，正面全身、背面全身、右侧全身三视图，保持同一只怪兽的3D动画PBR材质，无文字、无其他人物机甲。",
+    "refs": [
+      "K:/KS4/03_desgin/E13/角色/E13垃圾晶怪.jpg"
+    ],
+    "authority": "先集中询问路径并给予补充机会；用户后明确回复没有的直接生成同风格；已受理不重复提交",
+    "review": {
+      "status": "passed_visual_asset_review",
+      "note": "同一废品怪，正面自身右臂凝成一把垃圾锤，胸核遮盖；静态身份可用，命中/受力未验证。",
+      "video_consistency": "NOT_TESTED"
+    },
+    "temporary_design": true,
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_garbage_hammer_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_garbage_hammer_v1.png",
+    "sha256": "bbd2decff13e57d0033890573ed38d755c35fa8578cc34f157d874a643487d1d",
+    "reference_hashes": {
+      "K:/KS4/03_desgin/E13/角色/E13垃圾晶怪.jpg": "9f5fc6da150294746af130e70eca2d9c3d1b37059f180f5130a9b916babec5f6"
+    },
+    "planned_shot_groups": [
+      "SC04_E18",
+      "SC04_E20",
+      "SC04_E21",
+      "SC04_E22",
+      "SC04_E23",
+      "SC04_E24"
+    ],
+    "bound_segment_ids": [],
+    "actual_upload_status": "NOT_UPLOADED"
+  }
+]

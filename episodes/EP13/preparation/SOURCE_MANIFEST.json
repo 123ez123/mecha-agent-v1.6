@@ -1,0 +1,61 @@
+{
+  "source": "K:\\KS4\\02_script\\E13\\KS2剧本13集「真正的伙伴」_V2（0901）_终_形态修订_0907.docx",
+  "sha256": "fee60cb730d40b69721ba075dd6eb180b43ec825c0b7308be1f85b36a9d4da16",
+  "local_copy": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\script\\KS2剧本13集「真正的伙伴」_V2（0901）_终_形态修订_0907.docx",
+  "extracted_text": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\script\\EP13_真正的伙伴_0907.txt",
+  "extracted_sha256": "d13d0d9dfddf9a1367dbf651b603c04dfef134386d6b59ca16c6450a046f1da7",
+  "paragraphs": 256,
+  "tables": 0,
+  "insertions": [
+    {
+      "attributes": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}id": "3",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}author": "Codex",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}date": "2026-09-07T04:31:50Z"
+      },
+      "text": "（机甲）"
+    },
+    {
+      "attributes": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}id": "4",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}author": "Codex",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}date": "2026-09-07T04:31:50Z"
+      },
+      "text": "（机甲）"
+    },
+    {
+      "attributes": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}id": "5",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}author": "Codex",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}date": "2026-09-07T04:31:50Z"
+      },
+      "text": "（机甲）"
+    },
+    {
+      "attributes": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}id": "6",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}author": "Codex",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}date": "2026-09-07T04:31:50Z"
+      },
+      "text": "（机甲）"
+    },
+    {
+      "attributes": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}id": "7",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}author": "Codex",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}date": "2026-09-07T04:31:50Z"
+      },
+      "text": "（机甲）"
+    },
+    {
+      "attributes": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}id": "8",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}author": "Codex",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}date": "2026-09-07T04:31:50Z"
+      },
+      "text": "（机甲）"
+    }
+  ],
+  "deletions": 0,
+  "extraction_policy": "保留空段和原段号；读取含插入修订的最终显示文本；原DOCX未改，修订未接受/拒绝。"
+}

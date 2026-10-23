@@ -1,0 +1,84 @@
+{
+  "date": "2026-10-23",
+  "change": "资产检索、请用户补充、未补充时依预授权生图、复核保存并绑定",
+  "status": "provisional",
+  "implementation_scope": "执行代理指令与Skill；未新增终端生图API或机械缺项硬门禁",
+  "evidence": [
+    "用户2026-10-23明确要求",
+    "episodes/EP12/compile_prompts.py:105",
+    "episodes/EP12/assets/ASSET_LINEAGE.json",
+    "output/runs/EP12_PRODUCTION_V1/POSTMORTEM.md"
+  ],
+  "validation": {
+    "regression": {
+      "command": ".venv/Scripts/python.exe -m pytest tests/test_run_pipeline.py tests/test_project_isolation.py -q",
+      "exit_code": 0,
+      "passed": 27,
+      "failed": 0
+    },
+    "effective_packets": {
+      "mode": "临时run实际init/export",
+      "legacy_project": "PASS",
+      "generic_project": "PASS",
+      "generic_project_isolation": "PASS",
+      "production_runs_modified": false
+    },
+    "prompt_output_schema": "原Skill固定输出结构后半部逐字不变；通用与原项目区块顺序一致",
+    "ledger": "JSON可读、原条目数量保留、合并现有身份/参考图条目",
+    "skill_validator": {
+      "function_result": "PASS: Skill is valid!",
+      "note": "项目和捆绑Python缺少PyYAML；临时安装后validate_skill函数通过，但同进程载入pyd导致Windows临时目录清理失败，命令退出1。清理命令被策略拒绝，未获更具体原因，未重试删除；后续子进程复查因PyPI连接超时未执行。未修改项目Python依赖。"
+    },
+    "diff_check": "PASS for tracked workflow and Skill; current-turn changes compared with six before snapshots",
+    "desk_review_cases": [
+      "可用反打图已存在则复用",
+      "缺项先问，未补充按已有预授权生成",
+      "用户要求等待则保持等待",
+      "工具不可用不伪造资产",
+      "生成后需实际查看、保存和绑定；未验收不记通过"
+    ],
+    "desk_review_limit": "以上仅规则走查，未真实调用生图或证明执行者决策稳定性",
+    "new_images_generated": 0,
+    "new_videos_generated": 0,
+    "artistic_benefit_verified": false
+  },
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "before_sha256": "97223a168dc812e606f5f9b1c8472807a2bda4767d879dae6e3cb0d4e9ae32be",
+      "after_sha256": "734c4c22d1f743363c6d8ab18ee5d2c6b0af1a808abdb8c297f0a93dd8d23be7"
+    },
+    {
+      "path": "docs/EPISODE_WORKFLOW.md",
+      "before_sha256": "c932cf012f0db77013780e09f76a9713ab4aeecf09ccad57414ebb30fbdd90cd",
+      "after_sha256": "f93a9a108edd6f654f867a6c71352cb5dfe31c49541c645d167a5243741da0b1"
+    },
+    {
+      "path": "docs/ASSET_INTAKE.md",
+      "before_sha256": null,
+      "after_sha256": "24895c487b4515eca988d5d2d9d131f3599d3012b1d2d611ecd79d5281db2243"
+    },
+    {
+      "path": "skill/SKILL.md",
+      "before_sha256": "4618dc5ddb04ecbef26d9481ff6296ac1bf958cf969e759217f8033438edb6c6",
+      "after_sha256": "e31b6f8bb3fb310edff435774065e154cc7f3d73a1db04b806ebd5136ade9cca"
+    },
+    {
+      "path": "skill/GENERIC_PROJECT_SKILL.md",
+      "before_sha256": "68b7d0f882b2f7c9868a1c981b4c9cae2b46664fb06724ec3bcaed89dc633773",
+      "after_sha256": "4a3aa59db999a91a6542c235122e1cc42b632fbe9967d5118ee800fb1f258915"
+    },
+    {
+      "path": ".dao/evolution/ledger.json",
+      "before_sha256": "ba34db6b385887b654ec60ac6f9770c7611190f145aff8b5734adc869690b0a0",
+      "after_sha256": "315202bb93902c6e4ab91a0e5cc540844af24f5b7a6772758998be046d76f472"
+    },
+    {
+      "path": "output/runs/EP12_PRODUCTION_V1/POSTMORTEM.md",
+      "before_sha256": "dab658035530fc120acc40ae9d61ae93de7fa13cb0d6fc98fd56fad64e8e1e47",
+      "after_sha256": "428adbd5c3c01c7eb570533048fd0aafcdeb7bdbdc685f30a1ad2c00be89d9b0"
+    }
+  ],
+  "rollback": "从before快照逐项恢复本轮改动，并撤回新增ASSET_INTAKE文档；恢复前合并后续修改，保留原图、任务和成片，不重置工作区",
+  "next_validation": "下一次真实制作核查检索结果、用户补充/预授权生图、文件复核与实际镜头引用，再用原速成片验证一致性"
+}

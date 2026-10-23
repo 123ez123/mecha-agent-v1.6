@@ -2,18 +2,32 @@
   "runninghub": {
     "app_id": "2085304953094107137",
     "instance_type": "plus",
-    "resolution": "720p"
+    "resolution": "720p",
+    "enabled": false
   },
   "jimeng": {
     "executable": ".tools/dreamina/dreamina.exe",
     "resolution": "720p",
     "model_version": "seedance2.0mini"
   },
+  "runninghub_model": {
+    "enabled": false,
+    "base_url": "https://www.runninghub.cn",
+    "api_key_env": "RUNNINGHUB_ENTERPRISE_API_KEY",
+    "upload_endpoint": "/openapi/v2/media/upload/binary",
+    "endpoint": "/openapi/v2/rhart-video/sparkvideo-2.0-mini/multimodal-video",
+    "query_endpoint": "/openapi/v2/query",
+    "resolution": "480p",
+    "ratio": "16:9",
+    "generate_audio": true
+  },
   "batch": {
     "primary": "jimeng",
     "fallback": "runninghub",
-    "jimeng_workers": 2,
+    "backup": "runninghub_model",
+    "jimeng_workers": 5,
     "runninghub_workers": 5,
+    "runninghub_model_workers": 2,
     "poll_interval_seconds": 20,
     "max_wait_seconds": 1800,
     "max_query_errors": 3

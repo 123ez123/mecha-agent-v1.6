@@ -1,0 +1,1018 @@
+{
+  "_meta": {
+    "scale_root": "阿呜::普通儿童形态",
+    "episode": "EP12",
+    "source": "用户已确认尺度，参考图身份及临时非主角尺度分开记录"
+  },
+  "states": {
+    "阿呜::普通儿童形态": {
+      "character": "阿呜",
+      "form": "普通儿童形态",
+      "aliases": [
+        "阿呜",
+        "普通儿童阿呜"
+      ],
+      "identity": {
+        "value": "棕色刺状短发，白色无袖连帽衫罩蓝色上衣，蓝色短裤，红白运动鞋，左腕红金变身手环",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "棕色刺状短发，白色无袖连帽衫罩蓝色上衣，蓝色短裤，红白运动鞋，左腕红金变身手环",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "棕色刺状短发，白色无袖连帽衫罩蓝色上衣，蓝色短裤，红白运动鞋，左腕红金变身手环",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A06_阿呜_戴手表版.png"
+      },
+      "provisional_size": {
+        "height_m": 1.4,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.0
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "阿呜",
+        "棕色",
+        "白色",
+        "手环"
+      ]
+    },
+    "大彪::学生": {
+      "character": "大彪",
+      "form": "学生",
+      "aliases": [
+        "大彪"
+      ],
+      "identity": {
+        "value": "圆脸寸头壮实男孩，黄色短袖印白色图案，深蓝短裤，灰白运动鞋",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "圆脸寸头壮实男孩，黄色短袖印白色图案，深蓝短裤，灰白运动鞋",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "圆脸寸头壮实男孩，黄色短袖印白色图案，深蓝短裤，灰白运动鞋",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A03_大彪角色模卡.png"
+      },
+      "provisional_size": {
+        "height_m": 1.45,
+        "provisional": true,
+        "approved": false,
+        "source": "临时制作尺度"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.0357142857142858
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "大彪",
+        "黄色",
+        "短裤"
+      ]
+    },
+    "小智::学生": {
+      "character": "小智",
+      "form": "学生",
+      "aliases": [
+        "小智"
+      ],
+      "identity": {
+        "value": "棕色卷翘短发瘦男孩，圆框眼镜，白衬衫，棕色领带与背带，深色长裤",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "棕色卷翘短发瘦男孩，圆框眼镜，白衬衫，棕色领带与背带，深色长裤",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "棕色卷翘短发瘦男孩，圆框眼镜，白衬衫，棕色领带与背带，深色长裤",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A04_小智角色模卡.png"
+      },
+      "provisional_size": {
+        "height_m": 1.35,
+        "provisional": true,
+        "approved": false,
+        "source": "临时制作尺度"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.9642857142857144
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "小智",
+        "眼镜",
+        "白色"
+      ]
+    },
+    "老师::科学老师": {
+      "character": "老师",
+      "form": "科学老师",
+      "aliases": [
+        "老师"
+      ],
+      "identity": {
+        "value": "深棕短发成年男老师，细框眼镜，浅蓝挽袖衬衫，深蓝长裤，棕色平底鞋",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "深棕短发成年男老师，细框眼镜，浅蓝挽袖衬衫，深蓝长裤，棕色平底鞋",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "深棕短发成年男老师，细框眼镜，浅蓝挽袖衬衫，深蓝长裤，棕色平底鞋",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A34_科学老师.png"
+      },
+      "provisional_size": {
+        "height_m": 1.75,
+        "provisional": true,
+        "approved": false,
+        "source": "临时制作尺度"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.25
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "老师",
+        "眼镜",
+        "浅蓝"
+      ]
+    },
+    "同学::学生群像": {
+      "character": "同学",
+      "form": "学生群像",
+      "aliases": [
+        "同学"
+      ],
+      "identity": {
+        "value": "小学男女同学，儿童身高，现代便服；路人图仅取儿童形象",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "小学男女同学，儿童身高，现代便服；路人图仅取儿童形象",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "小学男女同学，儿童身高，现代便服；路人图仅取儿童形象",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A05_一堆通用路人.png"
+      },
+      "provisional_size": {
+        "height_m": 1.35,
+        "provisional": true,
+        "approved": false,
+        "source": "临时制作尺度"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.9642857142857144
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "同学",
+        "儿童"
+      ]
+    },
+    "佳欣::学生": {
+      "character": "佳欣",
+      "form": "学生",
+      "aliases": [
+        "佳欣"
+      ],
+      "identity": {
+        "value": "橙色齐肩短发女孩，粉色心形图案长袖上衣，深蓝长裤，棕鞋",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "橙色齐肩短发女孩，粉色心形图案长袖上衣，深蓝长裤，棕鞋",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "橙色齐肩短发女孩，粉色心形图案长袖上衣，深蓝长裤，棕鞋",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A26_佳欣.png"
+      },
+      "provisional_size": {
+        "height_m": 1.35,
+        "provisional": true,
+        "approved": false,
+        "source": "临时制作尺度"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.9642857142857144
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "佳欣",
+        "橙色",
+        "粉色"
+      ]
+    },
+    "裂空::迷你人形态": {
+      "character": "裂空",
+      "form": "迷你人形态",
+      "aliases": [
+        "裂空",
+        "迷你人形裂空"
+      ],
+      "identity": {
+        "value": "20cm橙白金色迷你机甲，青色目镜，橙色翼肩，白色四肢，固定硬面甲没有嘴巴",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "20cm橙白金色迷你机甲，青色目镜，橙色翼肩，白色四肢，固定硬面甲没有嘴巴",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20cm橙白金色迷你机甲，青色目镜，橙色翼肩，白色四肢，固定硬面甲没有嘴巴",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A20_裂空迷你人形.png"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械铰链、转轴与承重结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "裂空",
+        "橙",
+        "青色",
+        "机甲"
+      ]
+    },
+    "裂空::迷你飞机": {
+      "character": "裂空",
+      "form": "迷你飞机",
+      "aliases": [
+        "裂空",
+        "迷你飞机裂空"
+      ],
+      "identity": {
+        "value": "20cm橙白色迷你飞机，尖鼻白色机头，橙色机翼、青色驾驶窗，固定机头没有嘴巴",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "20cm橙白色迷你飞机，尖鼻白色机头，橙翼、青色驾驶窗，固定机头没有嘴巴",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20cm橙白色迷你飞机，尖鼻白色机头，橙色机翼、青色驾驶窗，固定机头没有嘴巴",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A19_裂空迷你飞机.png"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械铰链、转轴与承重结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "裂空",
+        "橙白色",
+        "机翼"
+      ]
+    },
+    "裂空::巨大飞机": {
+      "character": "裂空",
+      "form": "巨大飞机",
+      "aliases": [
+        "裂空",
+        "巨大飞机裂空"
+      ],
+      "identity": {
+        "value": "20m巨大橙白金机械飞机，尖锐白色机头，橙色机翼，青色能量线，机翼铰链与尾喷口",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "20m巨大橙白金机械飞机，尖锐白色机头，橙色机翼，青色能量线，机翼铰链与尾喷口",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20m巨大橙白金机械飞机，尖锐白色机头，橙色机翼，青色能量线，机翼铰链与尾喷口",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A21_裂空巨大飞机.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "机械铰链、转轴与承重结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "裂空",
+        "橙白",
+        "机翼"
+      ]
+    },
+    "裂空::人形机甲": {
+      "character": "裂空",
+      "form": "人形机甲",
+      "aliases": [
+        "裂空",
+        "人形机甲裂空"
+      ],
+      "identity": {
+        "value": "20m橙白金人形机甲，青色目镜，橙色翼肩与白色腿甲，背部机械翼；固定面甲没有嘴巴；右手弓形武器",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "20m橙白金人形机甲，青色目镜，橙色翼肩与白色腿甲，背部机械翼；固定面甲没有嘴巴；右手弓形武器",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20m橙白金人形机甲，青色目镜，橙色翼肩与白色腿甲，背部机械翼；固定面甲没有嘴巴；右手弓形武器",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A22_裂空持弓机甲.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "机械铰链、转轴与承重结构"
+      },
+      "weapons": {
+        "value": "弓形武器与金色破空光波"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "裂空",
+        "橙",
+        "弓",
+        "机甲"
+      ]
+    },
+    "阿呜::狮牙超人形态": {
+      "character": "阿呜",
+      "form": "狮牙超人形态",
+      "aliases": [
+        "狮牙超人"
+      ],
+      "identity": {
+        "value": "20m狮牙超人红金头盔与红金装甲，黑色贴身战衣，青色目镜和胸口能量纹；封闭面罩保持固定",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "20m狮牙超人红金头盔与红金装甲，黑色贴身战衣，青色目镜和胸口能量纹；封闭面罩保持固定",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20m狮牙超人红金头盔与红金装甲，黑色贴身战衣，青色目镜和胸口能量纹；封闭面罩保持固定",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A01_03_狮牙超人三视图.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "狮牙超人",
+        "红金",
+        "黑色"
+      ]
+    },
+    "游隼晶兽::巨大机械猛禽": {
+      "character": "游隼晶兽",
+      "form": "巨大机械猛禽",
+      "aliases": [
+        "游隼晶兽"
+      ],
+      "identity": {
+        "value": "20m巨大黑灰红机械猛禽，分叉头冠、紫色目镜与胸口核心，黑色翼甲和红色甲缘，双翼上的环状动力结构；固定喙形面甲没有嘴巴",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "20m巨大黑灰红机械猛禽，分叉头冠、紫色目镜与胸口核心，黑色翼甲和红色甲缘，双翼上的环状动力结构；固定喙形面甲没有嘴巴",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20m巨大黑灰红机械猛禽，分叉头冠、紫色目镜与胸口核心，黑色翼甲和红色甲缘，双翼上的环状动力结构；固定喙形面甲没有嘴巴",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A02_E12游隼晶兽模卡.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "机械铰链、转轴与承重结构"
+      },
+      "weapons": {
+        "value": "磁电流与闪电"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "游隼晶兽",
+        "黑",
+        "红",
+        "紫色"
+      ]
+    },
+    "翼刃::人形机甲": {
+      "character": "翼刃",
+      "form": "人形机甲",
+      "aliases": [
+        "翼刃"
+      ],
+      "identity": {
+        "value": "20m蓝紫金修长机甲，尖角头冠，青色胸口核心，折叠翼甲；固定面甲没有嘴巴",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "20m蓝紫金修长机甲，尖角头冠，青色胸口核心，折叠翼甲；固定面甲没有嘴巴",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20m蓝紫金修长机甲，尖角头冠，青色胸口核心，折叠翼甲；固定面甲没有嘴巴",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A24_翼刃机甲.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "机械铰链、转轴与承重结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "翼刃",
+        "蓝紫",
+        "青色"
+      ]
+    },
+    "猎豹超人::闪回战士": {
+      "character": "猎豹超人",
+      "form": "闪回战士",
+      "aliases": [
+        "猎豹超人",
+        "模糊声音"
+      ],
+      "identity": {
+        "value": "20m橙黑装甲英雄，橙色猫科头盔、黑色封闭面罩、蓝色目镜与圆形胸核",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "20m橙黑装甲英雄，橙色猫科头盔、黑色封闭面罩、蓝色目镜与圆形胸核",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20m橙黑装甲英雄，橙色猫科头盔、黑色封闭面罩、蓝色目镜与圆形胸核",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A27_猎豹超人.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "猎豹超人",
+        "橙",
+        "黑色"
+      ]
+    },
+    "角犀超人::闪回战士": {
+      "character": "角犀超人",
+      "form": "闪回战士",
+      "aliases": [
+        "角犀超人"
+      ],
+      "identity": {
+        "value": "20m黄色装甲英雄，犀角头盔，黑色封闭面罩与贴身战衣，圆形胸核",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "20m黄色装甲英雄，犀角头盔，黑色封闭面罩与贴身战衣，圆形胸核",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20m黄色装甲英雄，犀角头盔，黑色封闭面罩与贴身战衣，圆形胸核",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A28_角犀超人.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "角犀超人",
+        "黄色",
+        "黑色"
+      ]
+    },
+    "巨猩超人::闪回战士": {
+      "character": "巨猩超人",
+      "form": "闪回战士",
+      "aliases": [
+        "巨猩超人"
+      ],
+      "identity": {
+        "value": "20m蓝白绿装甲英雄，方形蓝色头盔，绿色目镜，宽大前臂，黑色贴身战衣",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "20m蓝白绿装甲英雄，方形蓝色头盔，绿色目镜，宽大前臂，黑色贴身战衣",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20m蓝白绿装甲英雄，方形蓝色头盔，绿色目镜，宽大前臂，黑色贴身战衣",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A29_巨猩超人.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "巨猩超人",
+        "蓝",
+        "绿色"
+      ]
+    },
+    "灵狐超人::闪回战士": {
+      "character": "灵狐超人",
+      "form": "闪回战士",
+      "aliases": [
+        "灵狐超人"
+      ],
+      "identity": {
+        "value": "20m粉白黑装甲英雄，粉色狐耳头盔与青色胸核，固定封闭面罩",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "20m粉白黑装甲英雄，粉色狐耳头盔与青色胸核，固定封闭面罩",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20m粉白黑装甲英雄，粉色狐耳头盔与青色胸核，固定封闭面罩",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A30_灵狐超人.png"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户本轮确认沿用"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "灵狐超人",
+        "粉",
+        "黑"
+      ]
+    },
+    "超级1号::无人机": {
+      "character": "超级1号",
+      "form": "无人机",
+      "aliases": [
+        "超级1号"
+      ],
+      "identity": {
+        "value": "40cm橙白色学生组装无人机，白色尖机头与橙色机翼；没有意识，不是裂空",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "40cm橙白色学生组装无人机，白色尖机头与橙色机翼；没有意识，不是裂空",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "40cm橙白色学生组装无人机，白色尖机头与橙色机翼；没有意识，不是裂空",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A15_无人机超级1号四视图.png"
+      },
+      "provisional_size": {
+        "height_m": 0.4,
+        "provisional": true,
+        "approved": false,
+        "source": "临时制作尺度"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.28571428571428575
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "超级1号",
+        "橙白色",
+        "无人机"
+      ]
+    },
+    "游隼::无人机": {
+      "character": "游隼",
+      "form": "无人机",
+      "aliases": [
+        "游隼"
+      ],
+      "identity": {
+        "value": "40cm黑红色无人机，灰黑机身、红色翼面、单尖机头；小智组装，变异前无表情",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "40cm黑红色无人机，灰黑机身、红色翼面、单尖机头；小智组装，变异前无表情",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "40cm黑红色无人机，灰黑机身、红色翼面、单尖机头；小智组装，变异前无表情",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A11_无人机游隼四视图.png"
+      },
+      "provisional_size": {
+        "height_m": 0.4,
+        "provisional": true,
+        "approved": false,
+        "source": "临时制作尺度"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.28571428571428575
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "游隼",
+        "黑红色",
+        "无人机"
+      ]
+    },
+    "火烈鸟::无人机": {
+      "character": "火烈鸟",
+      "form": "无人机",
+      "aliases": [
+        "火烈鸟"
+      ],
+      "identity": {
+        "value": "40cm黑红色无人机，红色尾翼与双环动力结构；大彪组装，普通物体没有意识",
+        "source": "当前参考图；科学老师为用户授权新增设计"
+      },
+      "colors": {
+        "value": "40cm黑红色无人机，红色尾翼与双环动力结构；大彪组装，普通物体没有意识",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "40cm黑红色无人机，红色尾翼与双环动力结构；大彪组装，普通物体没有意识",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A13_无人机四视图.png"
+      },
+      "provisional_size": {
+        "height_m": 0.4,
+        "provisional": true,
+        "approved": false,
+        "source": "临时制作尺度"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.28571428571428575
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "按本集逐段状态变化，不自动修复"
+      },
+      "transform_lineage": {
+        "value": "裂空迷你飞机/迷你人形/巨大飞机/人形机甲；阿呜普通/狮牙超人；游隼无人机/晶兽"
+      },
+      "required_tokens": [
+        "火烈鸟",
+        "黑红色",
+        "无人机"
+      ]
+    }
+  }
+}

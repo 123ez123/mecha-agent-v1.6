@@ -1,0 +1,22 @@
+[
+  {
+    "id": "mother",
+    "tool": "image_gen",
+    "tool_version": null,
+    "source_path": "C:\\Users\\liurongyi\\.codex\\generated_images\\01a166ee-5b3b-71b3-8257-d7b464f9af94\\exec-49caf928-2dc5-4902-bba7-01a366521801.png",
+    "prompt": "Use case: identity-preserve. 为EP13制作阿呜妈妈度假形态的三视图资产，参考图是唯一身份和画风标准。保留同一棕色侧分短发成年妈妈的脸、眼睛、身材、原有红色白领白裙边连衣裙、红鞋及柔和3D动画材质。只增加剧本要求的浅麦色宽檐太阳帽和黑色墨镜（墨镜戴在眼前）。干净浅灰底，正面、侧面、背面全身三视图并排，比例一致，无其他角色、无文字无水印。不是新角色设计。输出为可供多参考视频引用的制作资产。",
+    "refs": [
+      "K:/KS4/04_assets/EP13/人物/阿呜妈妈.png"
+    ],
+    "review": {
+      "status": "passed_asset_review",
+      "note": "已看返回图；同一短棕发红裙妈妈；帽、墨镜和三视图齐备；帽带细节属临时制作设定；不代表视频身份稳定。"
+    },
+    "project_path": "K:\\KS4\\04_assets\\EP13\\generated\\EP13_mother_v1.png",
+    "local_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_mother_v1.png",
+    "sha256": "f93e0620d2964380ab986aa26619cd78c03713b7d7220441ca4def3b4dbd9f37",
+    "reference_hashes": {
+      "K:/KS4/04_assets/EP13/人物/阿呜妈妈.png": "9c2e3baba88e8d843b5702597bd890a9bcd4e621017d0f8daf31f224ef0492cb"
+    }
+  }
+]

@@ -19,6 +19,9 @@ FIXED = {'prompts_v4/S004.txt': ROOT / 'tests' / 'fixtures' / 'smoke_v4_S004_fix
 @pytest.fixture
 def runs(tmp_path, monkeypatch):
     monkeypatch.setattr(P, 'RUNS', tmp_path / 'runs')
+    # Replay the historical v1.1 package with its original policy, not today's
+    # default for newly authored episodes. v1.7 has separate activation tests.
+    monkeypatch.setattr(P, 'DIRECTOR_POLICY', tmp_path / 'historical_no_director_policy.json')
     return tmp_path
 
 

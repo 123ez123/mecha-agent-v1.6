@@ -1,0 +1,10 @@
+{
+  "project_id": "replace_with_unique_project_id",
+  "title": "填写新项目名称",
+  "audience": "填写目标观众",
+  "visual_style": "填写视觉媒介、渲染质感与镜头基调",
+  "world": "world.md",
+  "skill": "../../skill/GENERIC_PROJECT_SKILL.md",
+  "supplement": "../../skill/GENERIC_PROJECT_SUPPLEMENT.md",
+  "states_seed": "states_seed.json"
+}

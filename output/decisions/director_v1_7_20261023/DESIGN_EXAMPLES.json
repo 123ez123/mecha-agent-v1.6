@@ -1,0 +1,29 @@
+{
+  "status": "LOCAL_DESIGN_EXAMPLES_NOT_GENERATION_PROMPTS",
+  "camera_comedy": {
+    "before": "数秒匀速推进，泛泛表演震惊",
+    "after": "先稳住铺垫；信息被发现时0.35秒急摇至反应对象，给明确起止角度/焦点，0.3秒落稳读眼神；角色坐标与视线不变。倾斜只在出糗/失衡节拍出现，并交代滚转恢复。",
+    "preserve": "笑点前因、原句、必要反应、物理方位；不是每镜配额"
+  },
+  "scale_case": {
+    "source_episode": "EP13 S067 static frames 2.02s/5.67s",
+    "giant_m": 20,
+    "mini_m": 0.2,
+    "same_depth_m": 30,
+    "horizontal_fov_deg": 70,
+    "frame_height_px": 720,
+    "pinhole_estimated_giant_height_px": 609.34,
+    "pinhole_estimated_mini_height_px": 6.09,
+    "counterexample": "巨物全身和小伙伴同时清晰同框，导致把迷你伙伴画大",
+    "correction": "先远景建立100:1空间，再切低机位迷你角色近景，以巨物脚部作尺度锚点；不要求巨物全身同时入画",
+    "proof_scope": "planning geometry only; not new video verification"
+  },
+  "runtime": {
+    "old_EP13_plan_seconds": 894,
+    "target_seconds": 600,
+    "difference_seconds": 294,
+    "reduction_required_percent": 32.9,
+    "not_a_completed_recut": true,
+    "method": "03先对白下界与场次预算；去重复/空等，并行可并行的动作对白；不足先报告，不直接对旧成片加速"
+  }
+}

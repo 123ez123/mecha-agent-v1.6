@@ -1,0 +1,1255 @@
+{
+  "source": "K:\\KS4\\02_script\\E12\\KS2剧本12集「记忆里的影子」V4_0821_终.docx",
+  "source_sha256": "d625233109a6e6d6c221418a3417720d6f7ac277973c990621496905dad2086a",
+  "local_source": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\script\\KS2剧本12集「记忆里的影子」V4_0821_终.docx",
+  "extracted_text": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\script\\第12集_记忆里的影子_原段落.txt",
+  "extracted_sha256": "2a3de594e4660c87141525ae609b83b9ee9a14d8af52f4f850c2eb77f04ff92f",
+  "method": "OOXML body paragraph text; original wording and empty paragraphs preserved",
+  "paragraphs": [
+    {
+      "text_line": 1,
+      "docx_body_paragraph": 1,
+      "text": "第12集｜记忆里的影子"
+    },
+    {
+      "text_line": 2,
+      "docx_body_paragraph": 2,
+      "text": "无人机设计参考："
+    },
+    {
+      "text_line": 3,
+      "docx_body_paragraph": 3,
+      "text": "小智——游隼                          大彪——火烈鸟"
+    },
+    {
+      "text_line": 4,
+      "docx_body_paragraph": 4,
+      "text": "            "
+    },
+    {
+      "text_line": 5,
+      "docx_body_paragraph": 5,
+      "text": "阿呜——超级1号（跟裂空飞机形态外形差不多）"
+    },
+    {
+      "text_line": 6,
+      "docx_body_paragraph": 6,
+      "text": "游隼晶兽能力：释放磁电流捆绑对手并拉向自身；发射出闪电进行远程攻击。"
+    },
+    {
+      "text_line": 7,
+      "docx_body_paragraph": 7,
+      "text": "破空光波——（原第03集的招式，这时给了个正式命名）右手收回利刃，出现弓形武器，武器炮口凝聚金色尖锐能量束，精准射向敌人。"
+    },
+    {
+      "text_line": 8,
+      "docx_body_paragraph": 8,
+      "text": ""
+    },
+    {
+      "text_line": 9,
+      "docx_body_paragraph": 9,
+      "text": "场1"
+    },
+    {
+      "text_line": 10,
+      "docx_body_paragraph": 10,
+      "text": "时：日"
+    },
+    {
+      "text_line": 11,
+      "docx_body_paragraph": 11,
+      "text": "景：科学教室"
+    },
+    {
+      "text_line": 12,
+      "docx_body_paragraph": 12,
+      "text": "人：阿呜、小智、大彪、裂空（迷你飞机）、老师、同班同学"
+    },
+    {
+      "text_line": 13,
+      "docx_body_paragraph": 13,
+      "text": "课室里，讲台旁几张长桌拼在一起，堆满各式零件：机翼、马达、螺旋桨、遥控器、电池盒，杂乱混在一起。"
+    },
+    {
+      "text_line": 14,
+      "docx_body_paragraph": 14,
+      "text": "老师：这周的实践课是无人机组装，大家可以尽情发挥想象力，做出不一样的无人机。"
+    },
+    {
+      "text_line": 15,
+      "docx_body_paragraph": 15,
+      "text": "教室里爆发出一阵欢呼，老师拍了拍示意大家安静。"
+    },
+    {
+      "text_line": 16,
+      "docx_body_paragraph": 16,
+      "text": "老师：学校还设置了无人机障碍赛，第一名可是有奖励的哦。大家开始组装吧，但记住严禁在教室乱飞哦。"
+    },
+    {
+      "text_line": 17,
+      "docx_body_paragraph": 17,
+      "text": "阿呜眼睛放光地扒拉着零件，他拿起一对机翼比了比，又放回去，忽然视线停在一个遥控器上。特写，遥控器指示灯诡异地闪烁了一瞬紫光。"
+    },
+    {
+      "text_line": 18,
+      "docx_body_paragraph": 18,
+      "text": "阿呜眨了眨眼，伸手去拿。一只手从旁边伸过来，抢先拿走了遥控器，小智把遥控器往怀里一揣，推了推眼镜。"
+    },
+    {
+      "text_line": 19,
+      "docx_body_paragraph": 19,
+      "text": "阿呜：喂，明明是我先看到的——"
+    },
+    {
+      "text_line": 20,
+      "docx_body_paragraph": 20,
+      "text": "小智：（得意）先拿到手的才算数，懂不懂规矩？"
+    },
+    {
+      "text_line": 21,
+      "docx_body_paragraph": 21,
+      "text": "阿呜：（生气）你！哼，懒得跟你抢。"
+    },
+    {
+      "text_line": 22,
+      "docx_body_paragraph": 22,
+      "text": "镜头一转，阿呜还坐在座位上努力拼装着，四周围的桌位上，大家都组装得差不多。桌子抽屉里裂空（迷你飞机）悄悄探出头，圆溜溜的眼睛扫过同学们做的飞机。"
+    },
+    {
+      "text_line": 23,
+      "docx_body_paragraph": 23,
+      "text": "裂空（迷你飞机）：（小声嘀咕）就这些玩意儿也能叫飞机？让你们见识见识，什么叫真正的空中霸主。"
+    },
+    {
+      "text_line": 24,
+      "docx_body_paragraph": 24,
+      "text": "话音未落，裂空（迷你飞机）嗖地从抽屉里窜出，在教室低空盘旋。"
+    },
+    {
+      "text_line": 25,
+      "docx_body_paragraph": 25,
+      "text": "【切镜】"
+    },
+    {
+      "text_line": 26,
+      "docx_body_paragraph": 26,
+      "text": "大彪正埋头摆弄他的“火烈鸟”，举起来满意地端详。"
+    },
+    {
+      "text_line": 27,
+      "docx_body_paragraph": 27,
+      "text": "大彪：完美！这造型无敌了！"
+    },
+    {
+      "text_line": 28,
+      "docx_body_paragraph": 28,
+      "text": "话没说完，一道影子从眼前掠过，只见裂空（迷你飞机）侧身掠过桌面上的遥控器，开关被打开。"
+    },
+    {
+      "text_line": 29,
+      "docx_body_paragraph": 29,
+      "text": "大彪只觉得手上一轻，“火烈鸟”因为开关打开，“咻”一声从大彪手中飞走了，跟在裂空（迷你飞机）的后面在教室半空绕着圈。"
+    },
+    {
+      "text_line": 30,
+      "docx_body_paragraph": 30,
+      "text": "大彪：（跳起来）哎，我的火烈鸟怎么自己跑了！"
+    },
+    {
+      "text_line": 31,
+      "docx_body_paragraph": 31,
+      "text": "【切镜】"
+    },
+    {
+      "text_line": 32,
+      "docx_body_paragraph": 32,
+      "text": "小智正给自己的“游隼”涂颜料，一道影子忽然从眼前掠过，颜料罐被打翻，糊了他一脸。"
+    },
+    {
+      "text_line": 33,
+      "docx_body_paragraph": 33,
+      "text": "小智：（抹着脸，怒吼）谁干的？！"
+    },
+    {
+      "text_line": 34,
+      "docx_body_paragraph": 34,
+      "text": "教室里瞬间乱作一团。同学们看着横冲直撞的裂空（迷你飞机），惊呼连连。老师气得一拍讲台，脸色铁青。"
+    },
+    {
+      "text_line": 35,
+      "docx_body_paragraph": 35,
+      "text": "老师：我刚说的话不管用了是吧！是谁在捣乱？！"
+    },
+    {
+      "text_line": 36,
+      "docx_body_paragraph": 36,
+      "text": "全班鸦雀无声，所有人左顾右盼。阿呜僵在座位上，看着头顶绕圈的裂空，脑门上冷汗直流。"
+    },
+    {
+      "text_line": 37,
+      "docx_body_paragraph": 37,
+      "text": "阿呜：（站起）是、是我的飞机，我马上让它下来！"
+    },
+    {
+      "text_line": 38,
+      "docx_body_paragraph": 38,
+      "text": "阿呜趁着裂空（迷你飞机）在头顶转得正欢的时候，猛地跳起，伸手一把捉住裂空，立马塞到身后赶紧坐回到座位上！"
+    },
+    {
+      "text_line": 39,
+      "docx_body_paragraph": 39,
+      "text": "老师扫了阿呜一眼，离开课室，课室里重新热闹了起来，阿呜才深深松了口气。"
+    },
+    {
+      "text_line": 40,
+      "docx_body_paragraph": 40,
+      "text": "阿呜这才把裂空拿到桌面上，裂空转换成迷你机器人形态，阿呜抓住它一通乱晃，压低声音警告着。"
+    },
+    {
+      "text_line": 41,
+      "docx_body_paragraph": 41,
+      "text": "阿呜：（咬牙切齿）裂空，不许再捣乱！再被老师发现我就完蛋了！"
+    },
+    {
+      "text_line": 42,
+      "docx_body_paragraph": 42,
+      "text": "裂空（迷你）双手抱在脑后，语气懒洋洋。"
+    },
+    {
+      "text_line": 43,
+      "docx_body_paragraph": 43,
+      "text": "裂空：唉——这学校生活也太无聊了。"
+    },
+    {
+      "text_line": 44,
+      "docx_body_paragraph": 44,
+      "text": "镜头一转，阿呜拧完最后一颗螺丝，双手托起自己的飞机。"
+    },
+    {
+      "text_line": 45,
+      "docx_body_paragraph": 45,
+      "text": "阿呜：从今天起，你就叫——超级1号！"
+    },
+    {
+      "text_line": 46,
+      "docx_body_paragraph": 46,
+      "text": "他捧着飞机凑到眼前，眼睛亮晶晶的，陷入了幻想。"
+    },
+    {
+      "text_line": 47,
+      "docx_body_paragraph": 47,
+      "text": "【幻想画面】"
+    },
+    {
+      "text_line": 48,
+      "docx_body_paragraph": 48,
+      "text": "聚光灯照亮领奖台。阿呜胸前挂着金灿灿的奖牌，朝台下挥手致意。台下佳欣高举写有“阿呜最棒”的应援牌，老师站在一旁，欣慰地用力鼓掌。"
+    },
+    {
+      "text_line": 49,
+      "docx_body_paragraph": 49,
+      "text": "【幻想结束】阿呜忍不住傻笑出声，嘴角都快咧到耳根。裂空“嗤”的一声笑，把阿呜拽回现实。"
+    },
+    {
+      "text_line": 50,
+      "docx_body_paragraph": 50,
+      "text": "裂空：我还以为你捣鼓半天能做出什么了不起的东西呢，这不就是照着我的样子做的吗？"
+    },
+    {
+      "text_line": 51,
+      "docx_body_paragraph": 51,
+      "text": "阿呜：这叫借鉴！借鉴懂不懂！"
+    },
+    {
+      "text_line": 52,
+      "docx_body_paragraph": 52,
+      "text": "裂空：要我说，比赛直接让我上得了。（环视一下同学们）赢下他们，对我来说跟喝水一样简单。"
+    },
+    {
+      "text_line": 53,
+      "docx_body_paragraph": 53,
+      "text": "裂空说着摆了个必胜的POSE。"
+    },
+    {
+      "text_line": 54,
+      "docx_body_paragraph": 54,
+      "text": ""
+    },
+    {
+      "text_line": 55,
+      "docx_body_paragraph": 55,
+      "text": "阿呜赶紧把超级1号护进怀里，挥了挥手。"
+    },
+    {
+      "text_line": 56,
+      "docx_body_paragraph": 56,
+      "text": "阿呜：去去去，比赛当然要靠自己的实力赢，怎么可以用铠兽力量。"
+    },
+    {
+      "text_line": 57,
+      "docx_body_paragraph": 57,
+      "text": "裂空刚想继续吐槽，脚步声从旁边传来，它连忙切换成迷你飞机形态。"
+    },
+    {
+      "text_line": 58,
+      "docx_body_paragraph": 58,
+      "text": "只见大彪气冲冲地走过来，小智捧着两人的飞机跟在后面。"
+    },
+    {
+      "text_line": 59,
+      "docx_body_paragraph": 59,
+      "text": "大彪：阿呜，刚才那架乱飞的无人机是你的吧？这笔账咱们得好好算算！"
+    },
+    {
+      "text_line": 60,
+      "docx_body_paragraph": 60,
+      "text": "阿呜心里咯噔一下，飞快指了指裂空，急中生智。"
+    },
+    {
+      "text_line": 61,
+      "docx_body_paragraph": 61,
+      "text": "阿呜：那是意外！那台无人机的芯片烧坏了！"
+    },
+    {
+      "text_line": 62,
+      "docx_body_paragraph": 62,
+      "text": "话音刚落，裂空气得机身“噗”地冒出一缕细细的白烟。小智推了推眼镜，目光落在桌上一大一小两架飞机上。"
+    },
+    {
+      "text_line": 63,
+      "docx_body_paragraph": 63,
+      "text": "小智：都冒烟了，看来果然是残次品。那我得跟老师申请将你禁赛，免得这堆破铜烂铁到处乱飞。"
+    },
+    {
+      "text_line": 64,
+      "docx_body_paragraph": 64,
+      "text": "阿呜连忙将“超级1号”抱起来。"
+    },
+    {
+      "text_line": 65,
+      "docx_body_paragraph": 65,
+      "text": "阿呜：（生气）超级1号没问题，它是我的最高杰作，不是什么破铜烂铁！"
+    },
+    {
+      "text_line": 66,
+      "docx_body_paragraph": 66,
+      "text": "大彪和小智目光相对，露出阴谋得逞的笑容"
+    },
+    {
+      "text_line": 67,
+      "docx_body_paragraph": 67,
+      "text": "大彪：行啊，既然你这么有信心，我们来比试一场？输了你就得承认自己做的无人机是破烂。"
+    },
+    {
+      "text_line": 68,
+      "docx_body_paragraph": 68,
+      "text": "阿呜：这……"
+    },
+    {
+      "text_line": 69,
+      "docx_body_paragraph": 69,
+      "text": "大彪：（挑衅）你不会怕了吧？"
+    },
+    {
+      "text_line": 70,
+      "docx_body_paragraph": 70,
+      "text": "裂空悄悄用翅膀尖猛戳阿呜，阿呜被戳得腰一挺。"
+    },
+    {
+      "text_line": 71,
+      "docx_body_paragraph": 71,
+      "text": "裂空：（声音从书包里传来）人家都欺负到你头上了，你还是不是男子汉？"
+    },
+    {
+      "text_line": 72,
+      "docx_body_paragraph": 72,
+      "text": "阿呜被这一拱火，直接挺直腰杆。"
+    },
+    {
+      "text_line": 73,
+      "docx_body_paragraph": 73,
+      "text": "阿呜：比就比！谁怕谁！"
+    },
+    {
+      "text_line": 74,
+      "docx_body_paragraph": 74,
+      "text": ""
+    },
+    {
+      "text_line": 75,
+      "docx_body_paragraph": 75,
+      "text": "场2"
+    },
+    {
+      "text_line": 76,
+      "docx_body_paragraph": 76,
+      "text": "时：日"
+    },
+    {
+      "text_line": 77,
+      "docx_body_paragraph": 77,
+      "text": "景：学校足球场"
+    },
+    {
+      "text_line": 78,
+      "docx_body_paragraph": 78,
+      "text": "人：阿呜、大彪、小智、裂空"
+    },
+    {
+      "text_line": 79,
+      "docx_body_paragraph": 79,
+      "text": "放学后的足球场空无一人，高低错落地竖起十余个穿越环，终点球门柱下的风铃轻轻晃动。"
+    },
+    {
+      "text_line": 80,
+      "docx_body_paragraph": 80,
+      "text": ""
+    },
+    {
+      "text_line": 81,
+      "docx_body_paragraph": 81,
+      "text": "阿呜、大彪、小智三个人站在起点线后，各自举着遥控器。"
+    },
+    {
+      "text_line": 82,
+      "docx_body_paragraph": 82,
+      "text": "大彪：规则很简单，绕球场三圈，依次穿过所有圆环，先撞响球门上那串风铃的，就算赢。"
+    },
+    {
+      "text_line": 83,
+      "docx_body_paragraph": 83,
+      "text": "阿呜：少废话，来吧！"
+    },
+    {
+      "text_line": 84,
+      "docx_body_paragraph": 84,
+      "text": "三人同时站在起跑线上，面前放着各自的无人机。"
+    },
+    {
+      "text_line": 85,
+      "docx_body_paragraph": 85,
+      "text": "阿呜、大彪、小智：3！2！1！起飞！"
+    },
+    {
+      "text_line": 86,
+      "docx_body_paragraph": 86,
+      "text": "三人同时按下启动键，三架无人机“嗡”地升空。“超级1号”平稳起飞，机身微微倾斜，灵活穿过第一个低空圆环，暂时领先。"
+    },
+    {
+      "text_line": 87,
+      "docx_body_paragraph": 87,
+      "text": "大彪朝小智使了个眼色。小智立刻点头，小智的‘游隼’狠狠地撞向‘超级1号’，天空中超级1号侧闪躲开，大彪‘火烈鸟’瞬间反超。"
+    },
+    {
+      "text_line": 88,
+      "docx_body_paragraph": 88,
+      "text": "阿呜：（咬牙切齿看向小智）你疯了？连自己飞机都不顾了？"
+    },
+    {
+      "text_line": 89,
+      "docx_body_paragraph": 89,
+      "text": "小智扶了扶眼镜，满不在乎。"
+    },
+    {
+      "text_line": 90,
+      "docx_body_paragraph": 90,
+      "text": "小智：玩具而已，坏了就再组装一个呗，只要大彪能赢就行了。"
+    },
+    {
+      "text_line": 91,
+      "docx_body_paragraph": 91,
+      "text": "大彪得意地拍了拍小智肩膀，哈哈大笑。"
+    },
+    {
+      "text_line": 92,
+      "docx_body_paragraph": 92,
+      "text": "大彪：哈哈！够意思！不愧是我兄弟！"
+    },
+    {
+      "text_line": 93,
+      "docx_body_paragraph": 93,
+      "text": "阿呜手指不断快速拨动摇杆，嘴里念念有词。"
+    },
+    {
+      "text_line": 94,
+      "docx_body_paragraph": 94,
+      "text": "阿呜：卑鄙，这算什么公平比赛！我不会输给你们这样的家伙的！"
+    },
+    {
+      "text_line": 95,
+      "docx_body_paragraph": 95,
+      "text": "天空中，超级1号几个快速转弯，连续穿越数个圆环，迅速与‘火烈鸟’并驾齐驱。"
+    },
+    {
+      "text_line": 96,
+      "docx_body_paragraph": 96,
+      "text": "大彪：（着急）别让他超过去！"
+    },
+    {
+      "text_line": 97,
+      "docx_body_paragraph": 97,
+      "text": "小智：收到！"
+    },
+    {
+      "text_line": 98,
+      "docx_body_paragraph": 98,
+      "text": "“火烈鸟”和“游隼”一左一右包抄上去，把“超级1号”夹在中间，故意挤压飞行空间。"
+    },
+    {
+      "text_line": 99,
+      "docx_body_paragraph": 99,
+      "text": "阿呜：还来？你们要不要脸！"
+    },
+    {
+      "text_line": 100,
+      "docx_body_paragraph": 100,
+      "text": "大彪（得意）：这叫战术懂不懂？"
+    },
+    {
+      "text_line": 101,
+      "docx_body_paragraph": 101,
+      "text": "这时“超级1号”猛地向下一沉，擦着圆环底边惊险穿过，堪堪躲开夹击。"
+    },
+    {
+      "text_line": 102,
+      "docx_body_paragraph": 102,
+      "text": "“火烈鸟”和“游隼”收势不及，两架无人机同时往中间一挤，“哐”地撞在一起，双双在空中翻了几个跟斗。"
+    },
+    {
+      "text_line": 103,
+      "docx_body_paragraph": 103,
+      "text": "阿呜：（得意）这下子自作自受了吧！我先走一步咯！"
+    },
+    {
+      "text_line": 104,
+      "docx_body_paragraph": 104,
+      "text": "阿呜握紧遥控器猛地一推。“超级1号”加速拉升，穿过最后一个高空圆环，像一颗小炮弹直奔终点。"
+    },
+    {
+      "text_line": 105,
+      "docx_body_paragraph": 105,
+      "text": "眼看“超级1号”就要到达终点，大彪急了。他往前跨一大步，假装没站稳，胳膊肘狠狠撞在阿呜握遥控器的手上。"
+    },
+    {
+      "text_line": 106,
+      "docx_body_paragraph": 106,
+      "text": "阿呜：啊！"
+    },
+    {
+      "text_line": 107,
+      "docx_body_paragraph": 107,
+      "text": "遥控器“啪”地掉在草地上，空中的“超级1号”瞬间失去控制，歪歪扭扭一头扎进草丛。"
+    },
+    {
+      "text_line": 108,
+      "docx_body_paragraph": 108,
+      "text": "阿呜：我的超级1号！大彪，你是故意的！"
+    },
+    {
+      "text_line": 109,
+      "docx_body_paragraph": 109,
+      "text": "他抬头怒视大彪。大彪摊摊手，一脸无赖相。"
+    },
+    {
+      "text_line": 110,
+      "docx_body_paragraph": 110,
+      "text": "大彪：什么故意的？你自己没拿稳怪谁。"
+    },
+    {
+      "text_line": 111,
+      "docx_body_paragraph": 111,
+      "text": "大彪正得意，阿呜放在地上的书包拉链弹开。裂空（迷你飞机）从里面探出头。"
+    },
+    {
+      "text_line": 112,
+      "docx_body_paragraph": 112,
+      "text": "裂空：又耍无赖是吧？行，让我教教你们什么是规矩！"
+    },
+    {
+      "text_line": 113,
+      "docx_body_paragraph": 113,
+      "text": "裂空（迷你飞机）悄悄移到“超级1号”掉落的草丛中，突然直冲云霄。"
+    },
+    {
+      "text_line": 114,
+      "docx_body_paragraph": 114,
+      "text": "大彪：（惊讶）什么，竟然还能起飞？！"
+    },
+    {
+      "text_line": 115,
+      "docx_body_paragraph": 115,
+      "text": "只见裂空（迷你飞机）一个急转弯，狠狠撞在“火烈鸟”的机尾上，“火烈鸟”当场连翻三个跟头。紧接着侧翼一扫，“游隼”被扫得旋转着往下栽。"
+    },
+    {
+      "text_line": 116,
+      "docx_body_paragraph": 116,
+      "text": "小智：（大叫）哎哎哎！我的无人机！"
+    },
+    {
+      "text_line": 117,
+      "docx_body_paragraph": 117,
+      "text": "裂空得意地在空中盘旋一圈，用翼尖轻轻一碰球门柱下的风铃。清脆的响声传开，宣告“胜利”。"
+    },
+    {
+      "text_line": 118,
+      "docx_body_paragraph": 118,
+      "text": "阿呜看裂空在空中得意地转来转去，没好气地叉着腰。"
+    },
+    {
+      "text_line": 119,
+      "docx_body_paragraph": 119,
+      "text": "阿呜：真是的，又来添乱……不过，这次就原谅你吧，给他们一个教训也好。"
+    },
+    {
+      "text_line": 120,
+      "docx_body_paragraph": 120,
+      "text": ""
+    },
+    {
+      "text_line": 121,
+      "docx_body_paragraph": 121,
+      "text": "场3"
+    },
+    {
+      "text_line": 122,
+      "docx_body_paragraph": 122,
+      "text": "时：日"
+    },
+    {
+      "text_line": 123,
+      "docx_body_paragraph": 123,
+      "text": "景：学校楼顶/足球场"
+    },
+    {
+      "text_line": 124,
+      "docx_body_paragraph": 124,
+      "text": "人：阿呜、裂空、大彪、小智、翼刃、游隼晶兽"
+    },
+    {
+      "text_line": 125,
+      "docx_body_paragraph": 125,
+      "text": "教学楼顶，翼刃负手而立，俯视着足球场上的闹剧。他目光落在小智手中的遥控器上，嘴角勾起一抹冰冷的笑意。"
+    },
+    {
+      "text_line": 126,
+      "docx_body_paragraph": 126,
+      "text": "翼刃：无知的人类，晶石可不是这样用的。也罢，就用你们来测试一下晶石的力量吧！"
+    },
+    {
+      "text_line": 127,
+      "docx_body_paragraph": 127,
+      "text": "他抬起手，指尖萦绕一缕黑暗能量，轻轻一弹，黑色能量像一道细线，精准射向那个遥控器。"
+    },
+    {
+      "text_line": 128,
+      "docx_body_paragraph": 128,
+      "text": "翼刃：来吧，让我看看你值不值得为我所用。"
+    },
+    {
+      "text_line": 129,
+      "docx_body_paragraph": 129,
+      "text": "翼刃说罢消失在教学楼上。"
+    },
+    {
+      "text_line": 130,
+      "docx_body_paragraph": 130,
+      "text": "而小智手上的遥控器陡然窜起紫色电光，噼啪作响，小智被电得跳起来。"
+    },
+    {
+      "text_line": 131,
+      "docx_body_paragraph": 131,
+      "text": "小智：哇！什么劣质产品！电到我了！"
+    },
+    {
+      "text_line": 132,
+      "docx_body_paragraph": 132,
+      "text": "他甩手就把遥控器扔了出去，遥控器在地上滚了几圈，指示灯疯狂闪烁紫光。"
+    },
+    {
+      "text_line": 133,
+      "docx_body_paragraph": 133,
+      "text": "大彪脸色刷地变了，指着栽落在地上的“游隼”。"
+    },
+    {
+      "text_line": 134,
+      "docx_body_paragraph": 134,
+      "text": "大彪：小、小智……你看你的无人机……"
+    },
+    {
+      "text_line": 135,
+      "docx_body_paragraph": 135,
+      "text": "特写，地上的“游隼”剧烈震颤，发出痛苦的金属嗡鸣，机身缓缓升起到半空，紫色电光在机身表面四处乱窜。"
+    },
+    {
+      "text_line": 136,
+      "docx_body_paragraph": 136,
+      "text": "游隼晶兽：人类，居然敢利用我！用完还将我甩在一边！"
+    },
+    {
+      "text_line": 137,
+      "docx_body_paragraph": 137,
+      "text": "电磁波以“游隼”为中心向四周扩散，扫过整个球场。教学楼方向传来“哗啦”一片玻璃碎裂声。所有备用遥控飞机破窗而出朝足球场飞来。草地上，大彪的“火烈鸟”、阿呜的“超级1号”残骸也被电磁吸起。"
+    },
+    {
+      "text_line": 138,
+      "docx_body_paragraph": 138,
+      "text": "所有无人机涌向“游隼”，像积木一样层层拼接、融合。机身不断膨胀、变形，短短几秒，一只巨大的机械猛禽悬浮在半空，游隼晶兽正式成形。"
+    },
+    {
+      "text_line": 139,
+      "docx_body_paragraph": 139,
+      "text": "小智、大彪下巴差点掉在地上。"
+    },
+    {
+      "text_line": 140,
+      "docx_body_paragraph": 140,
+      "text": "大彪：小智，你的无人机这么厉害吗，还有变形功能？"
+    },
+    {
+      "text_line": 141,
+      "docx_body_paragraph": 141,
+      "text": "小智：我也不知道我这么厉害啊……"
+    },
+    {
+      "text_line": 142,
+      "docx_body_paragraph": 142,
+      "text": "阿呜：不，那家伙好像不太对劲……"
+    },
+    {
+      "text_line": 143,
+      "docx_body_paragraph": 143,
+      "text": "游隼晶兽低头看向三人，发出一声尖锐嘶鸣，一道激光朝着三人射出。"
+    },
+    {
+      "text_line": 144,
+      "docx_body_paragraph": 144,
+      "text": "游隼晶兽：你们居然敢抛弃我！"
+    },
+    {
+      "text_line": 145,
+      "docx_body_paragraph": 145,
+      "text": "阿呜：别愣着！快躲开！"
+    },
+    {
+      "text_line": 146,
+      "docx_body_paragraph": 146,
+      "text": "阿呜猛地扑过来，将大彪推开避开了那道激光。脚边的草地上，炸出一个焦黑的土坑，而大彪翻滚着撞到了小智的身上，二人重重摔在地上，头一歪晕了过去。"
+    },
+    {
+      "text_line": 147,
+      "docx_body_paragraph": 147,
+      "text": "此时裂空（迷你飞机）也迅速飞了过来，挡到了阿呜的前方。"
+    },
+    {
+      "text_line": 148,
+      "docx_body_paragraph": 148,
+      "text": "裂空（迷你飞机）：阿呜，你没事吧！赶紧变身！"
+    },
+    {
+      "text_line": 149,
+      "docx_body_paragraph": 149,
+      "text": "阿呜：好！"
+    },
+    {
+      "text_line": 150,
+      "docx_body_paragraph": 150,
+      "text": "阿呜高举起手腕。"
+    },
+    {
+      "text_line": 151,
+      "docx_body_paragraph": 151,
+      "text": "【狮牙超人变身惯用镜】"
+    },
+    {
+      "text_line": 152,
+      "docx_body_paragraph": 152,
+      "text": "【裂空激活变大惯用镜】"
+    },
+    {
+      "text_line": 153,
+      "docx_body_paragraph": 153,
+      "text": "光芒闪过，巨大化的裂空（飞机）出现，机翼闪过流光，迎着游隼晶兽冲了过去。"
+    },
+    {
+      "text_line": 154,
+      "docx_body_paragraph": 154,
+      "text": "狮牙超人一手一个拎着大彪和小智，朝着足球场边沿跑去。"
+    },
+    {
+      "text_line": 155,
+      "docx_body_paragraph": 155,
+      "text": "天空中，裂空（飞机）挡在游隼晶兽面前，游隼晶兽眼睛闪烁，甩开裂空，直奔地面的狮牙超人三人而去。裂空（飞机）见状，也马上跟在游隼晶兽的背后。"
+    },
+    {
+      "text_line": 156,
+      "docx_body_paragraph": 156,
+      "text": "裂空：大块头，你要去哪！你的对手是我！"
+    },
+    {
+      "text_line": 157,
+      "docx_body_paragraph": 157,
+      "text": "游隼晶兽：人类，别想跑！"
+    },
+    {
+      "text_line": 158,
+      "docx_body_paragraph": 158,
+      "text": "游隼晶兽炮台处亮起电光，粗壮的电流，直奔狮牙超人。"
+    },
+    {
+      "text_line": 159,
+      "docx_body_paragraph": 159,
+      "text": "狮牙超人扭头看向即将射向自己的磁电流，千钧一发之际，裂空（飞机）横插挡下，机身瞬间被电流击中，电光四射，裂空（飞机）发出痛苦悲鸣。"
+    },
+    {
+      "text_line": 160,
+      "docx_body_paragraph": 160,
+      "text": "阿呜：裂空！"
+    },
+    {
+      "text_line": 161,
+      "docx_body_paragraph": 161,
+      "text": "裂空（飞机）：你先救人，我来垫后！"
+    },
+    {
+      "text_line": 162,
+      "docx_body_paragraph": 162,
+      "text": "这句话和裂空的身影令狮牙超人不由一愣，脑海中出现一道模糊的身影。"
+    },
+    {
+      "text_line": 163,
+      "docx_body_paragraph": 163,
+      "text": "【闪回画面】"
+    },
+    {
+      "text_line": 164,
+      "docx_body_paragraph": 164,
+      "text": "刺眼的白光中，猎豹超人的身影挡在他身前，语气又冲又倔。"
+    },
+    {
+      "text_line": 165,
+      "docx_body_paragraph": 165,
+      "text": "模糊声音（O.S.）：你先救人，我来垫后！"
+    },
+    {
+      "text_line": 166,
+      "docx_body_paragraph": 166,
+      "text": "【闪回结束】"
+    },
+    {
+      "text_line": 167,
+      "docx_body_paragraph": 167,
+      "text": "狮牙超人呀咬牙，闭起眼拎着大彪和小智扭头往前冲。"
+    },
+    {
+      "text_line": 168,
+      "docx_body_paragraph": 168,
+      "text": "阿呜：坚持住！我马上回来！"
+    },
+    {
+      "text_line": 169,
+      "docx_body_paragraph": 169,
+      "text": "游隼晶兽十分愤怒，连续射出数道闪电追着裂空（飞机）劈去！裂空在密集的电流中摆着机翼，不停侧身、旋转躲避着闪电！"
+    },
+    {
+      "text_line": 170,
+      "docx_body_paragraph": 170,
+      "text": "就在裂空（飞机）以为躲过所有闪电之际，机身突然一顿，只见两道磁电流像锁链一样缠住裂空的机身，一点点把他往游隼晶兽身前拖。"
+    },
+    {
+      "text_line": 171,
+      "docx_body_paragraph": 171,
+      "text": "裂空（飞机）：糟了，挣脱不了！"
+    },
+    {
+      "text_line": 172,
+      "docx_body_paragraph": 172,
+      "text": "游隼晶兽：（愤怒）你同样身为战机，竟然帮着那些人类，可恶！"
+    },
+    {
+      "text_line": 173,
+      "docx_body_paragraph": 173,
+      "text": "裂空（飞机）拼命振翅挣扎，磁电流却越捆越紧。狮牙超人赶回战场，正看到这一幕。"
+    },
+    {
+      "text_line": 174,
+      "docx_body_paragraph": 174,
+      "text": "狮牙超人：裂空，你怎么样！"
+    },
+    {
+      "text_line": 175,
+      "docx_body_paragraph": 175,
+      "text": "裂空（飞机）：你要是再不帮忙，就不好说了！"
+    },
+    {
+      "text_line": 176,
+      "docx_body_paragraph": 176,
+      "text": "狮牙超人立刻高举手中光剑。"
+    },
+    {
+      "text_line": 177,
+      "docx_body_paragraph": 177,
+      "text": "【裂空（机甲）召唤惯用镜】"
+    },
+    {
+      "text_line": 178,
+      "docx_body_paragraph": 178,
+      "text": "【狮牙超人进入裂空勇士驾驶舱内惯用镜】"
+    },
+    {
+      "text_line": 179,
+      "docx_body_paragraph": 179,
+      "text": "裂空（机甲）降临。"
+    },
+    {
+      "text_line": 180,
+      "docx_body_paragraph": 180,
+      "text": ""
+    },
+    {
+      "text_line": 181,
+      "docx_body_paragraph": 181,
+      "text": "场4"
+    },
+    {
+      "text_line": 182,
+      "docx_body_paragraph": 182,
+      "text": "时：日"
+    },
+    {
+      "text_line": 183,
+      "docx_body_paragraph": 183,
+      "text": "景：学校足球场"
+    },
+    {
+      "text_line": 184,
+      "docx_body_paragraph": 184,
+      "text": "人：阿呜、裂空、游隼晶兽"
+    },
+    {
+      "text_line": 185,
+      "docx_body_paragraph": 185,
+      "text": "半空中，裂空（机甲）被游隼晶兽射出的磁电流捆绑着身体，逐渐拉向游隼晶兽的方向。"
+    },
+    {
+      "text_line": 186,
+      "docx_body_paragraph": 186,
+      "text": "游隼晶兽：（疯狂）来吧，成为我身体的一部分吧！"
+    },
+    {
+      "text_line": 187,
+      "docx_body_paragraph": 187,
+      "text": "驾驶舱内，狮牙超人做出挣开束缚的动作。"
+    },
+    {
+      "text_line": 188,
+      "docx_body_paragraph": 188,
+      "text": "阿呜：怎么会如你所愿！"
+    },
+    {
+      "text_line": 189,
+      "docx_body_paragraph": 189,
+      "text": "裂空（机甲）也做出同样的动作，猛地挣开磁电流锁链！磁电流断开，游隼晶兽猛地向后一顿！"
+    },
+    {
+      "text_line": 190,
+      "docx_body_paragraph": 190,
+      "text": "阿呜：就是现在！把它击溃！"
+    },
+    {
+      "text_line": 191,
+      "docx_body_paragraph": 191,
+      "text": ""
+    },
+    {
+      "text_line": 192,
+      "docx_body_paragraph": 192,
+      "text": "（分割画面）驾驶舱内，狮牙超人手中出现一把弓形武器。同时裂空（机甲）也凝聚出一张巨大的弓形武器，武器炮口凝聚金色尖锐能量束。"
+    },
+    {
+      "text_line": 193,
+      "docx_body_paragraph": 193,
+      "text": "阿呜：破空光波！"
+    },
+    {
+      "text_line": 194,
+      "docx_body_paragraph": 194,
+      "text": "能量光束径直贯穿晶兽机身。游隼晶兽发出凄厉嘶鸣，整个身体轰然炸开，无数飞机零件像雨点一样哗啦啦散落一地。裂空（机甲）迅速后退。"
+    },
+    {
+      "text_line": 195,
+      "docx_body_paragraph": 195,
+      "text": "阿呜：（激动跳起）搞定了。"
+    },
+    {
+      "text_line": 196,
+      "docx_body_paragraph": 196,
+      "text": "裂空（机甲）：就这点本事，也敢出来闹事。"
+    },
+    {
+      "text_line": 197,
+      "docx_body_paragraph": 197,
+      "text": "裂空（机甲）将手中的弓扛在肩上准备转身离开，就在此时，不远处草地上一缕紫色能量流向散落的零件，来源正是小智的遥控器。"
+    },
+    {
+      "text_line": 198,
+      "docx_body_paragraph": 198,
+      "text": "驾驶舱内，狮牙超人捕捉到了这一缕闪光。"
+    },
+    {
+      "text_line": 199,
+      "docx_body_paragraph": 199,
+      "text": "阿呜：嗯？那是什么？"
+    },
+    {
+      "text_line": 200,
+      "docx_body_paragraph": 200,
+      "text": "话音刚落，地上散落的飞机残骸忽然颤动起来。零件再次腾空而起，飞速拼接、组合。短短几秒游隼晶兽完好无损地重新悬浮在半空，发出更加愤怒的嘶鸣。"
+    },
+    {
+      "text_line": 201,
+      "docx_body_paragraph": 201,
+      "text": "阿呜：（瞪大眼）什么？！"
+    },
+    {
+      "text_line": 202,
+      "docx_body_paragraph": 202,
+      "text": "裂空（机甲）：怎么又拼起来了？！"
+    },
+    {
+      "text_line": 203,
+      "docx_body_paragraph": 203,
+      "text": "狮牙超人咬牙，控制着裂空（机甲）再次举起弓形武器。"
+    },
+    {
+      "text_line": 204,
+      "docx_body_paragraph": 204,
+      "text": "阿呜：那就再来一次！破空光波！"
+    },
+    {
+      "text_line": 205,
+      "docx_body_paragraph": 205,
+      "text": "金色能量光束再次射出，游隼晶兽再次被击碎，可没过两秒，零件又一次重组复原。连续击碎两次，晶兽都能瞬间重生，反而越来越狂暴。"
+    },
+    {
+      "text_line": 206,
+      "docx_body_paragraph": 206,
+      "text": "游隼晶兽：哈哈哈，所有的攻击对我都没用！"
+    },
+    {
+      "text_line": 207,
+      "docx_body_paragraph": 207,
+      "text": "裂空（机甲）：这家伙难道是不死之身？"
+    },
+    {
+      "text_line": 208,
+      "docx_body_paragraph": 208,
+      "text": "驾驶舱内，狮牙超人目光越过游隼晶兽，注意到他身后有一道若有若无的紫色能量流，正源源不断向它输送着能量。顺着能量流向看去，正是小智扔掉的那个遥控器。遥控器正躺在地上，指示灯疯狂闪烁紫光。"
+    },
+    {
+      "text_line": 209,
+      "docx_body_paragraph": 209,
+      "text": "狮牙超人脑中灵光一闪。"
+    },
+    {
+      "text_line": 210,
+      "docx_body_paragraph": 210,
+      "text": "阿呜：我明白了！源能晶石根本不在那只晶兽体内！是那个遥控器，晶兽只是它遥控的一具躯壳。遥控器不毁掉，那只无人机晶兽就能不断复活！"
+    },
+    {
+      "text_line": 211,
+      "docx_body_paragraph": 211,
+      "text": "裂空（机甲）回头看去，遥控器就在游隼晶兽身后不远处的地面上，指示灯还在闪烁紫光。"
+    },
+    {
+      "text_line": 212,
+      "docx_body_paragraph": 212,
+      "text": "裂空（机甲）：那就冲过去，直接毁了它！"
+    },
+    {
+      "text_line": 213,
+      "docx_body_paragraph": 213,
+      "text": "裂空（机甲）背后的机械翼甲全开，喷射出能量气流，朝遥控器方向高速突进。游隼晶兽瞬间察觉意图，数道电流织成密集火力网，裂空连续翻转闪避，仍被逼退回来。"
+    },
+    {
+      "text_line": 214,
+      "docx_body_paragraph": 214,
+      "text": "裂空（机甲）：可恶，火力太密集了，冲不过去！"
+    },
+    {
+      "text_line": 215,
+      "docx_body_paragraph": 215,
+      "text": "狮牙超人忽然有了主意。"
+    },
+    {
+      "text_line": 216,
+      "docx_body_paragraph": 216,
+      "text": "阿呜：裂空，我们把它引开离开这里，然后趁机绕后！"
+    },
+    {
+      "text_line": 217,
+      "docx_body_paragraph": 217,
+      "text": "裂空（机甲）：好主意！可是要怎么引诱？"
+    },
+    {
+      "text_line": 218,
+      "docx_body_paragraph": 218,
+      "text": "阿呜：你不是最会气人吗！给它露两手！"
+    },
+    {
+      "text_line": 219,
+      "docx_body_paragraph": 219,
+      "text": "裂空：你胡说什么！？我明明脾气好得很！"
+    },
+    {
+      "text_line": 220,
+      "docx_body_paragraph": 220,
+      "text": "两人还在拌嘴，这时游隼晶兽一道巨大的闪电劈了过来，裂空（机甲）狼狈躲避。"
+    },
+    {
+      "text_line": 221,
+      "docx_body_paragraph": 221,
+      "text": "裂空（机甲）做了个平复心情的动作，然后背对着游隼晶兽扭动屁股。"
+    },
+    {
+      "text_line": 222,
+      "docx_body_paragraph": 222,
+      "text": "裂空：（挑衅）喂，铁疙瘩！慢吞吞的跟个乌龟似得，有本事来追我啊！"
+    },
+    {
+      "text_line": 223,
+      "docx_body_paragraph": 223,
+      "text": "游隼晶兽暴怒嘶鸣，振翅猛追。闪电一道接一道劈来，裂空（机甲）在空中辗转腾挪，（慢镜头）在旋转的瞬间，右手的弓瞄准了游隼晶兽，金色能量光束射出。"
+    },
+    {
+      "text_line": 224,
+      "docx_body_paragraph": 224,
+      "text": "裂空（机甲）：吃我一炮！"
+    },
+    {
+      "text_line": 225,
+      "docx_body_paragraph": 225,
+      "text": "游隼晶兽与金色光束正面对撞，轰然爆炸。烟尘瞬间在空中炸开，遮蔽了整个战场。破损的游隼晶兽在烟雾中缓缓修复自身，眼睛红光闪烁，搜寻裂空的踪迹。"
+    },
+    {
+      "text_line": 226,
+      "docx_body_paragraph": 226,
+      "text": "烟尘缓缓散去，游隼晶兽发现裂空（机甲）已经落到自己的背后，正站在遥控器旁边，正准备一脚踩上去。"
+    },
+    {
+      "text_line": 227,
+      "docx_body_paragraph": 227,
+      "text": "游隼晶兽：（发出嘶鸣）不——"
+    },
+    {
+      "text_line": 228,
+      "docx_body_paragraph": 228,
+      "text": "游隼晶兽周身电光疯狂涌动，一发粗壮的超强闪电轰然射出，直奔裂空（机甲）而去。"
+    },
+    {
+      "text_line": 229,
+      "docx_body_paragraph": 229,
+      "text": "阿呜：（大喝）就知道你会这一招！裂空，快跳！"
+    },
+    {
+      "text_line": 230,
+      "docx_body_paragraph": 230,
+      "text": "裂空（机甲）腿部喷射出强烈气流，一个后空翻，躲开了这记全力一击。轰！超强闪电不偏不倚，砸在地面的遥控器上。"
+    },
+    {
+      "text_line": 231,
+      "docx_body_paragraph": 231,
+      "text": "遥控器瞬间炸成碎片，包裹其中的晶石碎片滚了出来，里面的黑色能量消失，逐渐泛着出纯净的光芒。"
+    },
+    {
+      "text_line": 232,
+      "docx_body_paragraph": 232,
+      "text": "失去能量的游隼晶兽拼接的机身开始崩解，无数飞机零件哗啦啦散落一地，再也没能重新聚合。"
+    },
+    {
+      "text_line": 233,
+      "docx_body_paragraph": 233,
+      "text": "一道光闪过，裂空（机甲）也消失，阿呜（解除了变身）降落到球场中央，裂空也恢复了迷你大小。"
+    },
+    {
+      "text_line": 234,
+      "docx_body_paragraph": 234,
+      "text": "阿呜走到遥控器碎片旁，捡起了那块净化的晶石碎片。他看着地上散落的大大小小无人机，还有那个破碎的遥控器，叹了口气。"
+    },
+    {
+      "text_line": 235,
+      "docx_body_paragraph": 235,
+      "text": "阿呜：可恶！要不是晶石，这些无人机也不会变成这样。"
+    },
+    {
+      "text_line": 236,
+      "docx_body_paragraph": 236,
+      "text": "阿呜的手环闪起一阵光芒，将新获得的晶石碎片吸收了进去，细碎的能量涟漪也随之荡漾开来，一段强烈的记忆在阿呜的脑海中被唤醒。"
+    },
+    {
+      "text_line": 237,
+      "docx_body_paragraph": 237,
+      "text": "【闪回画面，剪辑第一集开始一段画面】"
+    },
+    {
+      "text_line": 238,
+      "docx_body_paragraph": 238,
+      "text": "大象市的天空被撕开一道巨大裂口。高处，角犀超人、巨猩超人、猎豹超人、灵狐超人四个身影，正被裂隙的巨大引力一点点拖向深处。"
+    },
+    {
+      "text_line": 239,
+      "docx_body_paragraph": 239,
+      "text": "画面骤然消散。"
+    },
+    {
+      "text_line": 240,
+      "docx_body_paragraph": 240,
+      "text": "阿呜猛地回神，踉跄了一步，手捂着脑袋。"
+    },
+    {
+      "text_line": 241,
+      "docx_body_paragraph": 241,
+      "text": "阿呜：（低声喃喃）我是不是……弄丢了很重要的人？"
+    },
+    {
+      "text_line": 242,
+      "docx_body_paragraph": 242,
+      "text": "一旁的裂空（迷你）看着阿呜的模样，暗自摇了摇头。"
+    },
+    {
+      "text_line": 243,
+      "docx_body_paragraph": 243,
+      "text": "裂空：阿呜……"
+    },
+    {
+      "text_line": 244,
+      "docx_body_paragraph": 244,
+      "text": "——本集完——"
+    },
+    {
+      "text_line": 245,
+      "docx_body_paragraph": 245,
+      "text": ""
+    },
+    {
+      "text_line": 246,
+      "docx_body_paragraph": 246,
+      "text": ""
+    },
+    {
+      "text_line": 247,
+      "docx_body_paragraph": 247,
+      "text": ""
+    },
+    {
+      "text_line": 248,
+      "docx_body_paragraph": 248,
+      "text": ""
+    },
+    {
+      "text_line": 249,
+      "docx_body_paragraph": 249,
+      "text": ""
+    }
+  ]
+}

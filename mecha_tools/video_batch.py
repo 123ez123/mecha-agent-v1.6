@@ -1,4 +1,4 @@
-"""Concurrent, resumable primary/fallback queue. No paid retries on ambiguity."""
+"""Concurrent, resumable ordered-provider queue. No paid retries on ambiguity."""
 from __future__ import annotations
 
 import json
@@ -48,7 +48,7 @@ class Lane:
 
 def reason_of(state):
     response = state.get('response') or {}
-    return str(state.get('error') or response.get('fail_reason') or response.get('msg')
+    return str(state.get('error') or response.get('fail_reason') or response.get('errorMessage') or response.get('msg')
                or response.get('data') or state.get('status'))[:1000]
 
 
@@ -139,7 +139,8 @@ class Queue:
             active = [(p, s) for p, s in existing if s['status'] not in ('failed', 'rejected')]
             if len(active) > 1:
                 return {'id': job['id'], 'status': 'deferred', 'reason': 'Multiple prior live tasks; manual reconciliation required'}
-            providers = [active[0][0]] if active else [self.settings['primary'], self.settings['fallback']]
+            route = [self.settings[k] for k in ('primary', 'fallback', 'backup')]
+            providers = route[route.index(active[0][0]):] if active else route
             for provider in providers:
                 result = self.attempt(job, provider)
                 attempts.append(result)
@@ -147,25 +148,25 @@ class Queue:
                     return {'id': job['id'], 'status': 'success', 'provider': provider, 'attempts': attempts}
                 if result['outcome'] == 'deferred':
                     return {'id': job['id'], 'status': 'deferred', 'attempts': attempts}
-                # A resumed accepted task may now definitively fail; only then
-                # may the other provider be appended as a fresh fallback.
-                if active and provider == self.settings['primary']:
-                    providers.append(self.settings['fallback'])
+                # A resumed accepted task may now definitively fail; the
+                # remaining providers are already in route order.
             return {'id': job['id'], 'status': 'skipped', 'attempts': attempts}
         except Exception as exc:
             return {'id': job.get('id', '?'), 'status': 'deferred', 'reason': str(exc), 'attempts': attempts}
 
 
 def settings(overrides=None):
-    cfg = {'primary': 'jimeng', 'fallback': 'runninghub', 'jimeng_workers': 2,
-           'runninghub_workers': 5, 'poll_interval_seconds': 20,
+    cfg = {'primary': 'jimeng', 'fallback': 'runninghub', 'backup': 'runninghub_model',
+           'jimeng_workers': 2, 'runninghub_workers': 5, 'runninghub_model_workers': 20,
+           'poll_interval_seconds': 20,
            'max_wait_seconds': 1800, 'max_query_errors': 3}
     cfg.update(V.read(V.ROOT / 'config/video_channels.json').get('batch', {}))
     cfg.update({k: v for k, v in (overrides or {}).items() if v is not None})
-    if (cfg['primary'], cfg['fallback']) != ('jimeng', 'runninghub'):
-        raise V.VideoError('Batch route is jimeng first, runninghub fallback')
-    if not 1 <= cfg['jimeng_workers'] <= 5 or not 1 <= cfg['runninghub_workers'] <= 5:
-        raise V.VideoError('Provider concurrency must be 1–5')
+    if tuple(cfg[k] for k in ('primary', 'fallback', 'backup')) != V.PROVIDERS:
+        raise V.VideoError('Batch route is jimeng, runninghub app, runninghub model')
+    if any(not isinstance(cfg[p + '_workers'], int) or not 1 <= cfg[p + '_workers'] <= limit
+           for p, limit in (('jimeng', 10), ('runninghub', 5), ('runninghub_model', 20))):
+        raise V.VideoError('Concurrency must be 1–10 for Dreamina, 1–5 for the app and 1–20 for the enterprise model')
     if cfg['poll_interval_seconds'] < 0 or cfg['max_wait_seconds'] <= 0 or cfg['max_query_errors'] < 1:
         raise V.VideoError('Invalid wait/query settings')
     return cfg
@@ -209,7 +210,7 @@ def run(manifest_path, state_root=None, execute=False, overrides=None, notify=No
     try:
         handle.write(json.dumps({'pid': V.os.getpid(), 'manifest': str(manifest_path)}))
         handle.close()
-        with ThreadPoolExecutor(max_workers=cfg['jimeng_workers'] + cfg['runninghub_workers']) as pool:
+        with ThreadPoolExecutor(max_workers=sum(cfg[p + '_workers'] for p in V.PROVIDERS)) as pool:
             futures = {pool.submit(queue.process, job): job['id'] for job in jobs}
             for future in as_completed(futures):
                 row = future.result()

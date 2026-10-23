@@ -1,0 +1,162 @@
+{
+  "A": {
+    "state_id": "阿呜::普通儿童形态",
+    "name": "普通儿童阿呜",
+    "description": "棕色刺状短发，白色无袖连帽衫罩蓝色上衣，蓝色短裤，红白运动鞋，左腕红金变身手环",
+    "height": 1.4,
+    "asset": 6,
+    "robot": false
+  },
+  "D": {
+    "state_id": "大彪::学生",
+    "name": "大彪",
+    "description": "圆脸寸头壮实男孩，黄色短袖印白色图案，深蓝短裤，灰白运动鞋",
+    "height": 1.45,
+    "asset": 3,
+    "robot": false
+  },
+  "X": {
+    "state_id": "小智::学生",
+    "name": "小智",
+    "description": "棕色卷翘短发瘦男孩，圆框眼镜，白衬衫，棕色领带与背带，深色长裤",
+    "height": 1.35,
+    "asset": 4,
+    "robot": false
+  },
+  "T": {
+    "state_id": "老师::科学老师",
+    "name": "老师",
+    "description": "深棕短发成年男老师，细框眼镜，浅蓝挽袖衬衫，深蓝长裤，棕色平底鞋",
+    "height": 1.75,
+    "asset": 34,
+    "robot": false
+  },
+  "C": {
+    "state_id": "同学::学生群像",
+    "name": "同学",
+    "description": "小学男女同学，儿童身高，现代便服；路人图仅取儿童形象",
+    "height": 1.35,
+    "asset": 5,
+    "robot": false
+  },
+  "J": {
+    "state_id": "佳欣::学生",
+    "name": "佳欣",
+    "description": "橙色齐肩短发女孩，粉色心形图案长袖上衣，深蓝长裤，棕鞋",
+    "height": 1.35,
+    "asset": 26,
+    "robot": false
+  },
+  "L": {
+    "state_id": "裂空::迷你人形态",
+    "name": "迷你人形裂空",
+    "description": "20cm橙白金色迷你机甲，青色目镜，橙色翼肩，白色四肢，固定硬面甲没有嘴巴",
+    "height": 0.2,
+    "asset": 20,
+    "robot": true
+  },
+  "F": {
+    "state_id": "裂空::迷你飞机",
+    "name": "迷你飞机裂空",
+    "description": "20cm橙白色迷你飞机，尖鼻白色机头，橙色机翼、青色驾驶窗，固定机头没有嘴巴",
+    "height": 0.2,
+    "asset": 19,
+    "robot": true
+  },
+  "P": {
+    "state_id": "裂空::巨大飞机",
+    "name": "巨大飞机裂空",
+    "description": "20m巨大橙白金机械飞机，尖锐白色机头，橙色机翼，青色能量线，机翼铰链与尾喷口",
+    "height": 20,
+    "asset": 21,
+    "robot": true
+  },
+  "M": {
+    "state_id": "裂空::人形机甲",
+    "name": "人形机甲裂空",
+    "description": "20m橙白金人形机甲，青色目镜，橙色翼肩与白色腿甲，背部机械翼；固定面甲没有嘴巴；右手弓形武器",
+    "height": 20,
+    "asset": 22,
+    "robot": true
+  },
+  "H": {
+    "state_id": "阿呜::狮牙超人形态",
+    "name": "狮牙超人",
+    "description": "20m狮牙超人红金头盔与红金装甲，黑色贴身战衣，青色目镜和胸口能量纹；封闭面罩保持固定",
+    "height": 20,
+    "asset": 1,
+    "robot": false
+  },
+  "B": {
+    "state_id": "游隼晶兽::巨大机械猛禽",
+    "name": "游隼晶兽",
+    "description": "20m巨大黑灰红机械猛禽，分叉头冠、紫色目镜与胸口核心，黑色翼甲和红色甲缘，双翼上的环状动力结构；固定喙形面甲没有嘴巴",
+    "height": 20,
+    "asset": 2,
+    "robot": true
+  },
+  "Y": {
+    "state_id": "翼刃::人形机甲",
+    "name": "翼刃",
+    "description": "20m蓝紫金修长机甲，尖角头冠，青色胸口核心，折叠翼甲；固定面甲没有嘴巴",
+    "height": 20,
+    "asset": 24,
+    "robot": true
+  },
+  "Q": {
+    "state_id": "猎豹超人::闪回战士",
+    "name": "猎豹超人",
+    "description": "20m橙黑装甲英雄，橙色猫科头盔、黑色封闭面罩、蓝色目镜与圆形胸核",
+    "height": 20,
+    "asset": 27,
+    "robot": false
+  },
+  "R": {
+    "state_id": "角犀超人::闪回战士",
+    "name": "角犀超人",
+    "description": "20m黄色装甲英雄，犀角头盔，黑色封闭面罩与贴身战衣，圆形胸核",
+    "height": 20,
+    "asset": 28,
+    "robot": false
+  },
+  "G": {
+    "state_id": "巨猩超人::闪回战士",
+    "name": "巨猩超人",
+    "description": "20m蓝白绿装甲英雄，方形蓝色头盔，绿色目镜，宽大前臂，黑色贴身战衣",
+    "height": 20,
+    "asset": 29,
+    "robot": false
+  },
+  "V": {
+    "state_id": "灵狐超人::闪回战士",
+    "name": "灵狐超人",
+    "description": "20m粉白黑装甲英雄，粉色狐耳头盔与青色胸核，固定封闭面罩",
+    "height": 20,
+    "asset": 30,
+    "robot": false
+  },
+  "U": {
+    "state_id": "超级1号::无人机",
+    "name": "超级1号",
+    "description": "40cm橙白色学生组装无人机，白色尖机头与橙色机翼；没有意识，不是裂空",
+    "height": 0.4,
+    "asset": 15,
+    "robot": false
+  },
+  "E": {
+    "state_id": "游隼::无人机",
+    "name": "游隼",
+    "description": "40cm黑红色无人机，灰黑机身、红色翼面、单尖机头；小智组装，变异前无表情",
+    "height": 0.4,
+    "asset": 11,
+    "robot": false
+  },
+  "Z": {
+    "state_id": "火烈鸟::无人机",
+    "name": "火烈鸟",
+    "description": "40cm黑红色无人机，红色尾翼与双环动力结构；大彪组装，普通物体没有意识",
+    "height": 0.4,
+    "asset": 13,
+    "robot": false
+  }
+}

@@ -77,10 +77,10 @@ class Line:
     source: str = 'program_parse'
 
 
-def parse_script(path: Path, extra_speakers: set[str] | None = None) -> dict:
+def parse_script(path: Path, extra_speakers: set[str] | None = None, legacy_names: bool = True) -> dict:
     text = path.read_text(encoding='utf-8-sig')
     lines = text.splitlines()
-    roster = set(KNOWN_SPEAKERS) | cast_from_meta(text) | set(extra_speakers or ())
+    roster = (set(KNOWN_SPEAKERS) if legacy_names else set()) | cast_from_meta(text) | set(extra_speakers or ())
     unknown_speakers: dict[str, list[int]] = {}
     colon_action: list[dict] = []
     scenes: list[dict] = []
@@ -127,7 +127,7 @@ def parse_script(path: Path, extra_speakers: set[str] | None = None) -> dict:
             ln = Line(no, scene, 'dialogue', t, spk, paren.strip('（）') if paren else None, text, spoken, off)
             if '/' in spk:
                 ln.needs_review = True; ln.review_reason = '多人同声或分句台词（含 “/”），需人工确认分配'
-            if spk == '阿鸣':
+            if legacy_names and spk == '阿鸣':
                 ln.needs_review = True; ln.review_reason = '原文写作“阿鸣”，疑为“阿呜”笔误（不改原文，待确认）'
             if not known:
                 ln.needs_review = True

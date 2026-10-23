@@ -1,0 +1,245 @@
+{
+  "task": "独立导演 QC：不看生成过程，只看最终提示词+剧本+状态库，按 10 维度逐段评分（每维 0–10，合计 100）。v1.2：硬 QC 报告“需人工核对（空间坐标/机位/比例）”列出的每个片段，必须在 spatial_manual_review 中逐段写 {segment_id, confirmed, note}：按 SKILL_SUPPLEMENT §H/§J 自己画出俯视图核对机位方向、画面左右、相对方位词与比例，v1.3 起还要核水平视场入画、巨物上下视野、道具与身体标记可见性、机位是否在场地边界内、正反打视线、跨段人物去向，v1.4 起还要核巨物最高点（含高举肢体/武器）是否出画上沿、场景物坐标与画面/移走是否一致、“画面外”与几何是否一致、提示词里是否混入写给审核的说明，note 写依据（≥10字）；发现矛盾则 confirmed=false 并在 issues 中按“摄影机 −3/阻断”扣分。\nv1.7：即便硬QC无告警，也对全部CUT按start/mid/end检查。cut_reviews逐镜记录当前prompt_sha256、checkpoints=[start,mid,end]及scale_evidence（状态库尺寸、距离/FOV、预计像素或可辨性、尺度锚点）、layout_evidence（左右/前后/视线/遮挡/路径）、camera_evidence（触发与速度/滚转/落稳是否服务笑点）、continuity_evidence（前后镜位置和接触承接）和verdict。每项写本镜具体依据，不能填通用确认句。有比例或站位矛盾即REVISE，不以有意越轴、分数高或模型能力为由放行。此证据只证明提示词复核，不等于实际视频兑现；生成后仍原速看听并按模型分层复核。",
+  "output_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "required": [
+      "stage",
+      "run_id",
+      "input_packet_sha256",
+      "generator",
+      "reviewer_independent_of_generator",
+      "segments",
+      "average",
+      "cut_reviews"
+    ],
+    "properties": {
+      "stage": {
+        "const": "08_director_qc"
+      },
+      "run_id": {
+        "type": "string"
+      },
+      "input_packet_sha256": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "generator": {
+        "type": "object",
+        "required": [
+          "who",
+          "mode",
+          "generated_at"
+        ],
+        "properties": {
+          "who": {
+            "type": "string",
+            "minLength": 2
+          },
+          "mode": {
+            "enum": [
+              "external_model_import",
+              "program_api"
+            ]
+          },
+          "generated_at": {
+            "type": "string"
+          },
+          "seed": {
+            "type": [
+              "null",
+              "integer"
+            ]
+          },
+          "temperature": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      },
+      "reviewer_independent_of_generator": {
+        "type": "boolean"
+      },
+      "segments": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "segment_id",
+            "scores",
+            "total",
+            "verdict",
+            "issues"
+          ],
+          "properties": {
+            "segment_id": {
+              "type": "integer"
+            },
+            "scores": {
+              "type": "object",
+              "required": [
+                "独立完整性",
+                "剧情原意",
+                "摄影机",
+                "表演情绪",
+                "人物机甲比例一致性",
+                "动作物理",
+                "对白时间匹配",
+                "连续性",
+                "Skill结构遵守",
+                "Seedance可执行性"
+              ],
+              "additionalProperties": false,
+              "patternProperties": {
+                ".*": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 10
+                }
+              }
+            },
+            "total": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "verdict": {
+              "enum": [
+                "PASS",
+                "REVISE"
+              ]
+            },
+            "issues": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "dimension",
+                  "severity",
+                  "evidence",
+                  "fix"
+                ],
+                "properties": {
+                  "dimension": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "severity": {
+                    "enum": [
+                      "阻断",
+                      "重要",
+                      "建议"
+                    ]
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "fix": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "average": {
+        "type": "number"
+      },
+      "spatial_manual_review": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "segment_id",
+            "confirmed",
+            "note"
+          ],
+          "properties": {
+            "segment_id": {
+              "type": "integer"
+            },
+            "confirmed": {
+              "type": "boolean"
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "cut_reviews": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "segment_id",
+            "cut_id",
+            "prompt_sha256",
+            "checkpoints",
+            "scale_evidence",
+            "layout_evidence",
+            "camera_evidence",
+            "continuity_evidence",
+            "verdict"
+          ],
+          "properties": {
+            "segment_id": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "cut_id": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "prompt_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "checkpoints": {
+              "const": [
+                "start",
+                "mid",
+                "end"
+              ]
+            },
+            "scale_evidence": {
+              "type": "string",
+              "minLength": 20
+            },
+            "layout_evidence": {
+              "type": "string",
+              "minLength": 20
+            },
+            "camera_evidence": {
+              "type": "string",
+              "minLength": 20
+            },
+            "continuity_evidence": {
+              "type": "string",
+              "minLength": 20
+            },
+            "verdict": {
+              "enum": [
+                "PASS",
+                "REVISE"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "source_run": "DIRECTOR_V17_INPUT_VALIDATION",
+  "status": "instruction/schema preview only, no authored episode, no generation"
+}

@@ -1,4 +1,4 @@
-"""Two explicit video transports with shared asset binding and persistent task IDs.
+"""Video transports with shared asset binding and persistent task IDs.
 
 The batch scheduler may switch providers after definitive failure. A timed-out
 submit is unknown, never a reason to create another task. Credentials stay local.
@@ -11,12 +11,13 @@ import os
 import re
 import subprocess
 from pathlib import Path
+from urllib.parse import urlparse
 
 import httpx
 
 ROOT = Path(__file__).resolve().parents[1]
 HOST = 'https://www.runninghub.cn'
-PROVIDERS = ('runninghub', 'jimeng')
+PROVIDERS = ('jimeng', 'runninghub', 'runninghub_model')
 
 
 class VideoError(RuntimeError):
@@ -128,6 +129,25 @@ def normalize_job(job, base):
         raise VideoError('At most 9 images are supported by the shared adapter')
     by_name = {image['name']: i for i, image in enumerate(images, 1)}
 
+    # Reviewed production drafts can identify local slots before uploads exist.
+    # Compile those slots only after real files and their hashes are validated.
+    if re.search(r'本地参考\s*\d+\s*[：:]', prompt):
+        source_digest = hashlib.sha256(prompt.encode('utf-8')).hexdigest()
+
+        def replace_local(match):
+            index = int(match[1])
+            if not 1 <= index <= len(images):
+                raise VideoError(f'Local image reference {index} has no uploaded asset')
+            return f'参考图{index}（{images[index - 1]["name"]}）：'
+
+        prompt = re.sub(r'本地参考\s*(\d+)\s*[：:]', replace_local, prompt)
+        prompt = prompt.replace('无实传参考图；以下为本段文字临时视觉设定：',
+                                '本段参考图按下列编号绑定；以下为本段视觉设定：')
+        prompt = prompt.replace('本地参考文件已复核，平台上传尚未进行；',
+                                '参考文件已复核，图片按编号顺序传入；')
+        job['binding_compilation'] = {'version': 1, 'source_prompt_sha256': source_digest,
+                                      'operation': 'local_slots_to_bound_images'}
+
     def replace_asset(match):
         name = match[1].strip()
         if name not in by_name:
@@ -167,6 +187,8 @@ def plan(job, provider, base=ROOT):
         raise RejectedError('Current official CLI supports Seedance 2.0 Mini at 720p only')
     if provider == 'runninghub' and cfg['resolution'] not in ('480p', '720p'):
         raise RejectedError('RunningHub resolution must be 480p or 720p')
+    if provider == 'runninghub_model' and (cfg.get('resolution') != '480p' or cfg.get('ratio') != '16:9'):
+        raise RejectedError('RunningHub model backup must use 480p and 16:9')
     bindings = [{'slot': i, **image} for i, image in enumerate(job['images'], 1)]
     result = {'provider': provider, 'job': job, 'bindings': bindings, 'config': cfg,
               'binding_audit': audit_image_bindings(job['prompt'], job['images'])}
@@ -179,6 +201,19 @@ def plan(job, provider, base=ROOT):
         nodes += [{'nodeId': str(231 + i), 'fieldName': 'image',
                    'fieldValue': f'UPLOAD_SLOT_{i+1}' if i < len(bindings) else 'None'} for i in range(9)]
         result['request'] = {'webappId': cfg['app_id'], 'instanceType': cfg['instance_type'], 'nodeInfoList': nodes}
+    elif provider == 'runninghub_model':
+        for field in ('upload_endpoint', 'endpoint', 'query_endpoint'):
+            model_url(cfg, field)
+        # The model API uses @Image N references and upload download_url values,
+        # unlike the AI App's natural-language slots and ComfyUI fileName values.
+        model_prompt = re.sub(r'参考图\s*(\d+)', lambda m: f'@Image {m[1]}', job['prompt'])
+        result['request'] = {'prompt': model_prompt, 'resolution': '480p',
+                             'duration': str(job['seconds']), 'ratio': '16:9',
+                             'generateAudio': bool(cfg.get('generate_audio', True)),
+                             'imageUrls': [f'UPLOAD_URL_{b["slot"]}' for b in bindings]}
+        result['endpoint'] = cfg['endpoint']
+        result['query_endpoint'] = cfg['query_endpoint']
+        result['enabled'] = bool(cfg.get('enabled', False))
     else:
         exe = resolve_file(cfg['executable'], ROOT)
         if not exe.is_file():
@@ -205,6 +240,33 @@ def runninghub_key():
     return key
 
 
+def model_key(cfg):
+    name = cfg.get('api_key_env', 'RUNNINGHUB_API_KEY')
+    if name == 'RUNNINGHUB_API_KEY':
+        return runninghub_key()
+    if not re.fullmatch(r'[A-Z][A-Z0-9_]*', name):
+        raise RejectedError('Invalid model API credential environment variable name')
+    value = os.getenv(name)
+    if not value and (ROOT / '.env').exists():
+        for line in (ROOT / '.env').read_text(encoding='utf-8-sig').splitlines():
+            if line.strip().startswith(name + '='):
+                value = line.split('=', 1)[1].strip().strip('"').strip("'")
+    if not value:
+        raise RejectedError(f'Model API credential {name} is missing before submission')
+    return value
+
+
+def model_url(cfg, field):
+    base = str(cfg.get('base_url', HOST)).rstrip('/')
+    endpoint = cfg.get(field)
+    parsed = urlparse(base)
+    if parsed.scheme != 'https' or not parsed.netloc or parsed.username or parsed.password or parsed.query or parsed.fragment:
+        raise RejectedError('Model API base_url must be an HTTPS origin')
+    if not isinstance(endpoint, str) or not endpoint.startswith('/') or endpoint.startswith('//') or '..' in endpoint or '?' in endpoint or '#' in endpoint:
+        raise RejectedError(f'Model API {field} must be a safe absolute path')
+    return base + endpoint
+
+
 def cli_json(args):
     result = subprocess.run(args, capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=180)
     try:
@@ -229,10 +291,16 @@ def submit_remote(prepared, directory):
     if prepared['provider'] == 'jimeng':
         response = cli_json(prepared['command'])
         sid = response.get('submit_id')
+        if not sid and response.get('gen_status') != 'fail':
+            raise VideoError('Dreamina submit returned no task ID; outcome uncertain')
         status = ('failed' if response.get('gen_status') == 'fail' else 'submitted') if sid else 'rejected'
         return {'status': status, 'task_id': sid, 'response': response}
+    if prepared['provider'] == 'runninghub_model' and not prepared['enabled']:
+        raise RejectedError('RunningHub model API is disabled pending enterprise API configuration')
     try:
-        key = runninghub_key()
+        key = model_key(prepared['config']) if prepared['provider'] == 'runninghub_model' else runninghub_key()
+    except RejectedError:
+        raise
     except VideoError as exc:
         raise RejectedError('RunningHub credential is missing before submission') from exc
     headers = {'Authorization': 'Bearer ' + key}
@@ -242,23 +310,46 @@ def submit_remote(prepared, directory):
             path = Path(image['path'])
             try:
                 with path.open('rb') as source:
-                    r = client.post(HOST + '/openapi/v2/media/upload/binary', headers=headers,
+                    upload_url = (model_url(prepared['config'], 'upload_endpoint')
+                                  if prepared['provider'] == 'runninghub_model' else HOST + '/openapi/v2/media/upload/binary')
+                    r = client.post(upload_url, headers=headers,
                                     files={'file': (path.name, source)})
                 r.raise_for_status()
                 uploaded = r.json()
             except Exception as exc:
                 raise RejectedError('RunningHub upload failed before generation submission') from exc
-            filename = (uploaded.get('data') or {}).get('fileName')
-            if uploaded.get('code') != 0 or not filename:
+            data = uploaded.get('data') or {}
+            uploaded_value = data.get('download_url') if prepared['provider'] == 'runninghub_model' else data.get('fileName')
+            if uploaded.get('code') != 0 or not uploaded_value:
                 raise RejectedError('RunningHub asset upload failed before generation submission')
-            body['nodeInfoList'][7 + image['slot'] - 1]['fieldValue'] = filename
-        body['apiKey'] = key
-        r = client.post(HOST + '/task/openapi/ai-app/run', headers=headers, json=body)
-        if r.status_code in (400, 401, 403, 404, 422, 429):
+            if prepared['provider'] == 'runninghub_model':
+                if not str(uploaded_value).startswith('https://'):
+                    raise RejectedError('RunningHub model upload did not provide an HTTPS URL')
+                body['imageUrls'][image['slot'] - 1] = uploaded_value
+            else:
+                body['nodeInfoList'][7 + image['slot'] - 1]['fieldValue'] = uploaded_value
+        if prepared['provider'] == 'runninghub_model':
+            target = model_url(prepared['config'], 'endpoint')
+        else:
+            body['apiKey'] = key
+            target = HOST + '/task/openapi/ai-app/run'
+        r = client.post(target, headers=headers, json=body)
+        if r.status_code in (400, 401, 402, 403, 404, 409, 422, 429):
             raise RejectedError(f'RunningHub rejected submission with HTTP {r.status_code}')
         r.raise_for_status()
         response = r.json()
-    sid = (response.get('data') or {}).get('taskId')
+    if prepared['provider'] == 'runninghub_model':
+        sid = response.get('taskId')
+        if not sid:
+            if str(response.get('status', '')).upper() in ('FAILED', 'FAIL', 'ERROR') or response.get('errorCode'):
+                raise RejectedError('RunningHub model API rejected submission: ' + str(response.get('errorMessage') or response.get('errorCode'))[:300])
+            raise VideoError('RunningHub model submit returned no task ID; outcome uncertain')
+    else:
+        sid = (response.get('data') or {}).get('taskId')
+        if not sid:
+            if response.get('code') not in (None, 0, '0', ''):
+                raise RejectedError('RunningHub app rejected submission: ' + str(response.get('code')))
+            raise VideoError('RunningHub app submit returned no task ID; outcome uncertain')
     return {'status': 'submitted' if sid else 'rejected', 'task_id': sid, 'response': clean(response)}
 
 
@@ -272,6 +363,8 @@ def submit(job, provider, base, state_root, execute=False):
     prepared = plan(job, provider, base)
     if not execute:
         return {'dry_run': True, **prepared}
+    if provider == 'runninghub' and prepared['config'].get('enabled', True) is False:
+        raise RejectedError('RunningHub new submissions are disabled by user; existing task IDs remain queryable')
     directory = task_dir(state_root, job['id'], provider)
     parent = directory.parent
     parent.mkdir(parents=True, exist_ok=True)
@@ -288,6 +381,8 @@ def submit(job, provider, base, state_root, execute=False):
                 state = read(old)
                 if other == provider or state['status'] not in ('rejected', 'failed'):
                     raise VideoError('Task already attempted; poll it instead. Provider switch requires confirmed terminal failure.')
+        if provider == 'runninghub_model' and not prepared['enabled']:
+            raise RejectedError('RunningHub model API is disabled pending enterprise API configuration')
         fingerprint = hashlib.sha256(json.dumps(prepared, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
         state = {'provider': provider, 'job_id': job['id'], 'fingerprint': fingerprint,
                  'status': 'submitting', 'task_id': None}
@@ -314,9 +409,62 @@ def poll(state_root, job_id, provider):
         raise VideoError('No task ID; inspect the saved rejection/uncertain submission')
     if provider == 'jimeng':
         cfg = read(ROOT / 'config/video_channels.json')['jimeng']
-        response = cli_json([str(resolve_file(cfg['executable'], ROOT)), 'query_result',
-                             '--submit_id=' + state['task_id'], '--download_dir=' + str(directory.resolve())])
+        query = [str(resolve_file(cfg['executable'], ROOT)), 'query_result',
+                 '--submit_id=' + state['task_id']]
+        try:
+            response = cli_json(query + ['--download_dir=' + str(directory.resolve())])
+        except VideoError:
+            # A CLI download error is not a failed generation. Query the same
+            # paid task without downloading, then retrieve its existing output.
+            response = cli_json(query)
+            state['query_recovery'] = 'remote-only query after CLI query/download error; same task ID'
         status = {'querying': 'submitted', 'success': 'success', 'fail': 'failed'}.get(response.get('gen_status'), 'unknown')
+        if status == 'success' and not list(directory.glob('*.mp4')):
+            for index, item in enumerate((response.get('result_json') or {}).get('videos', [])):
+                url = item.get('video_url', '')
+                if not url.startswith('https://'):
+                    raise VideoError('Dreamina output URL must be HTTPS')
+                dest = directory / f'result_{index:02d}.mp4'
+                with httpx.stream('GET', url, timeout=120, follow_redirects=True) as media:
+                    media.raise_for_status()
+                    with dest.with_suffix('.part').open('wb') as target:
+                        for block in media.iter_bytes():
+                            target.write(block)
+                dest.with_suffix('.part').replace(dest)
+    elif provider == 'runninghub_model':
+        cfg = read(ROOT / 'config/video_channels.json')['runninghub_model']
+        key = model_key(cfg)
+        with httpx.Client(timeout=90) as client:
+            r = client.post(model_url(cfg, 'query_endpoint'), headers={'Authorization': 'Bearer ' + key},
+                            json={'taskId': state['task_id']})
+            r.raise_for_status()
+            response = r.json()
+        remote_status = str(response.get('status', '')).upper()
+        status = ('success' if remote_status == 'SUCCESS' else
+                  'failed' if remote_status in ('FAILED', 'FAIL', 'ERROR') else
+                  'submitted' if remote_status in ('RUNNING', 'PENDING', 'QUEUED', 'PROCESSING') else 'unknown')
+        if status == 'success':
+            results = response.get('results')
+            if not isinstance(results, list):
+                raise VideoError('Model task reports SUCCESS without a results list; poll existing task again')
+            outputs = [item for item in results if isinstance(item, dict) and
+                       (str(item.get('outputType', '')).lower() == 'mp4' or
+                        urlparse(str(item.get('url', ''))).path.lower().endswith('.mp4'))]
+            if not outputs:
+                raise VideoError('Model task reports SUCCESS but no MP4 output; poll existing task again')
+            for index, item in enumerate(outputs):
+                dest = directory / f'result_{index:02d}.mp4'
+                if dest.exists():
+                    continue
+                url = item['url']
+                if not url.startswith('https://'):
+                    raise VideoError('Output URL must be HTTPS')
+                with httpx.stream('GET', url, timeout=120, follow_redirects=True) as media:
+                    media.raise_for_status()
+                    with dest.with_suffix('.part').open('wb') as target:
+                        for block in media.iter_bytes():
+                            target.write(block)
+                dest.with_suffix('.part').replace(dest)
     else:
         key = runninghub_key()
         with httpx.Client(timeout=90) as client:

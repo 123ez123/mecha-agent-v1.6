@@ -14,6 +14,18 @@ __pycache__/
 /output/deliveries/
 /output/api_tests/
 
+# Project-owned feedback and experimental learning state; back up separately.
+/.dao/
+
 # Local editor and OS state.
 .DS_Store
 Thumbs.db
+
+# Local episode media and rollback snapshots; retain source/config/lineage.
+/episodes/*/assets/generated/
+/episodes/*/assets/input_ready/
+/episodes/*/intake/*.jpg
+/episodes/*/intake/embedded/
+/episodes/*/preparation/*.jpg
+/episodes/*/preparation/pipeline_before_world_revision_fix.py
+/output/decisions/*/before/

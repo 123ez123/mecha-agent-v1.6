@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-10-22T05:28:22.742648+00:00",
+  "scope": "READ_ONLY_QUEUE_AUTH",
+  "model_generation_verified": false,
+  "concurrency_scope": "Account/key queue limit only; model-specific throughput not verified",
+  "credential_env": "RUNNINGHUB_ENTERPRISE_API_KEY",
+  "generation_requests_sent": 0,
+  "generation_enabled": false,
+  "checks": [
+    {
+      "endpoint": "https://www.runninghub.cn/openapi/v2/queue/status",
+      "http_status": 200,
+      "code": 0,
+      "message": "success",
+      "queue": {
+        "apiKeyType": "SHARED",
+        "concurrentLimit": 100,
+        "runningCount": "0",
+        "queuedCount": "0",
+        "totalCurrentTasks": "0",
+        "instanceCount": 0
+      }
+    }
+  ],
+  "authenticated": true
+}

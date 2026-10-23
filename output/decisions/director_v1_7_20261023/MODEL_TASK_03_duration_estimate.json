@@ -1,0 +1,148 @@
+{
+  "task": "v1.7最新用户裁决：新规划以约600秒为目标，当前规划上沿630秒，不以旧版M1的自然延长规则忽略该目标。先估3–4汉字/秒的原句对白下界，再按场分配动作及必要停顿；对白与动作可以自然并行，不能重复累计重叠时间。先去重复建立、无变化的走路等待、二次展示和多余蓄力，接触/反应/因果仍须可读。runtime_budget列target_seconds、dialogue_floor_seconds、compression_choices、content_changes_needed。无法容纳原句与关键情节时先报告，不能删改后假装符合预算，也不能加速对白。局部scope不套整集630秒上沿。",
+  "output_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "required": [
+      "stage",
+      "run_id",
+      "input_packet_sha256",
+      "generator",
+      "per_scene",
+      "total_seconds",
+      "deviation_note",
+      "runtime_budget"
+    ],
+    "properties": {
+      "stage": {
+        "const": "03_duration_estimate"
+      },
+      "run_id": {
+        "type": "string"
+      },
+      "input_packet_sha256": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "generator": {
+        "type": "object",
+        "required": [
+          "who",
+          "mode",
+          "generated_at"
+        ],
+        "properties": {
+          "who": {
+            "type": "string",
+            "minLength": 2
+          },
+          "mode": {
+            "enum": [
+              "external_model_import",
+              "program_api"
+            ]
+          },
+          "generated_at": {
+            "type": "string"
+          },
+          "seed": {
+            "type": [
+              "null",
+              "integer"
+            ]
+          },
+          "temperature": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      },
+      "per_scene": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "scene",
+            "dialogue_seconds",
+            "action_seconds",
+            "pause_seconds",
+            "total_seconds",
+            "basis"
+          ],
+          "properties": {
+            "scene": {
+              "type": "integer"
+            },
+            "dialogue_seconds": {
+              "type": "number",
+              "minimum": 0
+            },
+            "action_seconds": {
+              "type": "number",
+              "minimum": 0
+            },
+            "pause_seconds": {
+              "type": "number",
+              "minimum": 0
+            },
+            "total_seconds": {
+              "type": "number",
+              "minimum": 0
+            },
+            "basis": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "total_seconds": {
+        "type": "number",
+        "minimum": 0
+      },
+      "deviation_note": {
+        "type": "string",
+        "minLength": 1
+      },
+      "runtime_budget": {
+        "type": "object",
+        "required": [
+          "target_seconds",
+          "dialogue_floor_seconds",
+          "compression_choices",
+          "content_changes_needed"
+        ],
+        "properties": {
+          "target_seconds": {
+            "const": 600
+          },
+          "dialogue_floor_seconds": {
+            "type": "number",
+            "minimum": 0
+          },
+          "compression_choices": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "content_changes_needed": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "source_run": "DIRECTOR_V17_INPUT_VALIDATION",
+  "status": "instruction/schema preview only, no authored episode, no generation"
+}

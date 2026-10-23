@@ -1,0 +1,82 @@
+# 每行对应段号；逐CUT人工选择实际焦点。字母=实体，+为同框；/face /full /hands /feet /wing /wrist /nozzle /bow指定部位。$为有独立坐标的道具。
+1|A+D+X/full T A+D+X/full
+2|T A T $wing
+3|A/hands $remoteX A+X/hands X+A
+4|A X A+X
+5|$drawer F $deskplanes F
+6|F F D+F+Z
+7|D/hands $switch F+Z D
+8|X $paint X/face X/face
+9|F+C/full $teacherPalm T C/full
+10|A/face A A+F/hands A/feet A
+11|T+A/full F/full A+L/hands L
+12|L $screw A+U/hands L+U
+13|A/face A/full J+T+A/full
+14|A/face L L+U A/hands
+15|L $deskplanes L/full A/hands
+16|A+L A/face L
+17|A/feet F/full D+A X/hands
+18|A/face A+F F/face
+19|F/face X X+A F+U
+20|A+U/hands A/face D+X
+21|D+X D A
+22|A+D $poke $bag A/face
+23|A/full A+D+X/full
+24|$course A+D+X+U+E+Z/full
+25|D $course A+D+X $remoteA
+26|A+D+X $threeControls U+E+Z/full U/full
+27|D+X E+U/full Z/full A+X
+28|X $shoulder D+X A
+29|A/hands U/full U+Z/full U+Z/full
+30|D+X $remoteX U+E+Z/full U/full
+31|A+D U/full E+Z/wing E+Z/full A+D+X
+32|A U/full U/full
+33|A+D+X/full $elbow $remoteDrop U/full
+34|A D+A $remoteGroundA
+35|$bag F/face F/full D
+36|F+Z/full F+Z/wing F+E/wing F+Z/full $bell
+37|A F/full A F/wing
+38|Y/full Y/face $roofView Y/hands $energyPath
+39|Y Y/full $remoteX X+D+A/full
+40|X $remoteGroundX $remoteGroundX D+X
+41|E/full E/full E/face A+D+X
+42|$magneticWave $schoolWindow $wrecks B/full B/full
+43|D+X D+X A/face B/full
+44|B/nozzle A/full $push A+D/full D+X/full A
+45|A+F F/face A/full $bracelet
+46|$bracelet H/feet H/full
+47|F/face P/full P/nozzle P/full
+48|H+D+X/full P+B/full H/feet
+49|P+B/full B/nozzle H/face P/wing P+B/full P/wing
+50|H/hands P/wing H/face
+51|H/face Q/full Q/full
+52|H/face H/full H/hands
+53|P/full P/full P/wing P+B/full P/wing
+54|P/wing B/wing B/face P+B/full
+55|P+B/full H/full H/face P/face
+56|H/hands P/full H/full M/full
+57|M+B/full B/face M/wrist
+58|H/full M/wrist M/wrist B/full H/full
+59|H+M/full M/bow B/torso B/full M/full
+60|H/full M M/bow
+61|M/full $remoteGroundX H/face $wrecks
+62|$wrecks B/full H/face M/hands
+63|H+M/full B/torso $wrecks B/torso B/full
+64|B/face M/face M+B/full
+65|H/face $remoteGroundX H/hands
+66|H/face H/hands H
+67|$windowRemote H H/hands
+68|H H/full H/face
+69|$remoteGroundX M $remoteGroundX
+70|M/nozzle M/full $lightning M/full M/feet
+71|H M M/hands H/face
+72|H/hands M $lightning M/full
+73|M/face M/full B/face M/nozzle
+74|M/full M+B/full M/bow M/bow M+B/full
+75|B/full B/face M/full $footRemote
+76|B/face B/nozzle H M/feet
+77|M/full $remoteHit $crystal B/full $wrecks
+78|M+H/full A/full $pickup A
+79|$absorb A/face R+G+Q+V/full Q+R+G+V/full R+G+Q+V/full
+80|A/full L A/face A/face
+81|L A+L/full

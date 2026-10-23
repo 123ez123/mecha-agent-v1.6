@@ -131,9 +131,9 @@ def _default_states() -> dict:
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else {'states': {}}
 
 
-def name_map(states: dict | None) -> dict[str, str]:
+def name_map(states: dict | None, legacy_names: bool = True) -> dict[str, str]:
     """名称/别名 → 规范角色名（用于方位；形态差异不影响位置）。"""
-    m = dict(EXTRA_NAMES)
+    m = dict(EXTRA_NAMES) if legacy_names else {}
     for st in (states or {}).get('states', {}).values():
         ch = st.get('character')
         if not ch:
@@ -479,7 +479,7 @@ def check_spatial(text: str, ctx: dict | None = None, blocks: dict | None = None
                   cut_methods: dict | None = None) -> dict[str, Any]:
     ctx = ctx or {}
     states = ctx.get('states') or _default_states()
-    names = Names(name_map(states))
+    names = Names(name_map(states, ctx.get('legacy_world', True)))
     if blocks is None:
         _, blocks, _ = split_blocks(text)
     strict = bool(ctx.get('spatial_strict'))
@@ -911,7 +911,7 @@ def check_scale(text: str, ctx: dict | None = None) -> dict[str, Any]:
     ctx = ctx or {}
     states = ctx.get('states') or _default_states()
     chars = ctx.get('characters')
-    nm = name_map(states)
+    nm = name_map(states, ctx.get('legacy_world', True))
     names = Names(nm)
     t = strip_quotes(text)
     E, W, found = [], [], []

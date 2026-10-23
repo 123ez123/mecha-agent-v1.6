@@ -1,0 +1,246 @@
+{
+  "phase": "EP13准备/资产/基准/镜头需求",
+  "entries": [
+    {
+      "id": "EP11_PACING",
+      "problem": "用户反馈节奏慢、打击感弱；77段738秒计划134镜，平均5.51秒每镜",
+      "scope": [
+        "凯兽",
+        "动作",
+        "喜剧",
+        "镜头时间轴",
+        "Seedance Mini",
+        "RunningHub应用"
+      ],
+      "evidence": [
+        "reports/EP11_PACING_DIAGNOSIS_20261022.md",
+        "output/runs/EP11_PRODUCTION_V1/media_review/PACING_PROMPT_AUDIT.json",
+        "docs/VIDEO_PRACTICE_SOURCES.md",
+        "output\\runs\\EP12_PRODUCTION_V1\\POSTMORTEM.md",
+        "output\\runs\\EP12_PRODUCTION_V1\\media_review\\PRODUCTION_ISSUES.md"
+      ],
+      "nearest_assets": [
+        "output/decisions/GEN_PROMPT_TEMPLATE.txt",
+        "output/decisions/QC_PROMPT_TEMPLATE.txt",
+        "scripts/pacing_audit.py"
+      ],
+      "decision": "merge",
+      "status": "provisional",
+      "candidate_change": "执行已有动作节点/喜剧反应规则，避免均分两镜；按单一戏剧动作减少竞争要求",
+      "retest": "固定S026或S066的模型、素材、对白和时长，对比旧时间轴与明确接触/受击结果的新时间轴",
+      "validation": {
+        "mode": "EXISTING_PROMPT_AUDIT_ONLY",
+        "new_video_test": "EP12 production generated; original-speed pacing NOT_REVIEWED",
+        "pass_signal": "原速可辨接触和受力结果，节奏获审核者认可，且对白、身份、比例不退化",
+        "record": "output\\runs\\EP12_PRODUCTION_V1\\POSTMORTEM.md",
+        "planned_shots": 312,
+        "planned_seconds": 874,
+        "actual_cut_count": null,
+        "benefit_verified": false
+      },
+      "preserve": [
+        "原句对白与自然语速",
+        "空间可读",
+        "用户裁决",
+        "旧成片和任务ID"
+      ],
+      "rollback": "若新稿漏演、破坏连续性或节奏未改善，恢复本次修改前模板，保留实验而不推广",
+      "last_episode": "EP12_PRODUCTION_V1"
+    },
+    {
+      "id": "EP11_IDENTITY_SCALE_PROPS",
+      "problem": "比例漂移、电磁网变实体、背包归属错误、内外景混层及参考图底板污染；角色/背景视角缺项与已有参考未按机位调用",
+      "scope": [
+        "凯兽",
+        "多主体",
+        "巨物",
+        "Mini",
+        "道具归属",
+        "参考图",
+        "资产检索与补齐"
+      ],
+      "evidence": [
+        "output/runs/EP11_PRODUCTION_V1/media_review/EP11_REVIEW_SUMMARY.md",
+        "docs/ASSET_INTAKE.md",
+        "episodes/EP12/compile_prompts.py",
+        "output\\runs\\EP12_PRODUCTION_V1\\POSTMORTEM.md",
+        "output\\runs\\EP12_PRODUCTION_V1\\media_review\\PRODUCTION_ISSUES.md"
+      ],
+      "nearest_assets": [
+        "docs/EPISODE_WORKFLOW.md",
+        "output/WORKER_GUIDE.md",
+        "docs/ASSET_INTAKE.md",
+        "skill/SKILL.md",
+        "skill/GENERIC_PROJECT_SKILL.md"
+      ],
+      "decision": "merge",
+      "status": "provisional",
+      "candidate_change": "逐镜先写实际摄影空间、可见尺度对照、道具所有者与状态；按本镜任务选择参考图并减少歧义；从逐CUT关键道具反查实际参考槽位，涵盖幻想/闪回，保留无嘴/尺度/人数失败反例，不把文字锁定当成片通过；新增先检索、请用户补充、未补充则依预授权生图的资产前置规则，复核后保存谱系并绑定实际机位",
+      "asset_intake_revision": {
+        "date": "2026-10-23",
+        "authority": "用户明确要求背景/角色缺项先请补充，未补充则按剧本与项目风格调用生图工具",
+        "implementation": "执行代理工作流及Skill规则；不是终端运行器自动生图API",
+        "status": "provisional",
+        "validation_record": "output/decisions/asset_intake_20261023/VALIDATION.json",
+        "next_retest": "下次制作分别检查已有反打图复用、角色缺项未补充后生图、工具不可用保持缺项、生成后真实文件与镜头引用；本轮不额外生成",
+        "benefit_verified": false,
+        "rollback": "仅恢复output/decisions/asset_intake_20261023/before内本轮六个文件的快照，撤回本轮新增ASSET_INTAKE文档；保留后来变更与已生成素材，不重置工作区"
+      },
+      "retest": "对S020背包归属、S031能量网或S062内景分别只改一类描述；旧成功S066受力反馈作为保留样本",
+      "validation": {
+        "mode": "EP12_GENERATED_STATIC_REVIEW_81_OF_81",
+        "new_video_test": "81 production segments; no A/B",
+        "pass_signal": "原速观察主体和所有者正确、能量网材质与空间正确，跨段无新增漂移",
+        "record": "output\\runs\\EP12_PRODUCTION_V1\\media_review\\PRODUCTION_ISSUES.md",
+        "original_speed_review_segments": 0,
+        "unresolved_examples": [
+          "S013 asset coverage and wrong prop",
+          "S049-S052 scale",
+          "S054 clone",
+          "S057 open beak",
+          "S070 solid net",
+          "S079 five heroes"
+        ]
+      },
+      "preserve": [
+        "不改源资产",
+        "资产谱系与哈希",
+        "原句对白",
+        "单段独立"
+      ],
+      "rollback": "新描述增加错绑或造型污染则回退该描述版本，不覆写原图和旧请求",
+      "last_episode": "EP12_PRODUCTION_V1"
+    },
+    {
+      "id": "EP11_VOICE_STYLE",
+      "problem": "原FINAL缺固定角色声线；声线与视觉细化候审稿尚无实际生成验证",
+      "scope": [
+        "凯兽",
+        "声音",
+        "跨形态",
+        "3D视觉规格"
+      ],
+      "evidence": [
+        "output/runs/EP11_PRODUCTION_V1/prompts_voice_style_v2/VOICE_REVISION_REPORT.json",
+        "output/runs/EP11_PRODUCTION_V1/prompts_voice_style_v2/VOICE_STYLE_DRAFT_HARD_QC.json",
+        "output\\runs\\EP12_PRODUCTION_V1\\POSTMORTEM.md",
+        "output\\runs\\EP12_PRODUCTION_V1\\media_review\\PRODUCTION_ISSUES.md"
+      ],
+      "nearest_assets": [
+        "episodes/EP11/config/voice_profiles.json",
+        "episodes/EP11/config/visual_quality.json",
+        "scripts/revise_voice_prompts.py"
+      ],
+      "decision": "merge",
+      "status": "provisional",
+      "candidate_change": "完成新07/08及FINAL后，在同角色跨段与跨形态样本中分别验证声线和视觉约束",
+      "retest": "先独立验证声音描述，再独立验证风格描述；同角色至少比较多个片段，不能同时改声线与镜头后声称单因改善",
+      "validation": {
+        "mode": "HARD_QC_ONLY",
+        "new_video_test": "EP12 production generated; voices NOT_LISTEN_REVIEWED",
+        "pass_signal": "听审身份与跨形态声线一致，画面参考身份和材质正确，且无口型、对白或动作退化",
+        "record": "output\\runs\\EP12_PRODUCTION_V1\\POSTMORTEM.md",
+        "audio_pcm_decode_segments": 81,
+        "voice_consistency_pass": null
+      },
+      "preserve": [
+        "旧FINAL",
+        "对白原文",
+        "当前720P设置",
+        "文字声线不等于音频参考"
+      ],
+      "rollback": "出现变声、口型异常或风格遮挡动作，回退对应候选项并保留失败证据",
+      "last_episode": "EP12_PRODUCTION_V1"
+    },
+    {
+      "id": "SUBMISSION_AMBIGUITY",
+      "problem": "即梦或RunningHub应用缺任务ID的部分响应被直接分类rejected；可能误触发付费兜底",
+      "scope": [
+        "视频提交",
+        "即梦",
+        "RunningHub应用",
+        "重复扣费",
+        "工程"
+      ],
+      "evidence": [
+        "reports/PRODUCTION_READINESS_AUDIT_20261022.md",
+        "mecha_tools/video_channels.py",
+        "mecha_tools/video_batch.py",
+        "output\\runs\\EP12_PRODUCTION_V1\\POSTMORTEM.md",
+        "output\\runs\\EP12_PRODUCTION_V1\\media_review\\PRODUCTION_ISSUES.md"
+      ],
+      "nearest_assets": [
+        "mecha_tools/video_channels.py",
+        "tests/test_video_channels.py",
+        "tests/test_video_batch.py"
+      ],
+      "decision": "merge",
+      "status": "accepted",
+      "candidate_change": "仅明确拒绝允许付费切换；不明受理结果保留unknown/deferred并待核对",
+      "retest": "无网络mock提交成功结构但无ID、明确拒绝、提交超时和正常受理；核对是否发生下一通道提交",
+      "validation": {
+        "mode": "OFFLINE_RED_GREEN_REGRESSION_AND_REAL_DEFINITIVE_FALLBACK",
+        "new_video_test": "Production only; no extra paid experiments",
+        "pass_signal": "54 related tests pass; 2 explicit image-resource failures safely fell back and downloaded; uncertain responses covered offline only",
+        "record": "output\\runs\\EP12_PRODUCTION_V1\\POSTMORTEM.md",
+        "scope": "Missing-ID classification and existing explicit-failure route; not a claim all remote response types were observed",
+        "tests": [
+          "tests/test_submission_ambiguity_ep12.py",
+          "tests/test_video_channels.py",
+          "tests/test_video_batch.py"
+        ]
+      },
+      "preserve": [
+        "明确失败后兜底",
+        "超时不重复提交",
+        "已有任务ID",
+        "其他段队列处理"
+      ],
+      "rollback": "修复阻断正常续查或错误拒绝正常任务则回退补丁，保留复现并暂停扩大无人监督运行",
+      "last_episode": "EP12_PRODUCTION_V1"
+    },
+    {
+      "id": "RELEASE_VALIDATION",
+      "problem": "FINAL、硬QC通过和DELIVERED均未代表实际成片可发布，现有交付只做抽帧及技术校验",
+      "scope": [
+        "成片验收",
+        "全流程",
+        "自动化升级",
+        "成本"
+      ],
+      "evidence": [
+        "reports/PRODUCTION_READINESS_AUDIT_20261022.md",
+        "output/runs/EP11_PRODUCTION_V1/DELIVERY_REPORT.json",
+        "output\\runs\\EP12_PRODUCTION_V1\\POSTMORTEM.md",
+        "output\\runs\\EP12_PRODUCTION_V1\\media_review\\PRODUCTION_ISSUES.md"
+      ],
+      "nearest_assets": [
+        "docs/CONTINUOUS_IMPROVEMENT.md",
+        "docs/EPISODE_WORKFLOW.md",
+        "mecha_tools/video_assembly.py"
+      ],
+      "decision": "merge",
+      "status": "provisional",
+      "candidate_change": "每集记录首轮可用率、审阅覆盖、返修、人工时间和分通道成本，建立实际原速视听签收记录",
+      "retest": "提供一集技术全通过但仍存在可见画面问题的材料，检查是否仍被错误认定为可发布",
+      "validation": {
+        "mode": "FULL_TECHNICAL_DELIVERY_PLUS_STATIC_REVIEW",
+        "new_video_test": "EP12 delivered, publish_ready=false",
+        "pass_signal": "未审与有阻断问题的片段不计通过；能定位问题和返修版本，升级依据真实验收",
+        "record": "output\\runs\\EP12_PRODUCTION_V1\\POSTMORTEM.md",
+        "full_original_speed_av_review_segments": 0,
+        "first_pass_usable_rate": null,
+        "user_acceptance": null
+      },
+      "preserve": [
+        "未知不填零",
+        "不同平台积分不直接相加",
+        "发布另有授权",
+        "不降低QC阈值"
+      ],
+      "rollback": "指标造成误放行或学习流程拖慢交付则停止升级，保留人工验收与必要证据",
+      "last_episode": "EP12_PRODUCTION_V1"
+    }
+  ],
+  "note": "艺术相关均为provisional；只把不明受理防重复切换接受在已验证工程范围。本轮不提交视频。"
+}

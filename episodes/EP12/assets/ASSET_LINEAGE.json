@@ -1,0 +1,281 @@
+{
+  "1": {
+    "name": "03_狮牙超人三视图",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A01_03_狮牙超人三视图.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\人物\\03_狮牙超人三视图.png",
+    "sha256": "2218b0bbf78762b5c07d9c429ab7137cf82ebef3ede5844eb36d1b767984b000",
+    "source_sha256": "799573e2cd953ccd03d6e824f78d21fa0727d41d71c9bc1171636bb9cb13ec70",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "2": {
+    "name": "E12游隼晶兽模卡",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A02_E12游隼晶兽模卡.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\人物\\E12游隼晶兽模卡.png",
+    "sha256": "aa07b8ddeda4693148d15b62624d4aaef234788aa8104af9d39bdfe5f6e9a77d",
+    "source_sha256": "33c235222bf18de3f52fc4fbbff11ad9659b18dda1747eeed30bb140abefbfb8",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "3": {
+    "name": "大彪角色模卡",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A03_大彪角色模卡.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\人物\\大彪角色模卡.png",
+    "sha256": "a270d7a4e8db17e41756b9dcda79d76d4bc08cc896551512b81edb2e99c4ba57",
+    "source_sha256": "bed498aaaf347bf5491e7dd219a9cfcc8ec6c8a0e5de2dd2c7df9e4825265f09",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "4": {
+    "name": "小智角色模卡",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A04_小智角色模卡.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\人物\\小智角色模卡.png",
+    "sha256": "07f209d5f5ead049777ea9ed9aee714768f1697461e9ecf2487cb776c50bf18e",
+    "source_sha256": "7111fd2326460358fa85c83abc8b95710017dee192908c5ea55d7fbdfdc705e1",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "5": {
+    "name": "一堆通用路人",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A05_一堆通用路人.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\人物\\通用路人\\一堆通用路人.jpg",
+    "sha256": "4e9c3e446e479319692473b4cb4613ad93ed43311065d2a8501137675086e53c",
+    "source_sha256": "92d54ff7f6e39876a566cd087df6dbc53f534b5163cc70ba19702bac2d8d7451",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "6": {
+    "name": "阿呜_戴手表版",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A06_阿呜_戴手表版.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\人物\\阿呜_戴手表版.png",
+    "sha256": "3b755ec03d496d482570faf2cc39a5b781d8eeb4160488e3a54c6cdbbe1856fe",
+    "source_sha256": "b3b14b96d02f6f4e2da5074b6582481925cab04958879dda7390295275235587",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "9": {
+    "name": "学校足球场_无人机障碍赛场反打",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A09_学校足球场_无人机障碍赛场反打.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\场景\\学校足球场\\学校足球场_无人机障碍赛场反打.png",
+    "sha256": "22836907ee2c9d6dfcb619864d5703a583a348226f2bfce678cb667df52d5977",
+    "source_sha256": "da276178b46e010d9b7ed6ca11b18da4c9f4993cce839c7813a8648d29c6b33e",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "10": {
+    "name": "学校足球场_无人机障碍赛场正面",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A10_学校足球场_无人机障碍赛场正面.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\场景\\学校足球场\\学校足球场_无人机障碍赛场正面.png",
+    "sha256": "717776e339c08aca0141293c4df85762817badaa07d7d7fc597e0e8f06372dad",
+    "source_sha256": "47c1ba400707953c1556cb737bba29fea213e1df655f632d10528443436eccf6",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "11": {
+    "name": "无人机游隼四视图",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A11_无人机游隼四视图.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\道具\\无人机-游隼\\无人机游隼四视图.png",
+    "sha256": "a47f7799d11ace0d749852ea4010e346d638cbde145e4241d0649c71f889a7de",
+    "source_sha256": "e35cb7b5137a8f91bb2ac7dffca4dfe676adc9cffdcb1372c76800dd50489da8",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "12": {
+    "name": "无人机游隼手柄",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A12_无人机游隼手柄.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\道具\\无人机-游隼\\无人机游隼手柄.png",
+    "sha256": "fd564159fb946ec9d96e3b0c4c41db029a9b737024dd0914267d77796b2ebe69",
+    "source_sha256": "d8d6c6eef2eda8344d4332828abc708a7f48075f1c1c0ca4fbf5c1215584b6ba",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "13": {
+    "name": "无人机四视图",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A13_无人机四视图.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\道具\\无人机-火烈鸟\\无人机四视图.png",
+    "sha256": "09784308dff8d7572f86d5787acce31ed3b5a5c1d0b8bc977d956b3d1311e3f8",
+    "source_sha256": "ed086500c5985723d27b3ff4a2bfe51cebf90e8f8dd1acb1b0751d68cee97899",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "14": {
+    "name": "无人机火烈鸟手柄",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A14_无人机火烈鸟手柄.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\道具\\无人机-火烈鸟\\无人机火烈鸟手柄.png",
+    "sha256": "4feb67b4a59fe8549f6dd41797a358760a97ddf1597071eafa5b9b26bde5517a",
+    "source_sha256": "f20c73b0d458a9444dd06f631337ccb3613a5328f5f5d180063b5192fe5e6d67",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "15": {
+    "name": "无人机超级1号四视图",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A15_无人机超级1号四视图.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\道具\\无人机-超级1号\\无人机超级1号四视图.png",
+    "sha256": "d2b7845106c6d140bb6f8956006f52ac969954e9ac84263b727324802c8db0c0",
+    "source_sha256": "5735b78cc42fa86b4ee4641ac88f8e221636e7d562332282c7ce3b96be59dcfa",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "16": {
+    "name": "无人机超级1号手柄",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A16_无人机超级1号手柄.png",
+    "source_path": "K:\\KS4\\04_assets\\EP12\\道具\\无人机-超级1号\\无人机超级1号手柄.png",
+    "sha256": "5788dbb311187c06fc2c28bc6c955564fea18b0b85f29242d823de20aec9c99b",
+    "source_sha256": "3a3ab3ac7ac8aad07d8c45704644e7857507f9b1fc3d6a3ffbc27e453f70ba6e",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "EP12"
+  },
+  "18": {
+    "name": "科学教室",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A18_科学教室.png",
+    "source_path": "K:\\KS4\\03_desgin\\E12\\场景\\科学教室.jpg",
+    "sha256": "157620f2c9950942415c0425af2f82f4f9172638c6bc81cb02db583d712fa00a",
+    "source_sha256": "01f2c6bd11e3f67adf315a6057bc0eb3b0b5c40c1d8992a2eab68ba46687ab84",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "19": {
+    "name": "裂空迷你飞机",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A19_裂空迷你飞机.png",
+    "source_path": "K:\\KS4\\04_assets\\EP10\\人物\\迷你机器人\\裂空\\裂空飞机_迷你版.png",
+    "sha256": "23ffbb299d992e8e9edab6a64082788feb05967f24f102b9b539b15795c3b0e7",
+    "source_sha256": "cae4e5d7e2d52e0cd5f4b879c9ef42e6c3054aea30b29434737ce1e508b54d17",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "20": {
+    "name": "裂空迷你人形",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A20_裂空迷你人形.png",
+    "source_path": "K:\\KS4\\04_assets\\EP11\\人物\\裂空\\裂空_迷你.png",
+    "sha256": "2c43d73741aa44d5b6dfd1cfd7bc439e85a124322dbaabb6cf0641ca697c6446",
+    "source_sha256": "4d3550f2f5e92c612b13393bf4005c32fc01f4140e49ebd984079141360e36e5",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "21": {
+    "name": "裂空巨大飞机",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A21_裂空巨大飞机.png",
+    "source_path": "K:\\KS4\\04_assets\\EP11\\人物\\裂空\\裂空勇士_飞机形态.jpg",
+    "sha256": "50031cc17bc10a2f959ad8b54520023f7091752753ed9928fe545f588abe7c50",
+    "source_sha256": "0ae140634be06ea7be2b3c78a3c5448209bc81de99adc1bb98eb92ef16aeb74c",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "22": {
+    "name": "裂空持弓机甲",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A22_裂空持弓机甲.png",
+    "source_path": "K:\\KS4\\04_assets\\EP10\\人物\\迷你机器人\\裂空\\裂空大机甲版拿弓箭.png",
+    "sha256": "311d900bb8230f0bd34940c284ad0c92f57145b418fe0a8dabbb24ccb39dd0b3",
+    "source_sha256": "9f63c336f62d139223d3738f122f952d668f7f826132acaec0454137c06a4e78",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "23": {
+    "name": "裂空弓形武器",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A23_裂空弓形武器.png",
+    "source_path": "K:\\KS4\\04_assets\\EP11\\人物\\裂空\\裂空弓箭.png",
+    "sha256": "12e895b4290b9c6533d12574b026f3a70cb10cd4e500ff374a60ee4d9bbee235",
+    "source_sha256": "5e7ad66d891e2047240d8d2025dd1497d9f3dc115c63dd52d4924ade259934b5",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "24": {
+    "name": "翼刃机甲",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A24_翼刃机甲.png",
+    "source_path": "K:\\KS4\\04_assets\\EP11\\人物\\翼刃\\翼刃_机甲.jpg",
+    "sha256": "d47a1dd2b8e4add912506f9cff7415ba8625733bb5651d87b96321096b19e70a",
+    "source_sha256": "bd3d077d24b8a513146dec70e62d665177279ae7243863b65007812067e0bc24",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "25": {
+    "name": "人形驾驶室",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A25_人形驾驶室.png",
+    "source_path": "K:\\KS4\\04_assets\\EP11\\场景\\人形驾驶室.jpg",
+    "sha256": "500395066e62fe86fdc69bdb1267f95f0147c5c5a04c2eed89e68451fb1b3d11",
+    "source_sha256": "90492123f1bf96272c8253d46e8f8f4af89bb8d4a5036f93663bf606ba9fc0bf",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "26": {
+    "name": "佳欣",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A26_佳欣.png",
+    "source_path": "K:\\KS4\\04_assets\\EP08\\人物\\佳欣角色模卡.png",
+    "sha256": "5bafd4646a40e3a90616eb7f977aa378657515f5d0ccaa7c3285517abdb59be1",
+    "source_sha256": "56888356d0bdf16e95a27fc72a8b584c11c49aa710c6a8c257d01f7675ffb3f8",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "27": {
+    "name": "猎豹超人",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A27_猎豹超人.png",
+    "source_path": "K:\\KS4\\04_assets\\EP01\\人物\\主要人物\\猎豹超人.png",
+    "sha256": "df2416cfe884eaa452e07ebcbd653c4cd09e3dc59b76581d3e7fd95a6cb8cbdb",
+    "source_sha256": "07b57589caa23cafc5f23ad6007d1fe5f2679a813985370ab2c152141418a4eb",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "28": {
+    "name": "角犀超人",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A28_角犀超人.png",
+    "source_path": "K:\\KS4\\04_assets\\EP01\\人物\\主要人物\\角犀超人.png",
+    "sha256": "a63890e30c22c01b82d36cc9b0093d2408c5e0c8660348fad8e46de46dc9d89d",
+    "source_sha256": "e578d6c9017cfe3d80fb3611481d172b3c62870acd2dacbc91b2ff4a81737ebf",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "29": {
+    "name": "巨猩超人",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A29_巨猩超人.png",
+    "source_path": "K:\\KS4\\04_assets\\EP01\\人物\\主要人物\\巨猩超人.png",
+    "sha256": "c88e570917c0f89f722f85a08cb7285e74e4e6a74f9fdfdac4e1de0f4bbeae75",
+    "source_sha256": "295496593ff09ce53b3e3a763abcf09e33527862a101720093f15c6e16e6883e",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "30": {
+    "name": "灵狐超人",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A30_灵狐超人.png",
+    "source_path": "K:\\KS4\\04_assets\\EP01\\人物\\主要人物\\灵狐超人.png",
+    "sha256": "11e717e23a13dd3804495885bd04efa4367181d1e507aa512ace151d560cd8dd",
+    "source_sha256": "1dc9ae0800d81934eeee30a17a8e98b6f77a2df4358ca71dc30d69406644bae2",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "31": {
+    "name": "阿呜书包",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A31_阿呜书包.png",
+    "source_path": "K:\\KS4\\04_assets\\EP08\\道具\\啊呜书包.png",
+    "sha256": "937e79e16cf27c636f2df4a6858e9985e5342fb3e4257720a93994f0dc67aea5",
+    "source_sha256": "de760bcb6874c9fcb820bf409734d2d297cf7af46f1ca95ea7bf107b94acb1e7",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "32": {
+    "name": "净化晶石",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A32_净化晶石.png",
+    "source_path": "K:\\KS4\\04_assets\\EP08\\道具\\铠能晶石碎片_净化.png",
+    "sha256": "cf4ff8011bd4fd6bc54160186392e7cb371dd638462f3d4dfdbca65087ac360b",
+    "source_sha256": "7675b251a90960ee4ddfa630a1046dba33a6795c82e16ed79e3e19a161fff75a",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "33": {
+    "name": "变身手环",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A33_变身手环.png",
+    "source_path": "K:\\KS4\\04_assets\\EP04\\道具\\阿呜变身手环.png",
+    "sha256": "f8e823d3c94db003a2cf280f4b15b85ae87b154980dd591af14a006576fd9bb7",
+    "source_sha256": "97c9e4566dda6525872f8a85d1a4b6dcb6ac3bd0271dd0012e3aa3803a089e98",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "SHARED_CANDIDATE"
+  },
+  "34": {
+    "name": "科学老师",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A34_科学老师.png",
+    "source_path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\generated\\E12科学老师_生成v1.png",
+    "sha256": "0372f005be39306b638b0b9e0a7f0584783ddb2623a7bdf868a02b5a36b09ed5",
+    "source_sha256": "f203890dfd85e9a940b3a6ff8e4a2780fe8f621aa6064733be932d253c3403f4",
+    "operation": "等比缩小/必要时白色补边；未重绘源资产",
+    "origin": "GENERATED_EP12"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": "1.7",
+  "recorded_at": "2026-10-23T19:58:11.090851",
+  "scope": "凯兽项目新规划的导演模型指令与审核流程；不是模型权重训练；不改冻结EP13/已受理任务",
+  "files": [
+    {
+      "path": "mecha_tools/pipeline.py",
+      "before_sha256": "22a2bed136bbebe11e3a5efa9b6d94c5a2d70ddf00db746a87e2f1f86870b475",
+      "backup_path": "output\\decisions\\director_v1_7_20261023\\before\\mecha_tools\\pipeline.py",
+      "after_sha256": "20347d5bff247506bdb4163f44865cd511a61b1a9bffe4db7cf96719e3035389"
+    },
+    {
+      "path": "skill/SKILL.md",
+      "before_sha256": "e31b6f8bb3fb310edff435774065e154cc7f3d73a1db04b806ebd5136ade9cca",
+      "backup_path": "output\\decisions\\director_v1_7_20261023\\before\\skill\\SKILL.md",
+      "after_sha256": "d84931c2e86cd0a84fb3bd1426dddc92c114c130fd3c9376aff1883a03b585a9"
+    },
+    {
+      "path": "skill/SKILL_SUPPLEMENT.md",
+      "before_sha256": "197b3afd5ae4504f648e3e806b8d30c0f0f6fbd33d8cda6904d9ff86194c46b3",
+      "backup_path": "output\\decisions\\director_v1_7_20261023\\before\\skill\\SKILL_SUPPLEMENT.md",
+      "after_sha256": "641b1fb09ae5f8d92487e57dcc3f7f1e91f74a5fd9a98e06d4bf8e627df22ef5"
+    },
+    {
+      "path": "output/decisions/GEN_PROMPT_TEMPLATE.txt",
+      "before_sha256": "54786e2aeb20a54a8802e5c97bfb4d01a697feb4e69d81b5e9156dcff3ca7109",
+      "backup_path": "output\\decisions\\director_v1_7_20261023\\before\\output\\decisions\\GEN_PROMPT_TEMPLATE.txt",
+      "after_sha256": "b77fc5beb81ef567e7a1e69e37ec65248fb10c1384b430440c341e4e12d2a8ec"
+    },
+    {
+      "path": "output/decisions/QC_PROMPT_TEMPLATE.txt",
+      "before_sha256": "c5997b5abe42eeaaaee954c23368ca5141fa751e6086314be3ea6b584cf25636",
+      "backup_path": "output\\decisions\\director_v1_7_20261023\\before\\output\\decisions\\QC_PROMPT_TEMPLATE.txt",
+      "after_sha256": "379e9723adcbc29e32d785396a5492a19e15394608818f3a7d690164bd71aeb1"
+    },
+    {
+      "path": "output/decisions/PROVISIONAL_DECISIONS.md",
+      "before_sha256": "27ae79ce491b90be35ffb1de60fcc897194daf79411c2e68a8695f1a8a314de0",
+      "backup_path": "output\\decisions\\director_v1_7_20261023\\before\\output\\decisions\\PROVISIONAL_DECISIONS.md",
+      "after_sha256": "706533589b59b3b2e00772d083bfa98c5b44f0863782964e575702b4ca4447fe"
+    },
+    {
+      "path": "docs/EPISODE_WORKFLOW.md",
+      "before_sha256": "dca0a320ba8db916c8997d67b533df1ee7bf1e1ce0642c3bc53ff44d2d7e5c0d",
+      "backup_path": "output\\decisions\\director_v1_7_20261023\\before\\docs\\EPISODE_WORKFLOW.md",
+      "after_sha256": "8a7c9bca85e6f8a449a76dc7180ba49eba6460ee7377673e5f9b993dde10a505"
+    },
+    {
+      "path": ".dao/evolution/ledger.json",
+      "before_sha256": "e5407af9a4dd4b11bf46d7324ce2e16b190a29374518f62b3f05b75a7760047d",
+      "backup_path": "output\\decisions\\director_v1_7_20261023\\before\\.dao\\evolution\\ledger.json",
+      "after_sha256": "c74025bd8ff54d8a84d6907f711f04f2b20d5beace98ad2f142cc0249aa04b66"
+    },
+    {
+      "path": "tests/test_run_pipeline.py",
+      "before_sha256": "465229ea7a1bea149fa70af7a3da1b9a0d9ed55c87b4d5aba5f04949f2752ea4",
+      "backup_path": "output\\decisions\\director_v1_7_20261023\\before\\tests\\test_run_pipeline.py.snapshot",
+      "after_sha256": "b1cc68dd8247abea16ba54d8e08628a1d4310f553923f59d2882af0d63954f14"
+    },
+    {
+      "path": "tests/test_spatial_v14.py",
+      "before_sha256": "da56ffc700150167258ce08cf9f72a79d83f75d785dc2aad68fb99b6602c3a80",
+      "backup_path": "output\\decisions\\director_v1_7_20261023\\before\\tests\\test_spatial_v14.py.snapshot",
+      "after_sha256": "61c1b4cdf1f98c0080774e507a0ef0b8ee49893c4e13e9455f9bcced6e42abbb"
+    },
+    {
+      "path": "output\\WORKER_GUIDE.md",
+      "before_sha256": "1b95085c021e66ea1525fea7a3d5fd1cab93b6e46cc3f245074c6c6b19fbc41c",
+      "backup_path": "output\\decisions\\director_v1_7_20261023\\before\\output\\WORKER_GUIDE.md",
+      "after_sha256": "02af5dded812fbdd81174ab419dcdf2b59ca1e067382f564ff88ac8edf5e7dbd"
+    }
+  ],
+  "new_files": [
+    {
+      "path": "config/director_v1_7.json",
+      "sha256": "75cdc5b6ac649c08d11f0a745e6f6dcec4e670ea2355281c207054a6e98262b2"
+    },
+    {
+      "path": "mecha_tools/director_policy.py",
+      "sha256": "a14567d908e82c7b6e4e25fd601c737489e637a79d78261377f28004361e06d6"
+    },
+    {
+      "path": "skill/references/DIRECTOR_V1_7.md",
+      "sha256": "7d1640c0eea9be6db22fdaec20da45f2e36593c5b3f9bd2f389681b7a1b5ba21"
+    },
+    {
+      "path": "tests/test_director_policy.py",
+      "sha256": "cc04287a6af44de85e22125c424c984e32734a74d7d65aa880ca36345212c677"
+    }
+  ],
+  "paid_jobs": 0,
+  "status": "LOCAL_VALIDATION_PASS_ARTISTIC_BENEFIT_PROVISIONAL",
+  "completed_at": "2026-10-23T20:14:43.032788",
+  "validation": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\decisions\\director_v1_7_20261023\\VALIDATION.json"
+}

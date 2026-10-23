@@ -1,0 +1,1007 @@
+[
+  {
+    "asset_id": "A001",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\03_狮牙超人三视图.png",
+    "sha256": "799573e2cd953ccd03d6e824f78d21fa0727d41d71c9bc1171636bb9cb13ec70",
+    "size": [
+      5200,
+      3003
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A002",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\大彪角色模卡.png",
+    "sha256": "bed498aaaf347bf5491e7dd219a9cfcc8ec6c8a0e5de2dd2c7df9e4825265f09",
+    "size": [
+      2752,
+      1536
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A003",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\小智角色模卡.png",
+    "sha256": "7111fd2326460358fa85c83abc8b95710017dee192908c5ea55d7fbdfdc705e1",
+    "size": [
+      2752,
+      1536
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A004",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\阿呜_戴手表版.png",
+    "sha256": "b3b14b96d02f6f4e2da5074b6582481925cab04958879dda7390295275235587",
+    "size": [
+      5563,
+      3410
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A005",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\阿呜_无手表版.png",
+    "sha256": "3f5de6b3785a0dbc564f9255d5616c2ef50caf412fdce1b9f520eebf37dc7638",
+    "size": [
+      5563,
+      3410
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A006",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\阿呜妈妈.png",
+    "sha256": "9c2e3baba88e8d843b5702597bd890a9bcd4e621017d0f8daf31f224ef0492cb",
+    "size": [
+      3840,
+      2160
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "身份可用；原卡没有帽和墨镜，度假镜头采用衍生版本。"
+    }
+  },
+  {
+    "asset_id": "A007",
+    "path": "K:\\KS4\\04_assets\\EP13\\道具\\秒表.png",
+    "sha256": "037c6f895dd076340d7e97a664690046046079a0252ab64155214ef822897094",
+    "size": [
+      2752,
+      1536
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A008",
+    "path": "K:\\KS4\\04_assets\\EP13\\场景\\海滩场景\\停车场入口.jpg",
+    "sha256": "e612f96b78930d28b5b584579ec58191de8f3c300c155c496499f0673c22b1d3",
+    "size": [
+      5504,
+      3072
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A009",
+    "path": "K:\\KS4\\04_assets\\EP13\\场景\\海滩场景\\垃圾晶兽诞生区.jpg",
+    "sha256": "c53f3441137968c28ec9bff840a518d424db6a6596ec3513a9ea9f099f820b05",
+    "size": [
+      5504,
+      3072
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A010",
+    "path": "K:\\KS4\\04_assets\\EP13\\场景\\海滩场景\\日常活动区.jpg",
+    "sha256": "a009162a1856b24379505f6d691fa1e50bc2e0cee7cb2ce262d996fa85c0bc7b",
+    "size": [
+      5504,
+      3072
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A011",
+    "path": "K:\\KS4\\04_assets\\EP13\\场景\\海滩场景\\海崖观察点.jpg",
+    "sha256": "66224ea52c49f5c8a12d011882eb3acd5867e02e1b58b7374bd17cb482006f25",
+    "size": [
+      5504,
+      3072
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A012",
+    "path": "K:\\KS4\\04_assets\\EP13\\场景\\海滩场景\\海滩全景图.png",
+    "sha256": "9a45a32a83e15d65e6b770e7d52904cf71af365d5ff7e4002d198ad7a3e14e7b",
+    "size": [
+      6336,
+      2688
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A013",
+    "path": "K:\\KS4\\04_assets\\EP13\\场景\\海滩场景\\礁石滩战斗区1.jpg",
+    "sha256": "a5a00d9b6c9115ed24a14a68faacc14a8fd36230d19c19d484808b9a5595d713",
+    "size": [
+      5504,
+      3072
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "有预先绑好的网，不能用于陷阱建立前；网的竖向尺度仍需按20米晶兽复核。"
+    }
+  },
+  {
+    "asset_id": "A014",
+    "path": "K:\\KS4\\04_assets\\EP13\\场景\\海滩场景\\礁石滩战斗区2.jpg",
+    "sha256": "ff48b3be47588d029eeb89cd8f46160e055b1f187cbafb18c4e00030ebe6a2c8",
+    "size": [
+      5504,
+      3072
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A015",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\通用路人\\一堆通用路人.jpg",
+    "sha256": "92d54ff7f6e39876a566cd087df6dbc53f534b5163cc70ba19702bac2d8d7451",
+    "size": [
+      5999,
+      3582
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A016",
+    "path": "K:\\KS4\\03_desgin\\E13\\角色\\E13垃圾晶怪.jpg",
+    "sha256": "9f5fc6da150294746af130e70eca2d9c3d1b37059f180f5130a9b916babec5f6",
+    "size": [
+      7652,
+      2147
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "核心原图已外露；A016混有炎狮。只作身份源，战斗前期需核心遮蔽版。"
+    }
+  },
+  {
+    "asset_id": "A017",
+    "path": "K:\\KS4\\03_desgin\\E13\\场景\\海滩.jpg",
+    "sha256": "f89b7653f6749a169efd92c404c56e61964c0729d0ddbe62339deddd7f468dd2",
+    "size": [
+      8086,
+      3514
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A018",
+    "path": "K:\\KS4\\04_assets\\EP01\\人物\\主要人物\\阿呜爸爸.png",
+    "sha256": "ba81dccf0ce3f48cd393e71a78c106efc060546db95855868680a57ef8bbcd86",
+    "size": [
+      5504,
+      3072
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A019",
+    "path": "K:\\KS4\\04_assets\\EP01\\人物\\其他人物\\小女孩.png",
+    "sha256": "74a24c3d5b8379af57b93fe8aacf617e91e137443d2ca6fe84eba11bfafda304",
+    "size": [
+      2752,
+      1536
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A020",
+    "path": "K:\\KS4\\04_assets\\EP11\\人物\\炎狮\\炎狮_迷你人形态.png",
+    "sha256": "412e8f4770beffd9e1561793a354f32670443fa53d8b135e08460ec436164176",
+    "size": [
+      5333,
+      4266
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A021",
+    "path": "K:\\KS4\\04_assets\\EP11\\人物\\金刚\\金刚_人迷你.jpg",
+    "sha256": "a73e8c53af282322c15485c5db7ec54287ecb338254d83e1317aafc757bb4870",
+    "size": [
+      11337,
+      4316
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A022",
+    "path": "K:\\KS4\\04_assets\\EP11\\人物\\金刚\\金刚_人形机甲三视图（带武器）.png",
+    "sha256": "7b998183524b674d674cb17ef34c309e409cd149edb891f1e22793d2af7491b8",
+    "size": [
+      5000,
+      1902
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A023",
+    "path": "K:\\KS4\\04_assets\\EP11\\人物\\金刚\\金刚_人形机甲武器.png",
+    "sha256": "30f72810e79a5a8f5bdae47f6ca7194eb05ee0a435fede59368914b037e20f8f",
+    "size": [
+      5981,
+      4316
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A024",
+    "path": "K:\\KS4\\04_assets\\EP11\\人物\\金刚\\金刚_兽形机甲四视图.png",
+    "sha256": "09eb61901b07d56e439b4a6889442309fb9387d0bb64b6963152682f06bc6a22",
+    "size": [
+      5000,
+      4907
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A025",
+    "path": "K:\\KS4\\04_assets\\EP11\\人物\\狼影\\狼影_兽形机甲.png",
+    "sha256": "eecc4b89be161f671ab7460e6b774dbd78955aa2ea087827ee5a179ff0da315d",
+    "size": [
+      5263,
+      2377
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A026",
+    "path": "K:\\KS4\\04_assets\\EP11\\人物\\雷犀\\雷犀戴武器版模卡.png",
+    "sha256": "917c009340ab2e5638d7855b840cc195644b4682a937245891e6533d7ac04953",
+    "size": [
+      5000,
+      2500
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A027",
+    "path": "K:\\KS4\\04_assets\\EP11\\人物\\翼刃\\翼刃_机甲.jpg",
+    "sha256": "bd3d077d24b8a513146dec70e62d665177279ae7243863b65007812067e0bc24",
+    "size": [
+      5720,
+      2841
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A028",
+    "path": "K:\\KS4\\04_assets\\EP05\\场景\\金刚驾驶舱.png",
+    "sha256": "59cacdcb3c9e80471a61236d84634fa5586493e5627fc3c6de8c555eb93f6d15",
+    "size": [
+      6611,
+      1853
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A029",
+    "path": "K:\\KS4\\04_assets\\EP02\\道具\\阿呜变身手环.png",
+    "sha256": "97c9e4566dda6525872f8a85d1a4b6dcb6ac3bd0271dd0012e3aa3803a089e98",
+    "size": [
+      6336,
+      2688
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A030",
+    "path": "K:\\KS4\\04_assets\\EP02\\道具\\铠能晶石碎片_黑化.jpg",
+    "sha256": "61e5da018fb84709c3e35e1cd3cee56b3846451664d6eb02d174de8f963404ba",
+    "size": [
+      2752,
+      1536
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A031",
+    "path": "K:\\KS4\\04_assets\\EP02\\道具\\铠能晶石碎片_净化.png",
+    "sha256": "7675b251a90960ee4ddfa630a1046dba33a6795c82e16ed79e3e19a161fff75a",
+    "size": [
+      2752,
+      1536
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A032",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A19_裂空迷你飞机.png",
+    "sha256": "23ffbb299d992e8e9edab6a64082788feb05967f24f102b9b539b15795c3b0e7",
+    "size": [
+      4096,
+      3058
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A033",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A20_裂空迷你人形.png",
+    "sha256": "2c43d73741aa44d5b6dfd1cfd7bc439e85a124322dbaabb6cf0641ca697c6446",
+    "size": [
+      4096,
+      2731
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A034",
+    "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP12\\assets\\input_ready\\A31_阿呜书包.png",
+    "sha256": "937e79e16cf27c636f2df4a6858e9985e5342fb3e4257720a93994f0dc67aea5",
+    "size": [
+      4096,
+      2298
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A035",
+    "path": "\\\\172.18.3.9\\Project_KS\\KS4\\04_assets\\EP04\\更新模卡\\路人学生.png",
+    "sha256": "b57fad296f63d9ea7fee89f9e9c81bea48d6afcf024d979cfd1690bbbebbdcfd",
+    "size": [
+      3168,
+      1344
+    ],
+    "review": "pending",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A036",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\E13垃圾晶怪模卡.png",
+    "sha256": "ffd2307bf9a1f8afef7b62795514a5e7999874d89d187b8be8f5150e0afda1ae",
+    "size": [
+      5000,
+      4000
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "核心原图已外露；A016混有炎狮。只作身份源，战斗前期需核心遮蔽版。"
+    }
+  },
+  {
+    "asset_id": "A037",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\妈妈.png",
+    "sha256": "393b64e36c37afc1b175fc27a0ea5fb4ad1c49345b4f15d6e546710ba3c873d7",
+    "size": [
+      2752,
+      1536
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A038",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\小女孩.png",
+    "sha256": "74a24c3d5b8379af57b93fe8aacf617e91e137443d2ca6fe84eba11bfafda304",
+    "size": [
+      2752,
+      1536
+    ],
+    "review": "same_hash_as_reviewed",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A039",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\男学生.png",
+    "sha256": "91f01822e136c0fff80eb4353c0a954b123f26ae062889999b44cb17b949dd12",
+    "size": [
+      5120,
+      2880
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A040",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\阿呜爸爸.png",
+    "sha256": "ba81dccf0ce3f48cd393e71a78c106efc060546db95855868680a57ef8bbcd86",
+    "size": [
+      5504,
+      3072
+    ],
+    "review": "same_hash_as_reviewed",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A041",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\炎狮\\炎狮_机甲拿武器.png",
+    "sha256": "e3eb648af4c6b8ee43e38ff6bb158aad843161f93510b77602409cb097ecf741",
+    "size": [
+      5000,
+      1667
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A042",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\炎狮\\炎狮_迷你人形态.png",
+    "sha256": "412e8f4770beffd9e1561793a354f32670443fa53d8b135e08460ec436164176",
+    "size": [
+      5333,
+      4266
+    ],
+    "review": "same_hash_as_reviewed",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A043",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\炎狮\\炎狮兽.png",
+    "sha256": "cd991e2c2a9418a1aafa65ef4a12bc7688d7083d54a16fcbb4f973f7abef6de0",
+    "size": [
+      5333,
+      4267
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A044",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\狼影\\狼影_人形机甲三视图.png",
+    "sha256": "0de9debb23113e598ed06f81a560164d67efeadf0d2ca53210f2bf9f4f2a552a",
+    "size": [
+      5000,
+      2352
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A045",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\狼影\\狼影_人形机甲手部.png",
+    "sha256": "2828082a7c077d40aa69d60ab56d9476801a6dea88dd824d934e88c575c7db39",
+    "size": [
+      4096,
+      4096
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A046",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\狼影\\狼影_人形机甲武器.png",
+    "sha256": "a3c409f02c30b52008216fe6c7f77c2f3335b8583cd92022a847bef53dc7c282",
+    "size": [
+      3612,
+      5208
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A047",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\狼影\\狼影_兽形机甲.png",
+    "sha256": "eecc4b89be161f671ab7460e6b774dbd78955aa2ea087827ee5a179ff0da315d",
+    "size": [
+      5263,
+      2377
+    ],
+    "review": "same_hash_as_reviewed",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A048",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\狼影\\狼影_机甲拿刀.png",
+    "sha256": "ba4835b8ec0e2dae3dd5ed35f3c97eb464de4281c48c8e3f7309403f17a00041",
+    "size": [
+      5046,
+      2418
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A049",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\翼刃\\翼刃_兽形态.jpg",
+    "sha256": "e47642ea7e366faf3c31a067806766ff0747eafcdd14e98487392ca0a557d85a",
+    "size": [
+      9843,
+      3543
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A050",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\翼刃\\翼刃_机甲.jpg",
+    "sha256": "bd3d077d24b8a513146dec70e62d665177279ae7243863b65007812067e0bc24",
+    "size": [
+      5720,
+      2841
+    ],
+    "review": "same_hash_as_reviewed",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A051",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\裂空\\裂空_迷你.png",
+    "sha256": "4d3550f2f5e92c612b13393bf4005c32fc01f4140e49ebd984079141360e36e5",
+    "size": [
+      5500,
+      3667
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A052",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\裂空\\裂空勇士_飞机形态.jpg",
+    "sha256": "0ae140634be06ea7be2b3c78a3c5448209bc81de99adc1bb98eb92ef16aeb74c",
+    "size": [
+      5500,
+      3765
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A053",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\裂空\\裂空弓箭.png",
+    "sha256": "5e7ad66d891e2047240d8d2025dd1497d9f3dc115c63dd52d4924ade259934b5",
+    "size": [
+      5504,
+      3072
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A054",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\金刚\\金刚_人形机甲三视图（带武器）.png",
+    "sha256": "7b998183524b674d674cb17ef34c309e409cd149edb891f1e22793d2af7491b8",
+    "size": [
+      5000,
+      1902
+    ],
+    "review": "same_hash_as_reviewed",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A055",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\金刚\\金刚_人形机甲手部.png",
+    "sha256": "e284b742fb81d395761d6c82768830c7a7a067a7e6aedd179d8780d0af92e1b7",
+    "size": [
+      4096,
+      4096
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A056",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\金刚\\金刚_人形机甲武器.png",
+    "sha256": "30f72810e79a5a8f5bdae47f6ca7194eb05ee0a435fede59368914b037e20f8f",
+    "size": [
+      5981,
+      4316
+    ],
+    "review": "same_hash_as_reviewed",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A057",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\金刚\\金刚_人迷你.jpg",
+    "sha256": "a73e8c53af282322c15485c5db7ec54287ecb338254d83e1317aafc757bb4870",
+    "size": [
+      11337,
+      4316
+    ],
+    "review": "same_hash_as_reviewed",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A058",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\金刚\\金刚_兽形机甲四视图.png",
+    "sha256": "09eb61901b07d56e439b4a6889442309fb9387d0bb64b6963152682f06bc6a22",
+    "size": [
+      5000,
+      4907
+    ],
+    "review": "same_hash_as_reviewed",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A059",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\雷犀\\雷犀_大机甲版.png",
+    "sha256": "91860973f9a64c5414ac884472e79f232d8d2cb3625f58e872b0bd5e98981101",
+    "size": [
+      4828,
+      2410
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A060",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\雷犀\\雷犀_大车形态.jpg",
+    "sha256": "c5cb21c211d63f8bad65abe73da8819fa992ccda8d5fc15ea8cbef0ce138c88e",
+    "size": [
+      4500,
+      2512
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A061",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\雷犀\\雷犀_迷你车.jpg",
+    "sha256": "c5cb21c211d63f8bad65abe73da8819fa992ccda8d5fc15ea8cbef0ce138c88e",
+    "size": [
+      4500,
+      2512
+    ],
+    "review": "same_hash_as_reviewed",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A062",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\雷犀\\雷犀戴武器版模卡.png",
+    "sha256": "917c009340ab2e5638d7855b840cc195644b4682a937245891e6533d7ac04953",
+    "size": [
+      5000,
+      2500
+    ],
+    "review": "same_hash_as_reviewed",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "reviewed_candidate",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A063",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\雷犀\\雷犀的小炮.png",
+    "sha256": "de456c798908408fb8925f5c9ad3b8704861568281926feeb24deedb0538a6c6",
+    "size": [
+      3312,
+      2480
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A064",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\雷犀\\雷犀的盾.png",
+    "sha256": "ad392db959df1824fe12f95a2f34ec17e48bafd300198883242f637f2304369c",
+    "size": [
+      3312,
+      2480
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  },
+  {
+    "asset_id": "A065",
+    "path": "K:\\KS4\\04_assets\\EP13\\人物\\雷犀\\雷犀铁骑盾炮攻击方式.jpg",
+    "sha256": "d51c807fb18c473d9c3638964a3e3f90bed728f157d2c9185b2c95491d1c4259",
+    "size": [
+      2752,
+      1536
+    ],
+    "review": "pending",
+    "source": "user_supplied_during_preparation",
+    "visual_review": {
+      "method": "view_image 原图/编号联系表实际查看；相同SHA256沿用同文件视觉检查",
+      "status": "not_used_this_episode",
+      "note": "仅外观和用途复核，不代表最终镜头/视频通过"
+    }
+  }
+]

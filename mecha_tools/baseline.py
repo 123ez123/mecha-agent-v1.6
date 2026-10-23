@@ -103,7 +103,8 @@ EVENTS = [
 ]
 
 
-def build(script: Path | None = None, manual: dict | None = None, extra_speakers: set[str] | None = None) -> dict:
+def build(script: Path | None = None, manual: dict | None = None, extra_speakers: set[str] | None = None,
+          legacy_names: bool = True) -> dict:
     """script/manual 省略时为 EP02（人工层用本文件常量）。"""
     if script is None:
         script = SCRIPT
@@ -111,7 +112,7 @@ def build(script: Path | None = None, manual: dict | None = None, extra_speakers
                   'events': [dict(scene=sc, type=ty, line_nos=ln, summary=su, anchor_term=an) for sc, ty, ln, su, an in EVENTS]}
     manual = manual or {}
     md = {int(k): v for k, v in (manual.get('dialogue_overrides') or {}).items()}
-    parsed = parse_script(script, extra_speakers)
+    parsed = parse_script(script, extra_speakers, legacy_names=legacy_names)
     raw = script.read_bytes()
     line_scene = {l['line_no']: l['scene'] for l in parsed['lines']}
     dialogue = []
@@ -255,25 +256,28 @@ def report_md(episode: str, b: dict, manual: dict, S: dict | None) -> str:
     return '\n'.join(L) + '\n'
 
 
-def build_episode(episode: str, script: Path, manual_path: Path | None = None, states_from: Path | None = None, out: Path | None = None) -> dict:
+def build_episode(episode: str, script: Path, manual_path: Path | None = None, states_from: Path | None = None,
+                  out: Path | None = None, project_id: str | None = None) -> dict:
     if not re.fullmatch(r'[A-Za-z0-9_\-]+', episode):
         raise ValueError('episode 只能含字母数字下划线横线')
     script = Path(script)
     if not script.exists():
         raise FileNotFoundError(f'剧本不存在：{script}')
-    if episode == 'EP02' and script.resolve() == SCRIPT.resolve() and manual_path is None:
+    if project_id is None and episode == 'EP02' and script.resolve() == SCRIPT.resolve() and manual_path is None:
         if out is not None and Path(out).resolve() != OUT.resolve():
             raise ValueError('EP02 基准固定输出到 output/baseline/')
         b = build(); write_baseline(b, OUT)
         return {'episode': episode, 'out': str(OUT), 'counts': b['counts']}
-    if manual_path is None:
+    if manual_path is None and project_id is None:
         cand = ROOT / 'episodes' / episode / 'config' / 'baseline_manual.json'
         manual_path = cand if cand.exists() else None
     manual = json.loads(Path(manual_path).read_text(encoding='utf-8')) if manual_path else {}
     states_from = Path(states_from) if states_from else OUT / 'CHARACTER_STATES.json'
     S = build_states(episode, manual, states_from)
     extra = {st['character'] for st in S['states'].values()} | {a for st in S['states'].values() for a in st.get('aliases', []) if '(' not in a}
-    b = build(script, manual, extra)
+    b = build(script, manual, extra, legacy_names=project_id is None)
+    if project_id is not None:
+        b['project_id'] = project_id
     b['manual_file'] = _rel(manual_path) if manual_path else None
     b['states_inherited_from'] = S['_meta']['inherited_from']
     out = Path(out) if out is not None else out_dir(episode)

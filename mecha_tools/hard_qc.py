@@ -217,7 +217,7 @@ def check_no_fly(blocks: dict, states: dict, chars) -> list[str]:
     return list(dict.fromkeys(errs))
 
 
-def check_size_registry(text: str, blocks: dict, states: dict, chars) -> list[str]:
+def check_size_registry(text: str, blocks: dict, states: dict, chars, legacy_world: bool = True) -> list[str]:
     """§M2/§M4：提示词里写出的巨物身高必须与状态库一致；夹娃娃机怪兽变身后固定 20m。"""
     errs = []
     body = _strip_quotes(text)
@@ -228,7 +228,7 @@ def check_size_registry(text: str, blocks: dict, states: dict, chars) -> list[st
         if hv is None:
             continue
         names = [n for n in [st.get('character', '')] + [a for a in st.get('aliases', []) if '(' not in a and '（' not in a] if len(n) >= 2]
-        if any('娃娃' in n for n in names) and float(hv) != RULE_M2_CLAW_MONSTER_HEIGHT_M:
+        if legacy_world and any('娃娃' in n for n in names) and float(hv) != RULE_M2_CLAW_MONSTER_HEIGHT_M:
             errs.append(f'{sid} 状态库身高 {hv}m 违反用户裁决 §M2（夹娃娃机怪兽变身后固定 {RULE_M2_CLAW_MONSTER_HEIGHT_M}m）')
         alt = '|'.join(re.escape(n) for n in sorted(names, key=len, reverse=True))
         pats = [rf'(?<![距离到与和向至])(?:{alt})(?:（[^）\n]{{0,12}}）)?(?:站高|身高|高)?约?(\d+(?:\.\d+)?)\s*(?:m|米)(?=高|[、，,；;。]|在|站)',
@@ -297,11 +297,12 @@ def _label_before(sound: str, qpos: int, names: list[str]) -> str | None:
     return None
 
 
-def _slow_context(blocks: dict, window, speaker: str | None, names: list[str]) -> str | None:
+def _slow_context(blocks: dict, window, speaker: str | None, names: list[str], aliases: dict | None = None) -> str | None:
     """动作区块时间条目 / 表演区块中针对该说话人的慢速、低声提示（v1.3：不只看台词前的括注）。"""
     if not speaker:
         return None
-    al = {speaker} | {k for k, v in SPEAKER_ALIAS.items() if v == SPEAKER_ALIAS.get(speaker, speaker)} | {SPEAKER_ALIAS.get(speaker, speaker)}
+    aliases = SPEAKER_ALIAS if aliases is None else aliases
+    al = {speaker} | {k for k, v in aliases.items() if v == aliases.get(speaker, speaker)} | {aliases.get(speaker, speaker)}
     act = blocks.get('动作', '')
     if window:
         a, b = window
@@ -332,6 +333,9 @@ def _time_before(sound: str, qpos: int) -> tuple[float, float] | None:
 
 def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
     ctx = ctx or {}
+    legacy_world = ctx.get('legacy_world', True)
+    speaker_alias = SPEAKER_ALIAS if legacy_world else {}
+    speaker_spelling = SPEAKER_SPELLING if legacy_world else {}
     spec = block_spec()
     E: list[str] = []; W: list[str] = []; checks: dict[str, str] = {}
 
@@ -522,8 +526,8 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
             fail(cat, f'台词须用「」并带时间与说话者，发现用其他引号书写的台词：{bm.group(1)[:12]}…（无法核对，视为不合格）')
         else:
             W.append(f'[对白时长] 声音区块中“{bm.group(1)[:10]}”按拟声/音效处理（非台词）；若是台词请改用「」')
-    names = sorted({*SPEAKER_ALIAS.keys(), *[s.get('character', '') for s in (ctx.get('states') or {}).get('states', {}).values()],
-                    '阿呜', '炎狮', '妈妈', '大彪', '小智', '洒水怪', '翼刃', '狮牙超人', '炎狮神将'} - {''}, key=len, reverse=True)
+    names = sorted({*speaker_alias.keys(), *[s.get('character', '') for s in (ctx.get('states') or {}).get('states', {}).values()],
+                    *(('阿呜', '炎狮', '妈妈', '大彪', '小智', '洒水怪', '翼刃', '狮牙超人', '炎狮神将') if legacy_world else ())} - {''}, key=len, reverse=True)
     for qm in QUOTE_RE.finditer(sound):
         tw = _time_before(sound, qm.start())
         spk = _speaker_before(sound, qm.start(), names)
@@ -550,8 +554,8 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
         mn = q['chars'] / 4.0
         if L + 1e-6 < mn:
             fail(cat, f'台词「{q["text"][:12]}」{q["chars"]}字 需≥{mn:.1f}s（4字/秒上限），只给 {L:g}s —— 对白过密')
-        elif L < q['chars'] / 3.0 and (_slow_hit(q.get('delivery')) or _slow_context(blocks, q['window'], q.get('label'), names)):
-            src = ('语气括注（' + _slow_hit(q['delivery']) + '）') if _slow_hit(q.get('delivery')) else _slow_context(blocks, q['window'], q.get('label'), names)
+        elif L < q['chars'] / 3.0 and (_slow_hit(q.get('delivery')) or _slow_context(blocks, q['window'], q.get('label'), names, speaker_alias)):
+            src = ('语气括注（' + _slow_hit(q['delivery']) + '）') if _slow_hit(q.get('delivery')) else _slow_context(blocks, q['window'], q.get('label'), names, speaker_alias)
             fail(cat, f'台词「{q["text"][:12]}」被要求慢速/低声/拖长（{src}），却以 {q["chars"]/L:.1f} 字/秒说完（>3字/秒上限），表演与时长矛盾')
         elif L < q['chars'] / 3.0:
             fast_lines.append(f'「{q["text"][:8]}」{q["chars"]}字/{L:g}s')   # v1.5 §L10：3–4 字/秒合规，只汇总成一条提醒
@@ -590,12 +594,12 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
             if best >= 0.999:
                 coverage[did] = 'exact'; matched_q.add(bi)
                 exp_raw = [x.strip() for x in re.split(r'[+/、]', re.sub(r'（[^）]*）|\([^)]*\)', '', d['speaker'])) if x.strip()]
-                exp_spk = {SPEAKER_SPELLING.get(x, x) for x in exp_raw}
+                exp_spk = {speaker_spelling.get(x, x) for x in exp_raw}
                 got = quotes[bi].get('label') or quotes[bi]['speaker']
                 if got is None:
                     fail(cat, f'{did}「{d["spoken"][:10]}」未标明说话者')
-                elif SPEAKER_SPELLING.get(got, got) not in exp_spk:
-                    same_person = SPEAKER_ALIAS.get(got, got) in {SPEAKER_ALIAS.get(x, x) for x in exp_raw}
+                elif speaker_spelling.get(got, got) not in exp_spk:
+                    same_person = speaker_alias.get(got, got) in {speaker_alias.get(x, x) for x in exp_raw}
                     fail(cat, f'{did}「{d["spoken"][:10]}」说话者应为 {d["speaker"]}（剧本原文），提示词标成 {got}'
                               + ('（同一角色的另一形态/称呼也不行：变身后剧本写谁就标谁，否则配音与口型会用错形态）' if same_person else ''))
             elif best >= 0.6:
@@ -680,9 +684,9 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
         fail(cat, '未写明本段最后一帧的稳定状态（正向锁定/动作）')
     if BRANDS.search(text):
         fail(cat, f'出现导演姓名/摄影机品牌/镜头型号：{BRANDS.search(text).group(0)}（Skill 最终规则禁止）')
-    if '阿鸣' in _strip_quotes(text) or '啊呜' in _strip_quotes(text):
+    if legacy_world and ('阿鸣' in _strip_quotes(text) or '啊呜' in _strip_quotes(text)):
         W.append('[Skill其他硬规则] 出现“阿鸣/啊呜”，与主角名“阿呜”不一致（剧本原文疑似笔误，待确认）')
-    if not re.search(r'高端\s*3D|3D', blocks.get('风格', '')):
+    if legacy_world and not re.search(r'高端\s*3D|3D', blocks.get('风格', '')):
         W.append('[Skill其他硬规则] 风格区块未写高端3D机甲动画电影基线')
     ok(cat)
 
@@ -703,7 +707,7 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
     cat = '用户裁决'
     if chars is not None and states is not None:
         for e in check_no_fly(blocks, states, chars): fail(cat, e)
-        for e in check_size_registry(text, blocks, states, chars): fail(cat, e)
+        for e in check_size_registry(text, blocks, states, chars, legacy_world): fail(cat, e)
     ok(cat)
 
     # 9 上下文依赖词

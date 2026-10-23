@@ -1,0 +1,1125 @@
+{
+  "_meta": {
+    "episode": "EP13",
+    "scale_root": "阿呜::普通儿童形态",
+    "source": "EP13剧本、同项目资产实际看图、用户本轮裁决；其余拟定项保留临时"
+  },
+  "states": {
+    "阿呜::普通儿童形态": {
+      "character": "阿呜",
+      "form": "普通儿童形态",
+      "aliases": [
+        "阿呜",
+        "普通儿童阿呜"
+      ],
+      "identity": {
+        "value": "棕色刺状短发，白色无袖连帽衫罩蓝色上衣，蓝色短裤，红白运动鞋，左腕红金变身手环",
+        "source": "同项目身份卡复用；本集实际选图见reference_image，不含EP12老师设计来源"
+      },
+      "colors": {
+        "value": "棕色刺状短发，白色无袖连帽衫罩蓝色上衣，蓝色短裤，红白运动鞋，左腕红金变身手环",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "棕色刺状短发，白色无袖连帽衫罩蓝色上衣，蓝色短裤，红白运动鞋，左腕红金变身手环",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A004_阿呜_戴手表版.png",
+        "sha256": "b3b14b96d02f6f4e2da5074b6582481925cab04958879dda7390295275235587",
+        "asset_id": "A004",
+        "source": "user_supplied",
+        "review": "visual_asset_reviewed; per-CUT binding pending"
+      },
+      "provisional_size": {
+        "height_m": 1.4,
+        "provisional": false,
+        "approved": true,
+        "source": "往集已确认值；本轮用户授权同项目复用，不是本轮新测量"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.0
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "仅按EP13逐镜损伤，不继承往集"
+      },
+      "transform_lineage": {
+        "value": "只按EP13 L49/L138/L163-188/L225-226显式形态切换"
+      },
+      "required_tokens": [
+        "阿呜",
+        "棕色",
+        "白色",
+        "手环"
+      ]
+    },
+    "阿呜::狮牙超人形态": {
+      "character": "阿呜",
+      "form": "狮牙超人形态",
+      "aliases": [
+        "狮牙超人"
+      ],
+      "identity": {
+        "value": "1.8m狮牙超人红金头盔与红金装甲，黑色贴身战衣，青色目镜和胸口能量纹；封闭面罩保持固定",
+        "source": "本集用户身份卡及2026-10-23最新1.8米裁决"
+      },
+      "colors": {
+        "value": "1.8m狮牙超人红金头盔与红金装甲，黑色贴身战衣，青色目镜和胸口能量纹；封闭面罩保持固定",
+        "source": "本集用户身份卡及2026-10-23最新1.8米裁决"
+      },
+      "features": {
+        "value": "1.8m狮牙超人红金头盔与红金装甲，黑色贴身战衣，青色目镜和胸口能量纹；封闭面罩保持固定",
+        "source": "本集用户身份卡及2026-10-23最新1.8米裁决"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A001_03_狮牙超人三视图.png",
+        "sha256": "799573e2cd953ccd03d6e824f78d21fa0727d41d71c9bc1171636bb9cb13ec70",
+        "asset_id": "A001",
+        "source": "user_supplied",
+        "review": "visual_asset_reviewed; per-CUT binding pending"
+      },
+      "provisional_size": {
+        "height_m": 1.8,
+        "provisional": false,
+        "approved": true,
+        "source": "2026-10-23用户最新明确：狮牙超人正常身高1.8米；覆盖此前20米登记"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.2857142857142858
+      },
+      "joints": {
+        "value": "参考图对应关节结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "仅按EP13逐镜损伤，不继承往集"
+      },
+      "transform_lineage": {
+        "value": "只按EP13 L49/L138/L163-188/L225-226显式形态切换"
+      },
+      "required_tokens": [
+        "狮牙超人",
+        "红金",
+        "黑色"
+      ],
+      "speech_structure": "固定封闭面甲，无嘴部开合；目镜和肢体表演"
+    },
+    "炎狮::迷你人形态": {
+      "character": "炎狮",
+      "form": "迷你人形态",
+      "aliases": [
+        "炎狮"
+      ],
+      "identity": {
+        "value": "炎狮红金狮鬃头甲、青色目镜、胸前青色核心，短小红金四肢；20cm玩具机甲，不持巨大武器",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "炎狮红金狮鬃头甲、青色目镜、胸前青色核心，短小红金四肢；20cm玩具机甲，不持巨大武器",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "炎狮红金狮鬃头甲、青色目镜、胸前青色核心，短小红金四肢；20cm玩具机甲，不持巨大武器",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A042",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A042_炎狮_迷你人形态.png",
+        "sha256": "412e8f4770beffd9e1561793a354f32670443fa53d8b135e08460ec436164176",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "仅按EP13逐镜损伤，不继承往集"
+      },
+      "transform_lineage": {
+        "value": "只按EP13 L49/L138/L163-188/L225-226显式形态切换"
+      },
+      "required_tokens": [
+        "炎狮",
+        "红金",
+        "青色"
+      ],
+      "can_fly": false,
+      "no_fly_names": [
+        "炎狮",
+        "炎狮神将",
+        "机械雄狮"
+      ],
+      "speech_structure": "固定封闭面甲，无嘴部开合；目镜和肢体表演"
+    },
+    "雷犀::迷你人形态": {
+      "character": "雷犀",
+      "form": "迷你人形态",
+      "aliases": [
+        "雷犀"
+      ],
+      "identity": {
+        "value": "雷犀20cm黄色迷你机甲，青色目镜与胸前绿色晶体，犀角头甲、宽方肩与短腿，不携巨大盾炮",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "雷犀20cm黄色迷你机甲，青色目镜与胸前绿色晶体，犀角头甲、宽方肩与短腿，不携巨大盾炮",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "雷犀20cm黄色迷你机甲，青色目镜与胸前绿色晶体，犀角头甲、宽方肩与短腿，不携巨大盾炮",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A062",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A062_雷犀戴武器版模卡.png",
+        "sha256": "917c009340ab2e5638d7855b840cc195644b4682a937245891e6533d7ac04953",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "仅按EP13逐镜损伤，不继承往集"
+      },
+      "transform_lineage": {
+        "value": "只按EP13 L49/L138/L163-188/L225-226显式形态切换"
+      },
+      "required_tokens": [
+        "雷犀",
+        "黄色",
+        "犀角"
+      ],
+      "speech_structure": "固定封闭面甲，无嘴部开合；目镜和肢体表演"
+    },
+    "裂空::迷你人形态": {
+      "character": "裂空",
+      "form": "迷你人形态",
+      "aliases": [
+        "裂空",
+        "迷你人形裂空"
+      ],
+      "identity": {
+        "value": "20cm橙白金色迷你机甲，青色目镜，橙色翼肩，白色四肢，固定硬面甲没有嘴巴",
+        "source": "同项目身份卡复用；本集实际选图见reference_image，不含EP12老师设计来源"
+      },
+      "colors": {
+        "value": "20cm橙白金色迷你机甲，青色目镜，橙色翼肩，白色四肢，固定硬面甲没有嘴巴",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20cm橙白金色迷你机甲，青色目镜，橙色翼肩，白色四肢，固定硬面甲没有嘴巴",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A051",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A051_裂空_迷你.png",
+        "sha256": "4d3550f2f5e92c612b13393bf4005c32fc01f4140e49ebd984079141360e36e5",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "往集已确认值；本轮用户授权同项目复用，不是本轮新测量"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械铰链、转轴与承重结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "仅按EP13逐镜损伤，不继承往集"
+      },
+      "transform_lineage": {
+        "value": "只按EP13 L49/L138/L163-188/L225-226显式形态切换"
+      },
+      "required_tokens": [
+        "裂空",
+        "橙",
+        "青色",
+        "机甲"
+      ],
+      "speech_structure": "固定封闭面甲，无嘴部开合；目镜和肢体表演"
+    },
+    "裂空::迷你飞机": {
+      "character": "裂空",
+      "form": "迷你飞机",
+      "aliases": [
+        "裂空",
+        "迷你飞机裂空"
+      ],
+      "identity": {
+        "value": "20cm橙白色迷你飞机，尖鼻白色机头，橙色机翼、青色驾驶窗，固定机头没有嘴巴",
+        "source": "同项目身份卡复用；本集实际选图见reference_image，不含EP12老师设计来源"
+      },
+      "colors": {
+        "value": "20cm橙白色迷你飞机，尖鼻白色机头，橙翼、青色驾驶窗，固定机头没有嘴巴",
+        "source": "参考图"
+      },
+      "features": {
+        "value": "20cm橙白色迷你飞机，尖鼻白色机头，橙色机翼、青色驾驶窗，固定机头没有嘴巴",
+        "source": "参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A052",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A052_裂空勇士_飞机形态.jpg",
+        "sha256": "0ae140634be06ea7be2b3c78a3c5448209bc81de99adc1bb98eb92ef16aeb74c",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "往集已确认值；本轮用户授权同项目复用，不是本轮新测量"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械铰链、转轴与承重结构"
+      },
+      "weapons": {
+        "value": "按剧本"
+      },
+      "damage": {
+        "value": "仅按EP13逐镜损伤，不继承往集"
+      },
+      "transform_lineage": {
+        "value": "只按EP13 L49/L138/L163-188/L225-226显式形态切换"
+      },
+      "required_tokens": [
+        "裂空",
+        "橙白色",
+        "机翼"
+      ],
+      "speech_structure": "固定封闭面甲，无嘴部开合；目镜和肢体表演"
+    },
+    "金刚::迷你人形态": {
+      "character": "金刚",
+      "form": "迷你人形态",
+      "aliases": [
+        "金刚",
+        "迷你金刚"
+      ],
+      "identity": {
+        "value": "金刚20cm蓝黄迷你机甲，猩猩轮廓，宽大蓝色前臂、青色目镜，黄色肩胸装甲，动作沉稳",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "金刚20cm蓝黄迷你机甲，猩猩轮廓，宽大蓝色前臂、青色目镜，黄色肩胸装甲，动作沉稳",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "金刚20cm蓝黄迷你机甲，猩猩轮廓，宽大蓝色前臂、青色目镜，黄色肩胸装甲，动作沉稳",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A057",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A057_金刚_人迷你.jpg",
+        "sha256": "a73e8c53af282322c15485c5db7ec54287ecb338254d83e1317aafc757bb4870",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "provisional_size": {
+        "height_m": 0.2,
+        "provisional": false,
+        "approved": true,
+        "source": "用户确认"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.14285714285714288
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "仅按EP13逐镜损伤，不继承往集"
+      },
+      "transform_lineage": {
+        "value": "只按EP13 L49/L138/L163-188/L225-226显式形态切换"
+      },
+      "required_tokens": [
+        "金刚",
+        "蓝黄",
+        "青色"
+      ],
+      "speech_structure": "固定封闭面甲，无嘴部开合；目镜和肢体表演"
+    },
+    "狼影::巨大兽形态": {
+      "character": "狼影",
+      "form": "巨大兽形态",
+      "aliases": [
+        "狼影"
+      ],
+      "identity": {
+        "value": "狼影紫色机械狼，金色关节与爪尖，青色狭长目镜，分段紫色背甲与尾刃，四足姿态",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "狼影紫色机械狼，金色关节与爪尖，青色狭长目镜，分段紫色背甲与尾刃，四足姿态",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "狼影紫色机械狼，金色关节与爪尖，青色狭长目镜，分段紫色背甲与尾刃，四足姿态",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A047",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A047_狼影_兽形机甲.png",
+        "sha256": "eecc4b89be161f671ab7460e6b774dbd78955aa2ea087827ee5a179ff0da315d",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "往集状态库沿用20米；本轮授权同项目复用，并非本轮对该角色新作裁决"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "仅按EP13逐镜损伤，不继承往集"
+      },
+      "transform_lineage": {
+        "value": "只按EP13 L49/L138/L163-188/L225-226显式形态切换"
+      },
+      "required_tokens": [
+        "狼影",
+        "紫色",
+        "四足"
+      ],
+      "speech_structure": "固定封闭面甲，无嘴部开合；目镜和肢体表演"
+    },
+    "翼刃::人形机甲": {
+      "character": "翼刃",
+      "form": "人形机甲",
+      "aliases": [
+        "翼刃"
+      ],
+      "identity": {
+        "value": "翼刃蓝紫色修长机甲，青色胸口核心、尖角头甲与折叠翼甲，动作冷静，指尖持暗紫源能晶石",
+        "source": "本集实传参考图与用户确认"
+      },
+      "colors": {
+        "value": "翼刃蓝紫色修长机甲，青色胸口核心、尖角头甲与折叠翼甲，动作冷静，指尖持暗紫源能晶石",
+        "source": "本集参考图"
+      },
+      "features": {
+        "value": "翼刃蓝紫色修长机甲，青色胸口核心、尖角头甲与折叠翼甲，动作冷静，指尖持暗紫源能晶石",
+        "source": "本集参考图"
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A050",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A050_翼刃_机甲.jpg",
+        "sha256": "bd3d077d24b8a513146dec70e62d665177279ae7243863b65007812067e0bc24",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "往集状态库沿用20米；本轮授权同项目复用，并非本轮对该角色新作裁决"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "joints": {
+        "value": "机械转轴、铰链与承重关节",
+        "source": "参考图"
+      },
+      "weapons": {
+        "value": "按当前形态参考与剧本"
+      },
+      "damage": {
+        "value": "仅按EP13逐镜损伤，不继承往集"
+      },
+      "transform_lineage": {
+        "value": "只按EP13 L49/L138/L163-188/L225-226显式形态切换"
+      },
+      "required_tokens": [
+        "翼刃",
+        "蓝紫色",
+        "晶石"
+      ],
+      "speech_structure": "固定封闭面甲，无嘴部开合；目镜和肢体表演"
+    },
+    "金刚::巨大兽形态": {
+      "character": "金刚",
+      "form": "巨大兽形态",
+      "aliases": [
+        "金刚",
+        "兽形金刚"
+      ],
+      "identity": {
+        "value": "蓝金机械巨猩，粗壮双臂、蓝色硬甲与金色指爪，固定面甲",
+        "source": "用户裁决2026-10-23：金刚兽形/机甲按20米"
+      },
+      "colors": {
+        "value": "蓝金机械巨猩，粗壮双臂、蓝色硬甲与金色指爪，固定面甲"
+      },
+      "features": {
+        "value": "蓝金机械巨猩，粗壮双臂、蓝色硬甲与金色指爪，固定面甲"
+      },
+      "required_tokens": [
+        "金刚"
+      ],
+      "provisional_size": {
+        "standing_height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户裁决2026-10-23：金刚兽形/机甲按20米"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A058",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A058_金刚_兽形机甲四视图.png",
+        "sha256": "09eb61901b07d56e439b4a6889442309fb9387d0bb64b6963152682f06bc6a22",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "joints": {
+        "value": "机械按参考承重；人类按人体"
+      },
+      "weapons": {
+        "value": "按本集原文"
+      },
+      "damage": {
+        "value": "按本集动态状态"
+      },
+      "transform_lineage": {
+        "value": "按EP13原文"
+      },
+      "speech_structure": "固定封闭面甲，无嘴部开合；目镜和肢体表演"
+    },
+    "金刚::人形机甲": {
+      "character": "金刚",
+      "form": "人形机甲",
+      "aliases": [
+        "金刚",
+        "机甲金刚"
+      ],
+      "identity": {
+        "value": "蓝金人形机甲，蓝色胸甲、封闭面甲、双前臂装配蓝金实体盾",
+        "source": "用户裁决2026-10-23：金刚兽形/机甲按20米"
+      },
+      "colors": {
+        "value": "蓝金人形机甲，蓝色胸甲、封闭面甲、双前臂装配蓝金实体盾"
+      },
+      "features": {
+        "value": "蓝金人形机甲，蓝色胸甲、封闭面甲、双前臂装配蓝金实体盾"
+      },
+      "required_tokens": [
+        "金刚"
+      ],
+      "provisional_size": {
+        "height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "用户裁决2026-10-23：金刚兽形/机甲按20米"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A054",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A054_金刚_人形机甲三视图（带武器）.png",
+        "sha256": "7b998183524b674d674cb17ef34c309e409cd149edb891f1e22793d2af7491b8",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "joints": {
+        "value": "机械按参考承重；人类按人体"
+      },
+      "weapons": {
+        "value": "按本集原文"
+      },
+      "damage": {
+        "value": "按本集动态状态"
+      },
+      "transform_lineage": {
+        "value": "按EP13原文"
+      },
+      "speech_structure": "固定封闭面甲，无嘴部开合；目镜和肢体表演"
+    },
+    "垃圾晶兽::垃圾聚合体": {
+      "character": "垃圾晶兽",
+      "form": "垃圾聚合体",
+      "aliases": [
+        "垃圾晶兽"
+      ],
+      "identity": {
+        "value": "废品聚合躯体，紫色胸部核心，多种瓶罐管道垃圾层；参考右侧怪兽，左侧炎狮不是出场资产",
+        "source": "本集用户垃圾晶兽模卡；站高按用户明确20米，原文五六米保留为源记录"
+      },
+      "colors": {
+        "value": "废品聚合躯体，紫色胸部核心，多种瓶罐管道垃圾层；参考右侧怪兽，左侧炎狮不是出场资产"
+      },
+      "features": {
+        "value": "废品聚合躯体，紫色胸部核心，多种瓶罐管道垃圾层；参考右侧怪兽，左侧炎狮不是出场资产"
+      },
+      "required_tokens": [
+        "垃圾晶兽"
+      ],
+      "provisional_size": {
+        "standing_height_m": 20,
+        "provisional": false,
+        "approved": true,
+        "source": "2026-10-23用户明确回复垃圾晶兽也按20米；覆盖剧本L113五六米制作尺度，原文保留"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 14.285714285714286
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A036",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A036_E13垃圾晶怪模卡.png",
+        "sha256": "ffd2307bf9a1f8afef7b62795514a5e7999874d89d187b8be8f5150e0afda1ae",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "joints": {
+        "value": "机械按参考承重；人类按人体"
+      },
+      "weapons": {
+        "value": "按本集原文"
+      },
+      "damage": {
+        "value": "按本集动态状态"
+      },
+      "transform_lineage": {
+        "value": "按EP13原文"
+      },
+      "dynamic_states": {
+        "initial": "无锤、核心遮蔽",
+        "after_L181": "自身右臂凝成垃圾重锤、核心遮蔽",
+        "L201": "狼爪划开后短暂露核，随后垃圾回填",
+        "L210_213": "双盾震和重拳反复打开同一胸口位置",
+        "after_L216": "晶石脱体，垃圾坍塌还原"
+      },
+      "dynamic_reference_images": {
+        "L181右臂凝锤": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_garbage_hammer_v1.png",
+        "核心外观身份源": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A036_E13垃圾晶怪模卡.png"
+      },
+      "reference_transition_warning": "用户A036锁定身份，但胸核外露；L201前须遮盖。G_garbage_base/hammer只补用户未提供的遮蔽/右锤状态；不得把生成图当新身份或提前亮出胸核。",
+      "supplementary_references": [
+        {
+          "asset_id": "G_garbage_base",
+          "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_garbage_base_v1.png",
+          "role": "仅补胸核遮蔽、双拳无锤动态状态；外形以用户A036为准",
+          "use_only_if_corresponding_user_variant_missing": true
+        },
+        {
+          "asset_id": "G_garbage_hammer",
+          "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_garbage_hammer_v1.png",
+          "role": "仅补自身右臂垃圾重锤状态；外形以用户A036为准",
+          "use_only_if_corresponding_user_variant_missing": true
+        }
+      ]
+    },
+    "爸爸::日常": {
+      "character": "爸爸",
+      "form": "日常",
+      "aliases": [
+        "爸爸"
+      ],
+      "identity": {
+        "value": "棕发眼镜，红格衬衫棕马甲牛仔裤；脖子相机按L21",
+        "source": "导演临时制作设定"
+      },
+      "colors": {
+        "value": "棕发眼镜，红格衬衫棕马甲牛仔裤；脖子相机按L21"
+      },
+      "features": {
+        "value": "棕发眼镜，红格衬衫棕马甲牛仔裤；脖子相机按L21"
+      },
+      "required_tokens": [
+        "爸爸"
+      ],
+      "provisional_size": {
+        "height_m": 1.75,
+        "provisional": true,
+        "approved": false,
+        "source": "导演临时制作设定"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.25
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A040",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A040_阿呜爸爸.png",
+        "sha256": "ba81dccf0ce3f48cd393e71a78c106efc060546db95855868680a57ef8bbcd86",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "joints": {
+        "value": "机械按参考承重；人类按人体"
+      },
+      "weapons": {
+        "value": "按本集原文"
+      },
+      "damage": {
+        "value": "按本集动态状态"
+      },
+      "transform_lineage": {
+        "value": "按EP13原文"
+      },
+      "supplementary_references": [
+        {
+          "asset_id": "G_father_camera",
+          "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_father_camera_v1.png",
+          "role": "仅补剧本相机/肩带，身份以用户A040为准",
+          "use_only_if_corresponding_user_variant_missing": true
+        }
+      ]
+    },
+    "妈妈::度假": {
+      "character": "妈妈",
+      "form": "度假",
+      "aliases": [
+        "妈妈"
+      ],
+      "identity": {
+        "value": "阿呜妈妈棕色短发红裙；太阳帽墨镜按L21",
+        "source": "导演临时制作设定"
+      },
+      "colors": {
+        "value": "阿呜妈妈棕色短发红裙；太阳帽墨镜按L21"
+      },
+      "features": {
+        "value": "阿呜妈妈棕色短发红裙；太阳帽墨镜按L21"
+      },
+      "required_tokens": [
+        "妈妈"
+      ],
+      "provisional_size": {
+        "height_m": 1.65,
+        "provisional": true,
+        "approved": false,
+        "source": "导演临时制作设定"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.1785714285714286
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A006",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A006_阿呜妈妈.png",
+        "sha256": "9c2e3baba88e8d843b5702597bd890a9bcd4e621017d0f8daf31f224ef0492cb",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "joints": {
+        "value": "机械按参考承重；人类按人体"
+      },
+      "weapons": {
+        "value": "按本集原文"
+      },
+      "damage": {
+        "value": "按本集动态状态"
+      },
+      "transform_lineage": {
+        "value": "按EP13原文"
+      },
+      "supplementary_references": [
+        {
+          "asset_id": "G_mother",
+          "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_mother_v1.png",
+          "role": "仅补太阳帽、墨镜和对应服饰状态，脸和红裙身份以用户A006为准",
+          "use_only_if_corresponding_user_variant_missing": true
+        }
+      ]
+    },
+    "小女孩::日常": {
+      "character": "小女孩",
+      "form": "日常",
+      "aliases": [
+        "小女孩"
+      ],
+      "identity": {
+        "value": "蓝裙双辫女孩，五六岁，按原文配塑料小铲",
+        "source": "导演临时制作设定"
+      },
+      "colors": {
+        "value": "蓝裙双辫女孩，五六岁，按原文配塑料小铲"
+      },
+      "features": {
+        "value": "蓝裙双辫女孩，五六岁，按原文配塑料小铲"
+      },
+      "required_tokens": [
+        "小女孩"
+      ],
+      "provisional_size": {
+        "height_m": 1.05,
+        "provisional": true,
+        "approved": false,
+        "source": "导演临时制作设定"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.7500000000000001
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A038",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A038_小女孩.png",
+        "sha256": "74a24c3d5b8379af57b93fe8aacf617e91e137443d2ca6fe84eba11bfafda304",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "joints": {
+        "value": "机械按参考承重；人类按人体"
+      },
+      "weapons": {
+        "value": "按本集原文"
+      },
+      "damage": {
+        "value": "按本集动态状态"
+      },
+      "transform_lineage": {
+        "value": "按EP13原文"
+      }
+    },
+    "女孩妈妈::画外": {
+      "character": "女孩妈妈",
+      "form": "画外",
+      "aliases": [
+        "女孩妈妈"
+      ],
+      "identity": {
+        "value": "只发声不出镜，不虚构身份外观",
+        "source": "导演临时制作设定"
+      },
+      "colors": {
+        "value": "只发声不出镜，不虚构身份外观"
+      },
+      "features": {
+        "value": "只发声不出镜，不虚构身份外观"
+      },
+      "required_tokens": [
+        "女孩妈妈"
+      ],
+      "provisional_size": {
+        "height_m": 1.65,
+        "provisional": true,
+        "approved": false,
+        "source": "导演临时制作设定"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.1785714285714286
+      },
+      "reference_image": {
+        "status": "MISSING"
+      },
+      "joints": {
+        "value": "机械按参考承重；人类按人体"
+      },
+      "weapons": {
+        "value": "按本集原文"
+      },
+      "damage": {
+        "value": "按本集动态状态"
+      },
+      "transform_lineage": {
+        "value": "按EP13原文"
+      }
+    },
+    "男生::日常": {
+      "character": "男生",
+      "form": "日常",
+      "aliases": [
+        "男生"
+      ],
+      "identity": {
+        "value": "本集用户模卡：棕色蓬松短发，灰色短袖小图案，深绿短裤，灰白运动鞋",
+        "source": "用户本轮补入男学生.png，已实际看图"
+      },
+      "colors": {
+        "value": "乱扔瓶子的男学生；不使用大彪或小智代替"
+      },
+      "features": {
+        "value": "乱扔瓶子的男学生；不使用大彪或小智代替"
+      },
+      "required_tokens": [
+        "男生"
+      ],
+      "provisional_size": {
+        "height_m": 1.65,
+        "provisional": true,
+        "approved": false,
+        "source": "导演临时制作设定"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.1785714285714286
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "asset_id": "A039",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A039_男学生.png",
+        "sha256": "91f01822e136c0fff80eb4353c0a954b123f26ae062889999b44cb17b949dd12",
+        "source": "user_supplied",
+        "role": "身份主参考；用户补充优先",
+        "review": "viewed; final per-CUT validation pending"
+      },
+      "joints": {
+        "value": "机械按参考承重；人类按人体"
+      },
+      "weapons": {
+        "value": "按本集原文"
+      },
+      "damage": {
+        "value": "按本集动态状态"
+      },
+      "transform_lineage": {
+        "value": "按EP13原文"
+      }
+    },
+    "海鸥::普通动物": {
+      "character": "海鸥",
+      "form": "普通动物",
+      "aliases": [
+        "海鸥"
+      ],
+      "identity": {
+        "value": "白灰海鸥，非拟人机甲",
+        "source": "导演临时制作设定"
+      },
+      "colors": {
+        "value": "白灰海鸥，非拟人机甲"
+      },
+      "features": {
+        "value": "白灰海鸥，非拟人机甲"
+      },
+      "required_tokens": [
+        "海鸥"
+      ],
+      "provisional_size": {
+        "height_m": 0.25,
+        "provisional": true,
+        "approved": false,
+        "source": "导演临时制作设定"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.17857142857142858
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_gull_v1.png",
+        "sha256": "f989565e6c04cf0f59aba66d9c5f51b663e3f01b9245d6c76631dedcec24dcf0",
+        "asset_id": "G_gull",
+        "source": "generated",
+        "review": "visual_asset_reviewed; per-CUT binding pending"
+      },
+      "joints": {
+        "value": "机械按参考承重；人类按人体"
+      },
+      "weapons": {
+        "value": "按本集原文"
+      },
+      "damage": {
+        "value": "按本集动态状态"
+      },
+      "transform_lineage": {
+        "value": "按EP13原文"
+      }
+    },
+    "螃蟹::普通动物": {
+      "character": "螃蟹",
+      "form": "普通动物",
+      "aliases": [
+        "螃蟹"
+      ],
+      "identity": {
+        "value": "大螃蟹，双钳可夹迷你雷犀头部，非巨大怪兽",
+        "source": "导演临时制作设定"
+      },
+      "colors": {
+        "value": "大螃蟹，双钳可夹迷你雷犀头部，非巨大怪兽"
+      },
+      "features": {
+        "value": "大螃蟹，双钳可夹迷你雷犀头部，非巨大怪兽"
+      },
+      "required_tokens": [
+        "螃蟹"
+      ],
+      "provisional_size": {
+        "height_m": 0.08,
+        "provisional": true,
+        "approved": false,
+        "source": "导演临时制作设定"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 0.05714285714285715
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\generated\\EP13_crab_v1.png",
+        "sha256": "7adc5a4a6ed607a51339c5d93b418fe5e93f1db20aff131b40134480fa724d32",
+        "asset_id": "G_crab",
+        "source": "generated",
+        "review": "visual_asset_reviewed; per-CUT binding pending"
+      },
+      "joints": {
+        "value": "机械按参考承重；人类按人体"
+      },
+      "weapons": {
+        "value": "按本集原文"
+      },
+      "damage": {
+        "value": "按本集动态状态"
+      },
+      "transform_lineage": {
+        "value": "按EP13原文"
+      }
+    },
+    "游客::群像": {
+      "character": "游客",
+      "form": "群像",
+      "aliases": [
+        "游客"
+      ],
+      "identity": {
+        "value": "按通用路人组合，不引入可辨识既有主角",
+        "source": "导演临时制作设定"
+      },
+      "colors": {
+        "value": "按通用路人组合，不引入可辨识既有主角"
+      },
+      "features": {
+        "value": "按通用路人组合，不引入可辨识既有主角"
+      },
+      "required_tokens": [
+        "游客"
+      ],
+      "provisional_size": {
+        "height_m": 1.65,
+        "provisional": true,
+        "approved": false,
+        "source": "导演临时制作设定"
+      },
+      "relative_scale": {
+        "relative_to": "阿呜::普通儿童形态",
+        "ratio": 1.1785714285714286
+      },
+      "reference_image": {
+        "status": "AVAILABLE",
+        "path": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\episodes\\EP13\\assets\\input_ready\\A015_一堆通用路人.jpg",
+        "sha256": "92d54ff7f6e39876a566cd087df6dbc53f534b5163cc70ba19702bac2d8d7451",
+        "asset_id": "A015",
+        "source": "user_supplied",
+        "review": "visual_asset_reviewed; per-CUT binding pending"
+      },
+      "joints": {
+        "value": "机械按参考承重；人类按人体"
+      },
+      "weapons": {
+        "value": "按本集原文"
+      },
+      "damage": {
+        "value": "按本集动态状态"
+      },
+      "transform_lineage": {
+        "value": "按EP13原文"
+      }
+    }
+  }
+}

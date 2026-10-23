@@ -1,0 +1,116 @@
+{
+  "task": "严格按 SKILL.md 固定区块与 V2 协议、以及 SKILL_SUPPLEMENT 的机器可校验格式，为指定片段写完整独立中文提示词。prompt_text 为完整提示词（或 prompt_file 指向 run 目录内 .txt）；dialogue_ids/characters 必须与分段一致。v1.2 起：场地布局必须写一行「空间坐标：原点=…，北=…；角色：原点东1.2m，面朝西；…」，摄影机区块每个 CUT 写一行「机位坐标：<位置>，高<h>m，镜头朝<方向>。」，v1.4 起：不得写给审核看的说明（补充调度/剧本只写/属有意越轴/左右关系互换等，§K1），台词「」内不得夹括注（§K6），巨物整体入画按最高点核竖向视野（§K2），场景物坐标与画面/移走一致（§K3），“画面外”须与几何一致（§K4）；v1.3 起：每个 CUT 写水平 FOV（或焦距）与俯仰、场地布局写「场地边界：…」（室外“开阔”），有位置要求的道具写「场景物：…」、伤痕/创可贴写「身体标记：…」，巨物写体长/离地，写入画/三分区/全身入画前按视场核算，正对/背对镜头不得写成面朝画面左右，慢速/低声台词 ≤3 字/秒，说话人与剧本同名（SKILL_SUPPLEMENT §J）；画面左右与“前左/右后/左肩后”等相对方位词必须与坐标一致（见 SKILL_SUPPLEMENT §H），大小体型对照按状态库尺寸换算（§I）。\nv1.7：喜剧主动设计信息驱动的急推、急拉、急摇、有限不稳定跟拍或倾斜镜头，不再把每镜默认写成匀速推进。逐镜给触发时点、物理位移或旋转/滚转、用时、起止构图与落稳可读时刻；急推拉与光学急变焦分清，单节拍一个主运镜，倾斜不等于改变主体朝向。比例/站位先校验再写出简洁画面指令：给当前可见尺度锚点和屏幕关系，不重复堆坐标或把不可见小角色要求成清晰全身。保留无BGM与原句。",
+  "output_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "required": [
+      "stage",
+      "run_id",
+      "input_packet_sha256",
+      "generator",
+      "prompts"
+    ],
+    "properties": {
+      "stage": {
+        "const": "07_prompts"
+      },
+      "run_id": {
+        "type": "string"
+      },
+      "input_packet_sha256": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "generator": {
+        "type": "object",
+        "required": [
+          "who",
+          "mode",
+          "generated_at"
+        ],
+        "properties": {
+          "who": {
+            "type": "string",
+            "minLength": 2
+          },
+          "mode": {
+            "enum": [
+              "external_model_import",
+              "program_api"
+            ]
+          },
+          "generated_at": {
+            "type": "string"
+          },
+          "seed": {
+            "type": [
+              "null",
+              "integer"
+            ]
+          },
+          "temperature": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      },
+      "prompts": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "segment_id",
+            "dialogue_ids",
+            "characters"
+          ],
+          "properties": {
+            "segment_id": {
+              "type": "integer"
+            },
+            "prompt_text": {
+              "type": "string"
+            },
+            "prompt_file": {
+              "type": "string"
+            },
+            "dialogue_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "characters": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "self_check": {
+              "type": "string"
+            }
+          },
+          "anyOf": [
+            {
+              "required": [
+                "prompt_text"
+              ]
+            },
+            {
+              "required": [
+                "prompt_file"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "source_run": "DIRECTOR_V17_INPUT_VALIDATION",
+  "status": "instruction/schema preview only, no authored episode, no generation"
+}

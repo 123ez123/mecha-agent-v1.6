@@ -1,4 +1,4 @@
-"""Shared, explicit RunningHub / official Dreamina CLI entry point."""
+"""Shared Dreamina, RunningHub app and RunningHub model entry point."""
 import argparse
 import json
 from pathlib import Path
@@ -61,12 +61,13 @@ def main():
     p = sub.add_parser('audit', help='Read-only image/slot and prompt-duration preflight; no generation')
     p.add_argument('--manifest', required=True)
     p.add_argument('--out', help='Optional JSON report path')
-    p = sub.add_parser('batch', help='Concurrent jimeng-first queue with RunningHub fallback')
+    p = sub.add_parser('batch', help='Concurrent queue: jimeng, RunningHub app, RunningHub model backup')
     p.add_argument('--manifest', required=True)
     p.add_argument('--state-dir')
     p.add_argument('--execute', action='store_true')
     p.add_argument('--jimeng-workers', type=int)
     p.add_argument('--runninghub-workers', type=int)
+    p.add_argument('--runninghub-model-workers', type=int)
     p.add_argument('--poll-interval', type=float)
     p.add_argument('--max-wait', type=float)
     p.add_argument('--no-stitch', action='store_true', help='Skip automatic local assembly after batch')
@@ -85,6 +86,7 @@ def main():
         elif a.action == 'batch':
             result = B.run(a.manifest, a.state_dir, execute=a.execute, overrides={
                 'jimeng_workers': a.jimeng_workers, 'runninghub_workers': a.runninghub_workers,
+                'runninghub_model_workers': a.runninghub_model_workers,
                 'poll_interval_seconds': a.poll_interval, 'max_wait_seconds': a.max_wait},
                 notify=lambda event: print(json.dumps(event, ensure_ascii=False), flush=True))
             if a.execute and not a.no_stitch:

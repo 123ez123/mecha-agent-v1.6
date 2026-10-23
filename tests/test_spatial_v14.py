@@ -265,6 +265,7 @@ def run06(tmp_path, monkeypatch):
     sys.path.insert(0, str(ROOT / 'tests'))
     import test_run_pipeline as T
     monkeypatch.setattr(P, 'RUNS', tmp_path / 'runs')
+    monkeypatch.setattr(P, 'DIRECTOR_POLICY', tmp_path / 'historical_no_director_policy.json')
     return T, tmp_path
 
 

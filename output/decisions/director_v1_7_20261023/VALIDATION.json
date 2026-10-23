@@ -1,0 +1,48 @@
+{
+  "version": "1.7",
+  "checked_at": "2026-10-23T20:14:43.032788",
+  "scope": "模型指令/输入包/导入门禁/回归；未训练权重、未生成新版视频",
+  "tests": {
+    "tests": 432,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "passed": 424,
+    "warning": "existing FastAPI/Starlette httpx deprecation; no new failure"
+  },
+  "actual_export_probe": "output/runs/DIRECTOR_V17_INPUT_VALIDATION/packets/01_script_analysis.packet.json",
+  "model_policy_in_packet": true,
+  "full_director_reference_frozen_in_run": true,
+  "task_schema_preview_files": [
+    "MODEL_TASK_03_duration_estimate.json",
+    "MODEL_TASK_07_prompts.json",
+    "MODEL_TASK_08_director_qc.json"
+  ],
+  "checks_verified": [
+    "新run600秒目标/630秒规划上沿，03/04与最终QC检查实际分段",
+    "未裁决删改/总长小于声明对白下界不通过",
+    "08每CUT证据覆盖/重复/源稿哈希/REVISE阻断",
+    "新策略不改旧run配置；其他项目不自动加载",
+    "旧空间/对白/连续性阈值未降低"
+  ],
+  "static_review": {
+    "model": "Seedance2.0mini",
+    "segments": [
+      "S004",
+      "S007",
+      "S033",
+      "S066",
+      "S067",
+      "S085"
+    ],
+    "frames": 12,
+    "confirmed_static_counterexample": "S067 2.02s/5.67s：迷你伙伴相对巨物体量不符20m/0.2m同场设定，精确倍率未测",
+    "index": "D:\\codex\\初稿批量\\Mecha_Agent_v1.6\\output\\runs\\EP13_PRODUCTION_V1\\media_review\\feedback_v17_static_triage\\INDEX.json",
+    "original_speed_video_audio_review": "NOT_RUN",
+    "other_reported_position_defects": "not exhaustively localized"
+  },
+  "new_artistic_benefit": "provisional; no new video A/B",
+  "paid_jobs": 0,
+  "existing_EP13_media_or_final_prompts_modified": false,
+  "rollback": "按CHANGE_MANIFEST逐文件对照before与after；仅当当前哈希仍等于after才恢复对应快照，否则三方比对撤本轮hunk；新增文件只在哈希一致时撤回，禁止reset整个脏工作区。"
+}

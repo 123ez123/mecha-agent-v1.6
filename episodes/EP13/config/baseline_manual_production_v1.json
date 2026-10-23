@@ -1,0 +1,1055 @@
+{
+  "dialogue_overrides": {
+    "9": {
+      "action": "confirm",
+      "speaker_resolved": "小女孩",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "11": {
+      "action": "reject",
+      "reason": "程序对白本身正确，但画外标记漏识别；下方implied_dialogue按原句同位置替换补录，并非删除对白。"
+    },
+    "12": {
+      "action": "confirm",
+      "speaker_resolved": "小女孩",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "23": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "25": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "26": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "28": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "30": {
+      "action": "confirm",
+      "speaker_resolved": "裂空",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "31": {
+      "action": "confirm",
+      "speaker_resolved": "雷犀",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "32": {
+      "action": "confirm",
+      "speaker_resolved": "裂空/金刚/炎狮",
+      "reason": "原文裂空、金刚、炎狮齐声；解析器只取到裂空，补回另两名身份，不改原句。"
+    },
+    "34": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "35": {
+      "action": "confirm",
+      "speaker_resolved": "裂空",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "36": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "37": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "39": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "46": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "48": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "50": {
+      "action": "confirm",
+      "speaker_resolved": "裂空",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "52": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "53": {
+      "action": "confirm",
+      "speaker_resolved": "雷犀",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "55": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "56": {
+      "action": "confirm",
+      "speaker_resolved": "金刚",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "58": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "60": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "62": {
+      "action": "confirm",
+      "speaker_resolved": "裂空",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "64": {
+      "action": "confirm",
+      "speaker_resolved": "海鸥",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "65": {
+      "action": "confirm",
+      "speaker_resolved": "裂空",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "67": {
+      "action": "confirm",
+      "speaker_resolved": "裂空",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "70": {
+      "action": "confirm",
+      "speaker_resolved": "雷犀",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "72": {
+      "action": "confirm",
+      "speaker_resolved": "雷犀",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "74": {
+      "action": "confirm",
+      "speaker_resolved": "雷犀",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "76": {
+      "action": "confirm",
+      "speaker_resolved": "雷犀",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "78": {
+      "action": "confirm",
+      "speaker_resolved": "金刚",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "80": {
+      "action": "confirm",
+      "speaker_resolved": "金刚",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "82": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "84": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "85": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "86": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "88": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "90": {
+      "action": "confirm",
+      "speaker_resolved": "裂空",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "92": {
+      "action": "confirm",
+      "speaker_resolved": "裂空",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "94": {
+      "action": "confirm",
+      "speaker_resolved": "雷犀",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "96": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "97": {
+      "action": "confirm",
+      "speaker_resolved": "雷犀",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "99": {
+      "action": "confirm",
+      "speaker_resolved": "金刚",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "101": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "103": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "105": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "106": {
+      "action": "confirm",
+      "speaker_resolved": "男生",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "107": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "109": {
+      "action": "confirm",
+      "speaker_resolved": "男生",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "110": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮/雷犀/裂空/金刚",
+      "reason": "原文四兽齐声阿呜；解析器只取到炎狮，补回三名身份。"
+    },
+    "112": {
+      "action": "confirm",
+      "speaker_resolved": "男生",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "114": {
+      "action": "confirm",
+      "speaker_resolved": "垃圾晶兽",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "116": {
+      "action": "confirm",
+      "speaker_resolved": "男生",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "118": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "120": {
+      "action": "confirm",
+      "speaker_resolved": "妈妈",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "121": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "122": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "125": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "127": {
+      "action": "confirm",
+      "speaker_resolved": "爸爸",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "137": {
+      "action": "confirm",
+      "speaker_resolved": "雷犀",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "139": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "140": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "142": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "144": {
+      "action": "confirm",
+      "speaker_resolved": "裂空",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "146": {
+      "action": "confirm",
+      "speaker_resolved": "雷犀",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "148": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "150": {
+      "action": "confirm",
+      "speaker_resolved": "金刚",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "152": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "154": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "156": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "157": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "158": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "159": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "160": {
+      "action": "confirm",
+      "speaker_resolved": "裂空/炎狮/雷犀/金刚",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "163": {
+      "action": "confirm",
+      "speaker_resolved": "裂空",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "165": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "168": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "172": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "173": {
+      "action": "confirm",
+      "speaker_resolved": "雷犀",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "175": {
+      "action": "confirm",
+      "speaker_resolved": "垃圾晶兽",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "177": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "179": {
+      "action": "reject",
+      "reason": "程序对白本身正确，但画外标记漏识别；下方implied_dialogue按原句同位置替换补录，并非删除对白。"
+    },
+    "181": {
+      "action": "confirm",
+      "speaker_resolved": "垃圾晶兽",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "182": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "183": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "186": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "190": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "193": {
+      "action": "confirm",
+      "speaker_resolved": "垃圾晶兽",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "195": {
+      "action": "confirm",
+      "speaker_resolved": "金刚",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "200": {
+      "action": "confirm",
+      "speaker_resolved": "狼影",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "203": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "206": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "209": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "210": {
+      "action": "confirm",
+      "speaker_resolved": "金刚",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "212": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人/金刚",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "215": {
+      "action": "confirm",
+      "speaker_resolved": "金刚",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "218": {
+      "action": "confirm",
+      "speaker_resolved": "狮牙超人",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "230": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "231": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "232": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "234": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "236": {
+      "action": "confirm",
+      "speaker_resolved": "炎狮",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "237": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "239": {
+      "action": "confirm",
+      "speaker_resolved": "阿呜",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "242": {
+      "action": "confirm",
+      "speaker_resolved": "妈妈",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "249": {
+      "action": "confirm",
+      "speaker_resolved": "翼刃",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "251": {
+      "action": "confirm",
+      "speaker_resolved": "翼刃",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    },
+    "253": {
+      "action": "confirm",
+      "speaker_resolved": "翼刃",
+      "reason": "逐段通读原文复核；形态/语气另存，不把动作括注当作说话人名字。"
+    }
+  },
+  "events": [
+    {
+      "scene": 1,
+      "type": "悬念",
+      "line_nos": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "summary": "女孩发现污染晶石未拾取，垃圾包围晶石",
+      "anchor_term": "晶石",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "summary": "下车度假，父母拍照，炎狮催寻狼影",
+      "anchor_term": "度假",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 2,
+      "type": "喜剧",
+      "line_nos": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "summary": "四兽探头，齐声制止雷犀唱歌，炎狮严肃被抱作玩具",
+      "anchor_term": "闭嘴",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 3,
+      "type": "信息",
+      "line_nos": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "summary": "阿呜分派空中地面椰树巡查，炎狮监督",
+      "anchor_term": "指挥",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "summary": "裂空翻滚穿伞，与海鸥竞速",
+      "anchor_term": "海鸥",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "summary": "雷犀研究贝壳罐子，较劲螃蟹反被夹",
+      "anchor_term": "螃蟹",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        77,
+        78,
+        79,
+        80
+      ],
+      "summary": "金刚爬椰树偷懒",
+      "anchor_term": "偷懒",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "summary": "炎狮指责安排，阿呜邀堆沙",
+      "anchor_term": "沙子",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "summary": "裂空撞沙雕，雷犀顶蟹冲来，金刚加入",
+      "anchor_term": "沙雕",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 3,
+      "type": "转折",
+      "line_nos": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "summary": "男生扔瓶砸阿呜，争执推倒，四兽惊呼",
+      "anchor_term": "垃圾",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 3,
+      "type": "变形",
+      "line_nos": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      "summary": "污染晶石升起，垃圾聚合成晶兽，四兽护人",
+      "anchor_term": "晶兽",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 3,
+      "type": "喜剧",
+      "line_nos": [
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "summary": "游客撤离，爸爸误牵男生，阿呜确认安全返场",
+      "anchor_term": "手腕",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "战斗",
+      "line_nos": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "summary": "迷你四兽牵制，狮牙超人返场",
+      "anchor_term": "垃圾",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "信息",
+      "line_nos": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "summary": "阿呜整合巡查发现，布置引诱与网陷阱",
+      "anchor_term": "渔网",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "战斗",
+      "line_nos": [
+        161,
+        162,
+        163,
+        164
+      ],
+      "summary": "裂空引怪朝西北礁石，炎狮雷犀取网",
+      "anchor_term": "礁石",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "变形",
+      "line_nos": [
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "summary": "金刚变巨大兽形抱腰顶推晶兽",
+      "anchor_term": "金刚",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "转折",
+      "line_nos": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "summary": "两兽系网，晶兽绊入网，炎狮认可阿呜",
+      "anchor_term": "陷阱",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "转折",
+      "line_nos": [
+        180,
+        181,
+        182,
+        183,
+        184,
+        185
+      ],
+      "summary": "晶兽吸收渔网强化，右臂凝锤砸碎礁石",
+      "anchor_term": "重锤",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "变形",
+      "line_nos": [
+        186,
+        187,
+        188,
+        189,
+        190,
+        191
+      ],
+      "summary": "金刚转人形，狮牙超人入舱，双盾护住三兽",
+      "anchor_term": "架盾",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "战斗",
+      "line_nos": [
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "summary": "连续砸盾出现裂痕，三兽躲掩体，晶兽绕后",
+      "anchor_term": "重锤",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "战斗",
+      "line_nos": [
+        199,
+        200,
+        201,
+        202,
+        203
+      ],
+      "summary": "狼影兽形跃起背炮击手腕偏转重锤救援",
+      "anchor_term": "雷光炮",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "转折",
+      "line_nos": [
+        204,
+        205,
+        206,
+        207
+      ],
+      "summary": "狼影落地划胸露晶石后离场，裂口回填",
+      "anchor_term": "心脏",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "战斗",
+      "line_nos": [
+        208,
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "summary": "舱内外同步双盾震击胸裂口",
+      "anchor_term": "双盾震",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "战斗",
+      "line_nos": [
+        214,
+        215,
+        216,
+        217,
+        218,
+        219
+      ],
+      "summary": "放盾连拳开胸，右拳击飞晶石",
+      "anchor_term": "源能晶石",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 4,
+      "type": "变形",
+      "line_nos": [
+        220,
+        221,
+        222
+      ],
+      "summary": "垃圾散落还原废品，晶石净化，狼影融入树林",
+      "anchor_term": "净化",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 5,
+      "type": "情感",
+      "line_nos": [
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237
+      ],
+      "summary": "阿呜还原收晶石，炎狮认错，狼影信任保留开放",
+      "anchor_term": "信任",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 5,
+      "type": "情感",
+      "line_nos": [
+        238,
+        239,
+        240,
+        241,
+        242
+      ],
+      "summary": "从中午转黄昏，全家和男生清理沙滩",
+      "anchor_term": "沙滩",
+      "source": "manual: Codex本集逐段阅读"
+    },
+    {
+      "scene": 6,
+      "type": "悬念",
+      "line_nos": [
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254
+      ],
+      "summary": "翼刃机甲窥视狼影并飞起，另持黑晶石筹划礼物",
+      "anchor_term": "礼物",
+      "source": "manual: Codex本集逐段阅读"
+    }
+  ],
+  "notes": [
+    "保留原句，不照搬EP12镜头。",
+    "L156共57计数字，3.5字/秒约16.3秒；04需按完整句分配时长，不能超4字/秒或删句。",
+    "L237同场时间转黄昏必须登记transition。",
+    "L32/L110齐声身份已补回；L11画外、L176内心声需按原文登记。",
+    "生产文本仅将原P156的四个完整句换行并重复非可听的说话人标签；映射见PRODUCTION_SOURCE_MAP_V1。"
+  ],
+  "implied_dialogue": [
+    {
+      "line_no": 11,
+      "speaker": "女孩妈妈",
+      "spoken": "宝宝回家啦！",
+      "delivery": "O.S.画外呼喊",
+      "offscreen": true,
+      "reason": "对照原文O.S./OS，补画外属性；原句不变，排序回原位置。",
+      "source_paragraph": 11
+    },
+    {
+      "line_no": 179,
+      "speaker": "炎狮",
+      "spoken": "阿呜早就在脑子里计划好了每一步行动，他比我更懂怎么发挥大家的能力……",
+      "delivery": "OS内心声",
+      "offscreen": true,
+      "reason": "对照原文O.S./OS，补画外属性；原句不变，排序回原位置。",
+      "source_paragraph": 176
+    }
+  ]
+}
