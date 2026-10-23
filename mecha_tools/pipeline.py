@@ -353,6 +353,50 @@ def _segments(run_id):
     return s['segments'] if s else []
 
 
+def _actor_endpoint_errors(i, chars, s):
+    errors = []
+    # One logical actor must have a state at each endpoint, including
+    # when offscreen. Explicit transformations may change its state ID
+    # (or name); they must not force two forms to exist simultaneously.
+    actor_parent = {}
+    def actor(state_id):
+        name = state_id.split('::', 1)[0]
+        while name in actor_parent:
+            name = actor_parent[name]
+        return name
+    for transition in s['transitions']:
+        before, after = actor(transition['from']), actor(transition['to'])
+        if before != after:
+            actor_parent[after] = before
+    for side in ('start_state', 'end_state'):
+        keys = set(s[side])
+        present = {actor(k) for k in keys}
+        missing = sorted({actor(k) for k in chars} - present)
+        if missing:
+            errors.append(f'片段{i} {side} 缺少出场角色状态 {missing}；画外/遮挡也须记录去向，变形按transitions记录实际形态')
+    # Coverage alone cannot prove a declared form change. For the
+    # unambiguous one-form-at-each-end case, require a directed path;
+    # an inverse declaration must not authorize the forward change.
+    edges = {}
+    for transition in s['transitions']:
+        edges.setdefault(transition['from'], set()).add(transition['to'])
+    for identity in {actor(k) for k in chars}:
+        starts = [k for k in s['start_state'] if actor(k) == identity]
+        ends = [k for k in s['end_state'] if actor(k) == identity]
+        if len(starts) != 1 or len(ends) != 1 or starts == ends:
+            continue
+        reachable, pending = set(), [starts[0]]
+        while pending:
+            current = pending.pop()
+            if current in reachable:
+                continue
+            reachable.add(current)
+            pending.extend(edges.get(current, set()) - reachable)
+        if ends[0] not in reachable:
+            errors.append(f'片段{i} 首末形态 {starts[0]}→{ends[0]} 缺少有向transitions路径；反向声明不能代替实际变化')
+    return errors
+
+
 def validate_semantic(run_id: str, stage: str, doc: dict) -> tuple[list[str], list[str]]:
     E, W = [], []
     c = cfg_of(run_id); profile = project_from_run(c); b = baseline(c.get('episode', 'EP02'), profile); sb = scoped_baseline(run_id)
@@ -466,6 +510,8 @@ def validate_semantic(run_id: str, stage: str, doc: dict) -> tuple[list[str], li
                 keys = set(s[side])
                 if keys - chars - {k for t in s['transitions'] for k in (t['from'], t['to'])}:
                     E.append(f'片段{i} {side} 含未出场状态 {sorted(keys - chars)}')
+            if (c.get('director_policy') or {}).get('continuity_contract', {}).get('require_actor_endpoints'):
+                E.extend(_actor_endpoint_errors(i, chars, s))
             if not chars & (set(s['start_state']) | set(s['end_state'])):
                 E.append(f'片段{i} 没有任何出场状态的首/末帧描述')
             for mt in s.get('mid_transitions') or []:

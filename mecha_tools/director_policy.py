@@ -30,6 +30,15 @@ def apply_spec(spec, stage, policy):
         spec['schema']['required'].append('runtime_budget')
     else:
         spec['task'] += '\n' + instruction
+    if stage == '06_continuity':
+        row = spec['schema']['properties']['segments']['items']['properties']
+        if policy.get('continuity_contract', {}).get('require_actor_endpoints'):
+            for side in ('start_state', 'end_state'):
+                row[side]['additionalProperties']['properties'] = {
+                    key: {'type': 'string', 'minLength': 1, 'pattern': r'\S'}
+                    for key in ('position', 'facing', 'holding', 'condition')}
+        if policy.get('color_review', {}).get('require_cut_evidence'):
+            row['lighting'] = {'type': 'string', 'minLength': 1, 'pattern': r'\S'}
     if stage == '08_director_qc':
         text = {'type': 'string', 'minLength': 20}
         spec['schema']['properties']['cut_reviews'] = {
@@ -49,6 +58,10 @@ def apply_spec(spec, stage, policy):
                      }},
         }
         spec['schema']['required'].append('cut_reviews')
+        if policy.get('color_review', {}).get('require_cut_evidence'):
+            row = spec['schema']['properties']['cut_reviews']['items']
+            row['required'].append('color_evidence')
+            row['properties']['color_evidence'] = {'type': 'string', 'minLength': 20, 'pattern': r'\S'}
     return spec
 
 
@@ -88,6 +101,10 @@ def validate(policy, stage, doc, segments=(), texts=None, full_episode=True):
                 errors.append(f'[逐镜复核] {key}证据不是当前提示词快照，须重新复核')
             if row['verdict'] != 'PASS':
                 errors.append(f'[逐镜复核] {key}比例/站位/运镜或连续性尚待修订')
+            if policy.get('color_review', {}).get('require_cut_evidence'):
+                evidence = row.get('color_evidence')
+                if not isinstance(evidence, str) or len(evidence.strip()) < 20:
+                    errors.append(f'[色调复核] {key}缺少具体色调承接依据；须对照06灯光、参考及相邻镜，不能以空白代替')
         if set(got) != expected or len(got) != len(set(got)):
             errors.append('[逐镜复核] 必须覆盖所有片段的每个CUT且各一次，不能只审核硬QC标记项')
     return errors

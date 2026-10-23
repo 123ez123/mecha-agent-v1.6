@@ -118,6 +118,27 @@ def test_continuity_mismatch_rejected(runs):
     assert not r['ok'] and any('末帧≠下一段首帧' in e for e in r['errors'])
 
 
+def test_opted_in_continuity_import_rejects_omitted_person_and_null_state(runs):
+    build_to('complete_states', runs, '05_asset_states')
+    cfg = P.cfg_of('complete_states')
+    cfg['director_policy'] = {'continuity_contract': {'require_actor_endpoints': True}}
+    P.wj(P.run_dir('complete_states') / 'run.json', cfg)
+    b = copy.deepcopy(body('06_continuity'))
+    # Remove a planned person everywhere, so an adjacent equality check cannot
+    # accidentally catch the omission on behalf of the new completeness gate.
+    for segment in b['segments']:
+        for side in ('start_state', 'end_state'):
+            segment[side].pop('妈妈::日常形态', None)
+    f, _ = write('complete_states', '06_continuity', b, runs)
+    result = P.import_stage('complete_states', '06', str(f), G)
+    assert not result['ok'] and any('妈妈' in e and '缺少' in e for e in result['errors'])
+    b = copy.deepcopy(body('06_continuity'))
+    b['segments'][0]['start_state']['阿呜::普通儿童形态']['position'] = None
+    f, _ = write('complete_states', '06_continuity', b, runs)
+    result = P.import_stage('complete_states', '06', str(f), G)
+    assert not result['ok'] and any('schema:' in e and 'position' in e for e in result['errors'])
+
+
 def _qc_doc(total=92, verdict='PASS', indep=True, spatial=True):
     dims = ['独立完整性', '剧情原意', '摄影机', '表演情绪', '人物机甲比例一致性', '动作物理', '对白时间匹配', '连续性', 'Skill结构遵守', 'Seedance可执行性']
     sc = {d: total / 10 for d in dims}

@@ -41,7 +41,8 @@ def cut_row(sid, cut, text):
             'scale_evidence': '20m与0.2m约100:1；远景中迷你者只作轮廓，细节另镜呈现。',
             'layout_evidence': '镜头前后都以海岸入口为北，伙伴在机甲南侧脚后低处。',
             'camera_evidence': '0.4秒急摇从男孩落到伙伴，0.3秒落稳读清反应再切镜。',
-            'continuity_evidence': '前镜盾面完整，后镜承接相同位置，伙伴不凭空换侧。'}
+            'continuity_evidence': '前镜盾面完整，后镜承接相同位置，伙伴不凭空换侧。',
+            'color_evidence': '依据06本段lighting的窗外暖光，当前灯光段保持相同物理光源；反打只改变画面投影，未另加冷色滤镜。'}
 
 
 def test_every_cut_requires_fresh_evidence_even_when_not_flagged_by_hard_qc():
@@ -87,6 +88,9 @@ def test_new_run_freezes_policy_and_exports_actual_model_instructions(tmp_path, 
     (seed / 'CHARACTER_STATES.json').write_text('{"states":{}}')
     skill = tmp_path / 'SKILL.md'
     skill.write_text('test skill')
+    reference = tmp_path / 'references' / 'DIRECTOR_V1_7.md'
+    reference.parent.mkdir()
+    reference.write_text('frozen blocking and color instructions', encoding='utf-8')
     world = tmp_path / 'world.txt'
     world.write_text('test world')
     script = tmp_path / 'script.txt'
@@ -105,9 +109,14 @@ def test_new_run_freezes_policy_and_exports_actual_model_instructions(tmp_path, 
         'lines': [], 'dialogue': [], 'events': [], 'script_sha256': 'test'})
     cfg = P.init_run('new')
     assert cfg['director_policy']['runtime']['target_seconds'] == 600
+    assert cfg['director_policy']['continuity_contract']['require_actor_endpoints'] is True
+    assert cfg['director_policy']['color_review']['require_cut_evidence'] is True
+    assert cfg['director_policy_reference'] == 'frozen blocking and color instructions'
     changed = copy.deepcopy(POLICY)
     changed['runtime']['target_seconds'] = 999
+    changed['color_review']['require_cut_evidence'] = False
     default.write_text(json.dumps(changed), encoding='utf-8')
+    reference.write_text('changed later', encoding='utf-8')
     for stage in ('01_script_analysis', '02_emotion_relations'):
         P.wj(P.run_dir('new') / 'imported' / f'{stage}.json', {})
     P.export_packet('new', '03_duration_estimate')
@@ -115,3 +124,48 @@ def test_new_run_freezes_policy_and_exports_actual_model_instructions(tmp_path, 
     assert packet['materials']['director_policy']['runtime']['target_seconds'] == 600
     assert 'runtime_budget' in packet['output_schema']['required']
     assert '600' in packet['task'] and '630' in packet['task']
+    for stage, doc in [('04_segmentation', {'segments': []}), ('05_asset_states', {}),
+                       ('06_continuity', {'segments': []}), ('07_prompts', {'prompts': []})]:
+        P.wj(P.run_dir('new') / 'imported' / f'{stage}.json', doc)
+    P.export_packet('new', '08_director_qc')
+    packet = P.rj(P.run_dir('new') / 'packets/08_director_qc.packet.json')
+    assert 'color_evidence' in packet['output_schema']['properties']['cut_reviews']['items']['required']
+    assert packet['materials']['director_policy_reference'] == 'frozen blocking and color instructions'
+
+
+def test_color_evidence_is_required_only_for_opted_in_new_policy():
+    text = 'CUT 1：MS。'
+    row = cut_row(1, 1, text)
+    del row['color_evidence']
+    new_spec = D.apply_spec(P.stage_spec('08_director_qc', None), '08_director_qc', POLICY)
+    schema = new_spec['schema']['properties']['cut_reviews']
+    assert list(jsonschema.Draft202012Validator(schema).iter_errors([row]))
+    assert any('色调' in error for error in D.validate(POLICY, '08_director_qc',
+                                                      {'cut_reviews': [row]}, texts={1: text}))
+    old_policy = copy.deepcopy(POLICY)
+    old_policy.pop('color_review', None)
+    old_spec = D.apply_spec(P.stage_spec('08_director_qc', None), '08_director_qc', old_policy)
+    jsonschema.validate([row], old_spec['schema']['properties']['cut_reviews'])
+    assert not D.validate(old_policy, '08_director_qc', {'cut_reviews': [row]}, texts={1: text})
+
+
+def test_color_review_is_not_a_stale_snapshot_bypass():
+    text = 'CUT 1：MS。'
+    row = cut_row(1, 1, text)
+    assert not D.validate(POLICY, '08_director_qc', {'cut_reviews': [row]}, texts={1: text})
+    row['color_evidence'] = ' ' * 30
+    assert any('色调' in e for e in D.validate(POLICY, '08_director_qc', {'cut_reviews': [row]}, texts={1: text}))
+    row = cut_row(1, 1, text)
+    assert any('快照' in e for e in D.validate(POLICY, '08_director_qc', {'cut_reviews': [row]}, texts={1: text + '冷暖改稿'}))
+
+
+def test_frozen_rule_blocks_match_their_canonical_documents():
+    root = Path(__file__).resolve().parents[1]
+    reference = (root / 'skill/references/DIRECTOR_V1_7.md').read_text(encoding='utf-8')
+    for key, end_marker in [('blocking_policy', '## 正反例与验证边界'),
+                            ('color_review', '## 已验证与保留')]:
+        rule = POLICY[key]
+        canonical = (root / rule['canonical_source']).read_text(encoding='utf-8')
+        block = canonical.split('## 执行条款', 1)[1].split(end_marker, 1)[0].strip()
+        assert block in reference
+        assert hashlib.sha256(block.encode('utf-8')).hexdigest() == rule['operative_text_sha256']
