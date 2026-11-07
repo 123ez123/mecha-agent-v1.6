@@ -8,6 +8,7 @@ from __future__ import annotations
 import copy
 import hashlib
 import re
+from . import free_combat
 
 
 def apply_spec(spec, stage, policy):
@@ -30,6 +31,8 @@ def apply_spec(spec, stage, policy):
         spec['schema']['required'].append('runtime_budget')
     else:
         spec['task'] += '\n' + instruction
+    if free_combat.enabled(policy) and stage in ('03_duration_estimate', '04_segmentation', '06_continuity', '07_prompts', '08_director_qc'):
+        spec['task'] += '\n' + policy['free_combat']['instruction']
     if stage == '06_continuity':
         row = spec['schema']['properties']['segments']['items']['properties']
         if policy.get('continuity_contract', {}).get('require_actor_endpoints'):
@@ -62,6 +65,9 @@ def apply_spec(spec, stage, policy):
             row = spec['schema']['properties']['cut_reviews']['items']
             row['required'].append('color_evidence')
             row['properties']['color_evidence'] = {'type': 'string', 'minLength': 20, 'pattern': r'\S'}
+        if free_combat.enabled(policy):
+            spec['schema']['properties']['cut_reviews']['minItems'] = 0
+            spec['schema']['properties']['combat_reviews'] = free_combat.review_schema()
     return spec
 
 
@@ -85,7 +91,13 @@ def validate(policy, stage, doc, segments=(), texts=None, full_episode=True):
     if stage == '08_director_qc':
         texts = texts or {}
         expected = set()
+        expected_combat = set()
         for sid, text in texts.items():
+            if free_combat.declared(text):
+                if free_combat.enabled(policy):
+                    expected_combat.add(int(sid))
+                    continue
+                errors.append(f'[自由打斗复核] 片段{sid}当前冻结策略未启用自由打斗')
             cuts = {int(x) for x in re.findall(r'(?m)^\s*CUT\s*(\d+)\s*[：:]', text)}
             if not cuts and '唯一连续镜头' in text:
                 cuts = {1}
@@ -107,4 +119,5 @@ def validate(policy, stage, doc, segments=(), texts=None, full_episode=True):
                     errors.append(f'[色调复核] {key}缺少具体色调承接依据；须对照06灯光、参考及相邻镜，不能以空白代替')
         if set(got) != expected or len(got) != len(set(got)):
             errors.append('[逐镜复核] 必须覆盖所有片段的每个CUT且各一次，不能只审核硬QC标记项')
+        errors.extend(free_combat.review_errors(doc.get('combat_reviews', []), expected_combat, texts))
     return errors

@@ -18,6 +18,7 @@ from pathlib import Path
 from typing import Any
 from .skill_spec import block_spec, MUSIC_LOCK
 from .script_parser import norm, cjk_len
+from . import free_combat
 
 ROOT = Path(__file__).resolve().parents[1]
 CTX_TERMS = json.loads((ROOT / 'config' / 'context_terms.json').read_text(encoding='utf-8'))
@@ -345,6 +346,13 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
     def skip(cat, why): checks[cat] = 'SKIPPED: ' + why
 
     heads, blocks, pre = parse_blocks(text)
+    free_declared = free_combat.declared(text)
+    free_mode = free_declared and ctx.get('allow_free_combat') is True
+    if free_declared and not free_mode:
+        fail('自由打斗模式', '当前冻结策略未启用自由打斗；不能借标记跳过逐镜检查')
+    if free_mode:
+        for problem in free_combat.brief_errors(blocks):
+            fail('自由打斗故事', problem)
     # 1 区块结构
     cat = '区块顺序'
     first = next((l.strip() for l in text.splitlines() if l.strip()), '')
@@ -373,12 +381,16 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
     # 2 生成规格
     cat = '生成规格'
     sp = blocks.get('生成规格', '')
-    m = SPEC_RE.search(sp)
+    m = free_combat.SPEC_RE.search(sp) if free_mode else SPEC_RE.search(sp)
     duration = shots = None
     if not m:
-        fail(cat, '生成规格须写成「片段 NN/MM；K 个镜头；总时长 X 秒；16:9。」')
+        expected_format = '片段 NN/MM；自由镜头；总时长 X 秒；16:9。' if free_mode else '片段 NN/MM；K 个镜头；总时长 X 秒；16:9。'
+        fail(cat, f'生成规格须写成「{expected_format}」')
     else:
-        si, st, shots, duration, ratio = int(m.group(1)), int(m.group(2)), int(m.group(3)), float(m.group(4)), m.group(5).replace(' ', '')
+        if free_mode:
+            si, st, duration, ratio = int(m.group(1)), int(m.group(2)), float(m.group(3)), m.group(4).replace(' ', '')
+        else:
+            si, st, shots, duration, ratio = int(m.group(1)), int(m.group(2)), int(m.group(3)), float(m.group(4)), m.group(5).replace(' ', '')
         if ctx.get('segment_index') is not None and si != ctx['segment_index']:
             fail(cat, f'片段编号 {si} ≠ 计划 {ctx["segment_index"]}')
         if ctx.get('segment_total') is not None and st != ctx['segment_total']:
@@ -402,78 +414,89 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
     else:
         skip(cat, '生成规格无法解析时长')
 
-    # 3 镜头时间码
-    cat = '镜头时间码'
-    mode = blocks.get('镜头模式', '')
-    shot_list, cutmarks = [], {}
-    for line in mode.splitlines():
-        sm = SHOT_LINE.match(line)
-        if sm:
-            shot_list.append((float(sm.group(1)), float(sm.group(2)), sm.group(3)))
-            continue
-        cm = CUT_LINE.match(line)
-        if cm:
-            cutmarks[round(float(cm.group(1)), 2)] = cm.group(2).upper()
-    if not shot_list:
-        fail(cat, '镜头模式没有逐镜时间码行（格式：0.0s–4.0s — CUT 1：…）')
+    # Free combat retains story/identity/duration/audio checks, but has no
+    # authored CUT inventory or camera coordinates to pretend to validate.
+    if free_mode:
+        shot_list, cutmarks, n = [], {}, 0
+        for category in ('镜头时间码', '切镜方式', '摄影机要素'):
+            checks[category] = 'MANUAL_REVIEW: 自由打斗不预设镜头，须独立剧情与连续性审核'
+        for block_name in ('镜头模式', '光学与景别', '摄影机', '动作'):
+            body = blocks.get(block_name, '')
+            if re.search(r'(?<![A-Za-z])CUT\s*\d+|\d+(?:\.\d+)?\s*(?:s|秒)?\s*[–—~～至到-]\s*\d+(?:\.\d+)?\s*(?:s|秒)', body):
+                fail('自由打斗模式', '自由打斗区块不应混入逐镜编号或精确动作时间表：' + block_name)
     else:
-        t = 0.0
-        for i, (a, b, desc) in enumerate(shot_list, 1):
-            if abs(a - t) > 0.05:
-                fail(cat, f'镜头{i} 起点 {a:g}s，应为 {t:g}s（{"缺口" if a > t else "重叠"} {abs(a-t):g}s）')
-            if b <= a:
-                fail(cat, f'镜头{i} 结束 {b:g}s 不晚于开始 {a:g}s')
-            if len(shot_list) > 1 and not re.search(rf'CUT\s*{i}\b', desc):
-                fail(cat, f'镜头{i} 时间码行未标注 CUT {i}')
-            t = b
-        if duration is not None and abs(t - duration) > 0.05:
-            fail(cat, f'镜头时间码总和结束于 {t:g}s，≠ 片段总时长 {duration:g}s')
-        if shots is not None and len(shot_list) != shots:
-            fail(cat, f'生成规格声明 {shots} 个镜头，镜头模式列出 {len(shot_list)} 个')
-    ok(cat)
-
-    cat = '切镜方式'
-    if len(shot_list) > 1:
-        for i in range(len(shot_list) - 1):
-            bnd = round(shot_list[i][1], 2)
-            if bnd not in cutmarks:
-                fail(cat, f'CUT {i+1}→CUT {i+2} 的切点 {bnd:g}s 未写切法行（如「{bnd:g}s HARD CUT」；可用：{"/".join(spec["cut_methods"])}）')
-        for tm in cutmarks:
-            if not any(abs(tm - s[1]) < 0.05 for s in shot_list[:-1]):
-                fail(cat, f'切法行 {tm:g}s 不在任何镜头边界上')
-    elif shot_list:
-        if not re.search(r'唯一连续镜头|一个连续镜头|单一连续镜头|不切镜', mode):
-            fail(cat, '单镜头片段须写明「唯一连续镜头 / 不切镜」')
-    ok(cat)
-
-    # 4 摄影机十要素（逐镜）
-    cat = '摄影机要素'
-    n = max(1, len(shot_list))
-    lens_cuts = _split_cuts(blocks.get('光学与景别', ''), n)
-    cam_cuts = _split_cuts(blocks.get('摄影机', ''), n)
-    for k in range(1, n + 1):
-        if n > 1 and (k not in lens_cuts or k not in cam_cuts):
-            fail(cat, f'CUT {k} 在「光学与景别」或「摄影机」中缺少以「CUT {k}：」开头的独立段落')
-            continue
-        body = lens_cuts.get(k, '') + '\n' + cam_cuts.get(k, '')
-        missing_c = []
-        for c, rx in CAM_CATS.items():
-            if c == '起止构图':
-                if not (re.search(START_RE, body) and re.search(END_RE, body)) and not re.search(FIXED_COMPOSITION, body):
-                    missing_c.append(c)
-            elif c == '切镜方式':
+        # 3 镜头时间码
+        cat = '镜头时间码'
+        mode = blocks.get('镜头模式', '')
+        shot_list, cutmarks = [], {}
+        for line in mode.splitlines():
+            sm = SHOT_LINE.match(line)
+            if sm:
+                shot_list.append((float(sm.group(1)), float(sm.group(2)), sm.group(3)))
                 continue
-            elif not re.search(rx, body, re.I):
-                missing_c.append(c)
-        if re.search(r'推进|推近|后拉|拉远|横移|跟拍|跟随|环绕|升降|上升|下降|后退|TRACKING|ARC|ORBIT|CRANE|PUSH|PULL', body, re.I) and \
-           not re.search(rf'{NUM}\s*(?:m|米|cm|厘米|°|度)|沿[^，。]{{1,20}}(?:移动|推进|后退|横移|环绕|上升|下降)|从[^，。]{{1,20}}(?:到|至)', body):
-            missing_c.append('运动路径(移动镜头缺距离/路线)')
-        if missing_c:
-            fail(cat, f'CUT {k} 缺少摄影机要素：{missing_c}')
-        vag = sorted({mm.group(0) for v in VAGUE for mm in re.finditer(v, body)})
-        if vag:
-            fail(cat, f'CUT {k} 摄影描述含笼统表述 {vag}，须改为具体方位/高度/距离/构图')
-    ok(cat)
+            cm = CUT_LINE.match(line)
+            if cm:
+                cutmarks[round(float(cm.group(1)), 2)] = cm.group(2).upper()
+        if not shot_list:
+            fail(cat, '镜头模式没有逐镜时间码行（格式：0.0s–4.0s — CUT 1：…）')
+        else:
+            t = 0.0
+            for i, (a, b, desc) in enumerate(shot_list, 1):
+                if abs(a - t) > 0.05:
+                    fail(cat, f'镜头{i} 起点 {a:g}s，应为 {t:g}s（{"缺口" if a > t else "重叠"} {abs(a-t):g}s）')
+                if b <= a:
+                    fail(cat, f'镜头{i} 结束 {b:g}s 不晚于开始 {a:g}s')
+                if len(shot_list) > 1 and not re.search(rf'CUT\s*{i}\b', desc):
+                    fail(cat, f'镜头{i} 时间码行未标注 CUT {i}')
+                t = b
+            if duration is not None and abs(t - duration) > 0.05:
+                fail(cat, f'镜头时间码总和结束于 {t:g}s，≠ 片段总时长 {duration:g}s')
+            if shots is not None and len(shot_list) != shots:
+                fail(cat, f'生成规格声明 {shots} 个镜头，镜头模式列出 {len(shot_list)} 个')
+        ok(cat)
+
+        cat = '切镜方式'
+        if len(shot_list) > 1:
+            for i in range(len(shot_list) - 1):
+                bnd = round(shot_list[i][1], 2)
+                if bnd not in cutmarks:
+                    fail(cat, f'CUT {i+1}→CUT {i+2} 的切点 {bnd:g}s 未写切法行（如「{bnd:g}s HARD CUT」；可用：{"/".join(spec["cut_methods"])}）')
+            for tm in cutmarks:
+                if not any(abs(tm - s[1]) < 0.05 for s in shot_list[:-1]):
+                    fail(cat, f'切法行 {tm:g}s 不在任何镜头边界上')
+        elif shot_list:
+            if not re.search(r'唯一连续镜头|一个连续镜头|单一连续镜头|不切镜', mode):
+                fail(cat, '单镜头片段须写明「唯一连续镜头 / 不切镜」')
+        ok(cat)
+
+        # 4 摄影机十要素（逐镜）
+        cat = '摄影机要素'
+        n = max(1, len(shot_list))
+        lens_cuts = _split_cuts(blocks.get('光学与景别', ''), n)
+        cam_cuts = _split_cuts(blocks.get('摄影机', ''), n)
+        for k in range(1, n + 1):
+            if n > 1 and (k not in lens_cuts or k not in cam_cuts):
+                fail(cat, f'CUT {k} 在「光学与景别」或「摄影机」中缺少以「CUT {k}：」开头的独立段落')
+                continue
+            body = lens_cuts.get(k, '') + '\n' + cam_cuts.get(k, '')
+            missing_c = []
+            for c, rx in CAM_CATS.items():
+                if c == '起止构图':
+                    if not (re.search(START_RE, body) and re.search(END_RE, body)) and not re.search(FIXED_COMPOSITION, body):
+                        missing_c.append(c)
+                elif c == '切镜方式':
+                    continue
+                elif not re.search(rx, body, re.I):
+                    missing_c.append(c)
+            if re.search(r'推进|推近|后拉|拉远|横移|跟拍|跟随|环绕|升降|上升|下降|后退|TRACKING|ARC|ORBIT|CRANE|PUSH|PULL', body, re.I) and \
+               not re.search(rf'{NUM}\s*(?:m|米|cm|厘米|°|度)|沿[^，。]{{1,20}}(?:移动|推进|后退|横移|环绕|上升|下降)|从[^，。]{{1,20}}(?:到|至)', body):
+                missing_c.append('运动路径(移动镜头缺距离/路线)')
+            if missing_c:
+                fail(cat, f'CUT {k} 缺少摄影机要素：{missing_c}')
+            vag = sorted({mm.group(0) for v in VAGUE for mm in re.finditer(v, body)})
+            if vag:
+                fail(cat, f'CUT {k} 摄影描述含笼统表述 {vag}，须改为具体方位/高度/距离/构图')
+        ok(cat)
 
     # 4b 空间坐标与机位一致性 / 比例对照（SKILL_SUPPLEMENT v1.2 §H §I）
     from .spatial_qc import check_spatial, check_scale
@@ -483,7 +506,8 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
         if bnd in cutmarks:
             cut_methods[i + 2] = cutmarks[bnd]
     cat = '空间一致性'
-    sp = check_spatial(text, ctx, blocks, n_cuts=n, cut_methods=cut_methods)
+    spatial_ctx = {**ctx, 'free_combat': free_mode}
+    sp = check_spatial(text, spatial_ctx, blocks, n_cuts=n, cut_methods=cut_methods)
     for e in sp['errors']:
         fail(cat, e)
     W.extend(sp['warnings'])
@@ -526,7 +550,13 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
             fail(cat, f'台词须用「」并带时间与说话者，发现用其他引号书写的台词：{bm.group(1)[:12]}…（无法核对，视为不合格）')
         else:
             W.append(f'[对白时长] 声音区块中“{bm.group(1)[:10]}”按拟声/音效处理（非台词）；若是台词请改用「」')
-    names = sorted({*speaker_alias.keys(), *[s.get('character', '') for s in (ctx.get('states') or {}).get('states', {}).values()],
+    # Script labels may be longer than state character names (天狮子 vs 天狮).
+    # Recognize the exact baseline label first; coverage below still rejects a
+    # different alias/form, rather than normalizing it into a false pass.
+    baseline_names = {name.strip() for d in (ctx.get('dialogue_baseline') or [])
+                      for name in re.split(r'[+/、]', re.sub(r'（[^）]*）|\([^)]*\)', '', d.get('speaker', '')))
+                      if name.strip()}
+    names = sorted({*baseline_names, *speaker_alias.keys(), *[s.get('character', '') for s in (ctx.get('states') or {}).get('states', {}).values()],
                     *(('阿呜', '炎狮', '妈妈', '大彪', '小智', '洒水怪', '翼刃', '狮牙超人', '炎狮神将') if legacy_world else ())} - {''}, key=len, reverse=True)
     for qm in QUOTE_RE.finditer(sound):
         tw = _time_before(sound, qm.start())
@@ -546,7 +576,10 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
         if pm_:
             fail(cat, f'台词「{q["text"][:16]}…」引号内夹有剧本括注/嵌套引号「{pm_.group(0)[:16]}」——舞台动作须移到动作/表演区块或引号外（如“1.0–3.0秒，妈妈（拿起炎狮）：「…」”），台词引号内只放口播字句')
         if q['window'] is None:
-            fail(cat, f'台词「{q["text"][:16]}」前没有时间区间（格式：1.0–3.5秒，角色（语气）：「台词」）')
+            if free_mode:
+                need_total += q['chars'] / (3.0 if _slow_hit(q.get('delivery')) else 4.0)
+            else:
+                fail(cat, f'台词「{q["text"][:16]}」前没有时间区间（格式：1.0–3.5秒，角色（语气）：「台词」）')
             continue
         a, b = q['window']; L = b - a
         if duration is not None and (b > duration + 0.05 or a < 0):
@@ -563,8 +596,8 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
     if fast_lines:
         W.append(f'[对白时长] {len(fast_lines)} 句台词语速在 3–4 字/秒（合规上限内，偏快）：{"；".join(fast_lines[:6])}{"…" if len(fast_lines) > 6 else ""}，请试读复核')
     timed = [q for q in quotes if q['window'] and q['chars']]
-    if timed and duration is not None:
-        need_total += 0.3 * (len(timed) - 1)
+    if (timed or (free_mode and quotes)) and duration is not None:
+        need_total += 0.3 * (len(quotes if free_mode else timed) - 1)
         if need_total > duration + 1e-6:
             fail(cat, f'本段对白最少需 {need_total:.1f}s（4字/秒+换人停顿0.3s），超过片段 {duration:g}s')
         ts = sorted(timed, key=lambda q: q['window'][0])
@@ -719,7 +752,7 @@ def assess_prompt(text: str, ctx: dict | None = None) -> dict[str, Any]:
     ok(cat)
 
     return {'pass': not E, 'errors': list(dict.fromkeys(E)), 'warnings': list(dict.fromkeys(W)), 'checks': checks,
-            'parsed': {'headings': heads, 'duration': duration, 'shots': shots,
+            'parsed': {'headings': heads, 'duration': duration, 'shots': shots, 'free_combat': free_mode,
                        'shot_timecodes': [(a, b) for a, b, _ in shot_list], 'cut_marks': cutmarks,
                        'quotes': [{k: v for k, v in q.items() if k != 'norm'} for q in quotes], 'dialogue_coverage': coverage,
                        'spatial': {'declared': sp['declared'], 'manual_review': sp['manual_review'] or checks.get('比例对照', '').startswith('MANUAL'),

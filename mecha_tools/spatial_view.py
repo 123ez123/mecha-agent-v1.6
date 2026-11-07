@@ -86,6 +86,9 @@ def tilt_from(ct: str):
         t1 = t0 + sgn * float(mm.group(2))
     elif re.search(r'(?:逐步|逐渐|慢慢|缓缓|并)(?:上仰|下俯|抬起镜头|压低镜头|仰起)|(?:上仰|下俯)(?:跟随|跟拍)', ct):
         t1 = None
+    explicit_end = re.search(r'终点俯仰\s*[：:]\s*([^。\n]+)', ct)
+    if explicit_end:
+        t1 = tilt_from(explicit_end.group(1))[0]
     return t0, t1, cands[0][2]
 
 
@@ -526,11 +529,28 @@ class ViewChecker:
                 end_known = False
         aspect = self.aspect
         V0 = View(cam, camz if camz is not None else 1.2, lens, hf0, t0 if t0 is not None else 0.0, aspect) if hf0 else None
-        V1 = View(end_cam, camz if camz is not None else 1.2, end_lens, hf1, t1 if t1 is not None else (t0 or 0.0), aspect) if hf1 and end_known else None
+        end_z = camz
+        if ecm:
+            ezm = re.search(rf'高\s*约?\s*{NUM}\s*(m|cm)', ecm.group(1))
+            if ezm:
+                end_z = float(ezm.group(1)) / (100 if ezm.group(2) == 'cm' else 1)
+        V1 = View(end_cam, end_z if end_z is not None else 1.2, end_lens, hf1, t1 if t1 is not None else (t0 or 0.0), aspect) if hf1 and end_known else None
         if V1 is not None and t1 is None:
             V1.v = None     # 终点俯仰未知：只核水平，不核上下视野
+        entry = re.search(r'本镜人物(?:坐标)?\s*[：:]\s*([^。\n]+)', ct)
+        if entry:
+            for who, attrs in self._entry_attrs(entry.group(1)).items():
+                self.attrs.setdefault(who, {}).update(attrs)
         ents0 = {w: self.ent(w, p, cur_face.get(w)) for w, p in cur_pos.items()}
+        start_attrs = self.attrs
+        end_attrs = {who: dict(attrs) for who, attrs in start_attrs.items()}
+        entry_end = re.search(r'终点人物(?:坐标)?\s*[：:]\s*([^。\n]+)', ct)
+        if entry_end:
+            for who, attrs in self._entry_attrs(entry_end.group(1)).items():
+                end_attrs.setdefault(who, {}).update(attrs)
+        self.attrs = end_attrs
         ents1 = {w: self.ent(w, p, end_face.get(w)) for w, p in end_pos.items()}
+        self.attrs = start_attrs
         for nm, pe in self.props.items():
             ents0[nm] = pe; ents1[nm] = pe
         # v1.5 §L1：机位入体先判；入体的对象，本镜其余几何报错没有意义（机位在其身体里），只报入体
@@ -907,6 +927,7 @@ class ViewChecker:
             L.check_occlusion(self, k, ct, src, V0, ents0, cur_pos, camz, err, flagged)
         L.check_outclaim_v15(self, k, ct, src, V0, ents0, cur_pos, camz if t0 is not None else None, err, flagged)
         L.check_axis_sentence(self, k, ct, V0, cur_pos, err, cockpit)
+        self.attrs = end_attrs
         return self._remember(k, V0, cur_pos, cur_face, ct, method)
 
     def frame_claims_raw(self, src):

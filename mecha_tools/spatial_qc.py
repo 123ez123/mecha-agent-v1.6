@@ -482,7 +482,8 @@ def check_spatial(text: str, ctx: dict | None = None, blocks: dict | None = None
     names = Names(name_map(states, ctx.get('legacy_world', True)))
     if blocks is None:
         _, blocks, _ = split_blocks(text)
-    strict = bool(ctx.get('spatial_strict'))
+    free_mode = ctx.get('free_combat') is True
+    strict = bool(ctx.get('spatial_strict')) and not free_mode
     # v1.3 声明要求（FOV/俯仰、场地边界、场景物…）：v1.3 严格 run 缺失=错误；v1.2 旧 run=需人工核对
     level13 = strict and str(ctx.get('spatial_rules') or 'v1.3') not in ('v1.2', 'legacy')
     E, W, manual = [], [], []
@@ -495,6 +496,11 @@ def check_spatial(text: str, ctx: dict | None = None, blocks: dict | None = None
     cam_block = blocks.get('摄影机', '')
     lens_block = blocks.get('光学与景别', '')
     n = n_cuts or max(1, len(re.findall(r'^\s*\d+(?:\.\d+)?\s*s\s*[–—\-~～至到]\s*\d+(?:\.\d+)?\s*s', blocks.get('镜头模式', ''), re.M)))
+    if free_mode:
+        # No pre-authored camera shots exist in this mode. Keep initial-space
+        # parsing and manual continuity review; do not invent a synthetic CUT.
+        n = 0
+        manual.append('自由打斗未预设镜头；须独立核对角色比例、起止空间与连续性，生成后审实际镜头')
     lc, cc = split_cuts(lens_block) if n > 1 else {1: lens_block}, split_cuts(cam_block) if n > 1 else {1: cam_block}
     cuts = {k: strip_quotes(lc.get(k, '') + '\n' + cc.get(k, '')) for k in range(1, n + 1)}
     first = strip_quotes(blocks.get('首帧／场面调度', ''))
@@ -551,6 +557,18 @@ def check_spatial(text: str, ctx: dict | None = None, blocks: dict | None = None
     # v1.5 §L5：对话双方（本段都有台词）的正反打，越轴不能靠“有意越轴”一句豁免；只能经中性镜头（机位在两人连线上）或人物走位重置
     spk = {names.map[m.group(1)] for m in re.finditer(rf'({names.alt})(?:[（(][^）)\n]{{0,40}}[）)])?\s*[：:]\s*「', text)} if names.alt else set()
     dlg_prev = {}
+    # Independent sets use separate coordinate origins. Membership comes from
+    # the imported continuity record, not an author's arbitrary per-cut subset.
+    spaces, actor_spaces = {}, {}
+    for endpoint in ('start_state', 'end_state'):
+        for sid, state in (ctx.get('continuity', {}).get(endpoint) or {}).items():
+            location = re.split(r'[：:]', state.get('position', ''), maxsplit=1)[0].strip()
+            character = states.get('states', {}).get(sid, {}).get('character')
+            if location and character:
+                spaces.setdefault(location, set()).add(character)
+                actor_spaces.setdefault(character, set()).add(location)
+    space_history = {}
+    active_space = None
     from .spatial_v15 import check_repeat_exit
     check_repeat_exit(text, names, err)
     vc = None
@@ -565,6 +583,34 @@ def check_spatial(text: str, ctx: dict | None = None, blocks: dict | None = None
     for k in range(1, n + 1):
         ct = cuts[k]
         ov = re.search(r'本镜人物(?:坐标)?\s*[：:]\s*([^。\n]+)', ct)
+        sm = re.search(r'本镜独立空间\s*[：:]\s*([^。\n]+)', ct)
+        if sm:
+            scope = sm.group(1).strip()
+            members = spaces.get(scope)
+            if not members:
+                err('空间成员', k, f'独立空间「{scope}」未在06连续性首末状态中登记，不能用于隔离坐标')
+            else:
+                local_pos, local_face, local_issues = {}, {}, []
+                if ov:
+                    parse_entries(ov.group(1), names, local_pos, local_face, local_issues, f'CUT {k}·空间成员')
+                absent_match = re.search(r'本镜空间未入或已离场\s*[：:]\s*([^。\n]+)', ct)
+                absent = {n for _, _, n in names.find(absent_match.group(1))} if absent_match else set()
+                illegal_absent = {n for n in absent if n not in members or len(actor_spaces.get(n, ())) < 2}
+                if illegal_absent:
+                    err('空间成员', k, f'{sorted(illegal_absent)}没有06跨空间转移记录，不能用离场声明免除本空间追踪')
+                from .spatial_temporal import temporal_absences
+                nonphysical, temporal_declared = temporal_absences(ct, '本镜', ctx, names, set(local_pos), err, k, manual)
+                missing, extra = members - local_pos.keys() - (absent - illegal_absent) - nonphysical, local_pos.keys() - members
+                if missing or extra or local_issues:
+                    err('空间成员', k, f'「{scope}」须声明完整成员坐标（含画外角色）；缺少{sorted(missing)}，额外{sorted(extra)}，解析问题{local_issues}')
+                else:
+                    if active_space != scope:
+                        space_history[active_space] = (prev_geo, dlg_prev)
+                        prev_geo, dlg_prev = space_history.get(scope, (None, {}))
+                        active_space = scope
+                    cur_pos, cur_face = local_pos, local_face
+        elif active_space is not None:
+            err('空间成员', k, '启用独立空间后，每个CUT均须声明本镜独立空间及完整成员')
         if ov:   # 本镜人物覆盖：先于所有规则生效，供 R1–R7 与严格几何共用
             parse_entries(ov.group(1), names, cur_pos, cur_face, manual, f'CUT {k}·本镜人物')
         ct_claims_src = ct + ('\n' + first if k == 1 else '')
@@ -665,14 +711,33 @@ def check_spatial(text: str, ctx: dict | None = None, blocks: dict | None = None
                     err('罗盘注记', k, f'镜头朝{dname(lens_k)}时画面{m.group(1)}是{dname(expb)}，文中却写「{m.group(0)}」')
         # 终点人物：镜内移动后的落点（结束构图的左右按它核对，并带入下一 CUT）
         end_pos, end_face = dict(cur_pos), dict(cur_face)
+        temporal_end = False
         em = re.search(r'终点人物(?:坐标)?\s*[：:]\s*([^。\n]+)', ct)
         if em:
-            parse_entries(em.group(1), names, end_pos, end_face, manual, f'CUT {k}·终点人物')
+            from .spatial_temporal import temporal_absences
+            explicit_end_pos, explicit_end_face, end_issues = {}, {}, []
+            parse_entries(em.group(1), names, explicit_end_pos, explicit_end_face, end_issues, f'CUT {k}·终点人物')
+            nonphysical_end, temporal_end = temporal_absences(ct, '终点', ctx, names, set(explicit_end_pos), err, k, manual)
+            if temporal_end and sm and spaces.get(sm.group(1).strip()):
+                members_end = spaces[sm.group(1).strip()]
+                absent_end_match = re.search(r'终点空间未入或已离场\s*[：:]\s*([^。\n]+)', ct)
+                absent_end = {n for _,_,n in names.find(absent_end_match.group(1))} if absent_end_match else set()
+                bad_end_absent = {n for n in absent_end if n not in members_end or len(actor_spaces.get(n, ())) < 2}
+                missing_end = members_end - explicit_end_pos.keys() - nonphysical_end - (absent_end - bad_end_absent)
+                if missing_end or explicit_end_pos.keys()-members_end or bad_end_absent or end_issues:
+                    err('空间成员',k,f'终点须追踪全部实际成员；缺少{sorted(missing_end)}，额外{sorted(explicit_end_pos.keys()-members_end)}，无跨空间依据的离场{sorted(bad_end_absent)}，解析问题{end_issues}')
+                end_pos,end_face=explicit_end_pos,explicit_end_face
+            else:
+                end_pos.update(explicit_end_pos);end_face.update(explicit_end_face);manual.extend(end_issues)
         walkers = {cn for al, cn in names.map.items() if re.search(rf'{re.escape(al)}[^，。；]{{0,8}}(?:走|跑|冲|跳|飞|爬|退|挪|移动|扑)', ct)}
         if cam is not None and lens is not None:
             rv, fv = unit(lens + 90), unit(lens)
             for c in claims:
-                if c['who'] not in cur_pos:
+                claim_pos = end_pos if c['end'] else cur_pos
+                claim_face = end_face if c['end'] else cur_face
+                if c['who'] not in claim_pos:
+                    if c['end'] and temporal_end:
+                        err('变形时相', k, f'{c["who"]} 不在终点实际实体表，却声明终态画面位置或朝向：「{c["text"][:40]}」')
                     continue
                 if c['kind'] == 'pos':
                     if c['end'] and c['who'] in walkers and not em:
@@ -690,8 +755,8 @@ def check_spatial(text: str, ctx: dict | None = None, blocks: dict | None = None
                         msg = f'按坐标 {c["who"]} 位于镜头轴线{side}侧 {abs(ang):.0f}°（机位{_fmt(cam)}→镜头朝{dname(lens)}），应在画面{side}；文中写「{c["text"][:40]}」'
                         (W.append('[空间一致性] ' + msg + '（镜内有运动，需人工核对）') if moving and c['end'] else err('几何左右', k, msg))
                         flagged.add((c['who'], c['text'][:40]))
-                elif c['kind'] == 'face' and c['who'] in cur_face:
-                    fb_ = (end_face if c['end'] else cur_face)[c['who']]
+                elif c['kind'] == 'face' and c['who'] in claim_face:
+                    fb_ = claim_face[c['who']]
                     lt = dot(unit(fb_), rv)
                     pw = (end_pos if c['end'] else cur_pos)[c['who']]
                     tc = sub(cam, pw)
@@ -789,6 +854,25 @@ def check_spatial(text: str, ctx: dict | None = None, blocks: dict | None = None
             if vc is not None:
                 vc.check_cut(k, ct, ct_claims_src, cam, lens, cm.group(1) if cm else '', cur_pos, cur_face, end_pos, end_face, bool(em), moving,
                              (cut_methods or {}).get(k), flagged)
+        # A visible in-shot move establishes the outgoing axis. Comparing the
+        # next cut against this shot's *start* falsely reports a cut across it.
+        end_cm = re.search(r'终点机位\s*[：:]\s*([^。\n]+)', ct)
+        if cam is not None and lens is not None and (em or end_cm):
+            axis_cam = cam
+            if end_cm:
+                parsed_end, _ = parse_camera(end_cm.group(1), names, end_pos, manual, f'CUT {k}·终点机位')
+                if parsed_end is not None:
+                    axis_cam = parsed_end
+            outgoing = {}
+            for ix, x in enumerate(geo_chars):
+                for y in geo_chars[ix + 1:]:
+                    if x not in end_pos or y not in end_pos:
+                        continue
+                    ab = sub(end_pos[y], end_pos[x]); ac = sub(axis_cam, end_pos[x])
+                    cr = ab[0] * ac[1] - ab[1] * ac[0]
+                    if norm2(ab) >= .09 and abs(cr) > 1e-3:
+                        outgoing[(x, y)] = 1 if cr > 0 else -1
+            prev_geo = outgoing
         cur_pos, cur_face = end_pos, end_face
         # 反打须说明轴线同侧/越轴
         method = (cut_methods or {}).get(k)

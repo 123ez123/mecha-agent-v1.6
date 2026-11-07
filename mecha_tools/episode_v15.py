@@ -9,6 +9,7 @@ from __future__ import annotations
 import re
 
 from .spatial_qc import split_blocks, split_cuts, strip_quotes, name_map, NUM
+from .free_combat import declared as free_combat_declared
 
 STATIC_BLOCKS = ('当前参考素材', '场地布局', '首帧／场面调度')
 HOLD_V = r'攥着|握着|抓着|抱着|拿着|捧着|举着|攥住|握住|抓住|拎着|提着|死死攥着|紧紧攥着'
@@ -167,7 +168,8 @@ def check_episode(seg_ids, segs, cont, texts, states):
                 prev[nm] = (i, v)
     # ---- L8 段内镜头过密（警告）；L9 机位单调、有意越轴滥用（全集警告）
     fixed = total = still = axis_seg = 0
-    for i in seg_ids:
+    planned_ids = [i for i in seg_ids if not free_combat_declared(texts[i])]
+    for i in planned_ids:
         cam = blocks[i].get('摄影机', '')
         cuts = split_cuts(cam) if cam else {}
         n = len(cuts) if cuts else 1
@@ -187,7 +189,7 @@ def check_episode(seg_ids, segs, cont, texts, states):
             still += 1
         if re.search(r'有意越轴', texts[i]):
             axis_seg += 1
-    N = len(seg_ids) or 1
+    N = len(planned_ids) or 1
     if total and fixed / total > MONO_FIXED and still / N > MONO_SEG:
         ep_warn.append(f'[机位单调] 全集 {total} 个镜头中固定机位 {fixed} 个（{fixed / total:.0%}，阈值 {MONO_FIXED:.0%}），{still}/{N} 段（{still / N:.0%}，阈值 {MONO_SEG:.0%}）'
                        '没有任何运镜——镜头语言单调；动作/情绪高点请逐镜设计推、移、跟、升降或手持')

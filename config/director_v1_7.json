@@ -53,5 +53,11 @@
       "关键帧必然优于文字",
       "内部几何数据已自动从发送文本剥离"
     ]
+  },
+  "free_combat": {
+    "enabled": true,
+    "version": "2026-11-07",
+    "source": "用户最新裁决及用户验证的机甲打斗Skill v0.24",
+    "instruction": "2026-11-07用户自由打斗裁决优先于以上通用逐CUT条款，仅作用于明确自由打斗段：默认实时高速、帅气的开放攻防，保留角色资产、故事阵营、强弱、目标、关键剧情结果；不固定招式/镜头数/切点/时间戳/FOV/机位坐标。07生成规格写“片段NN/MM；自由镜头；总时长X秒；16:9。”并另行写“编排模式：自由高速打斗”；动作区以阵营：、强弱：、目标：、剧情结果：简要保留故事，具体打法和摄影交给模型；对白按原句及自然语速，可无时间戳。04仍预算片段总时长，06只锁角色起止状态和跨段必要连续性，不把未知CUT补成硬分镜。08：非自由段保留cut_reviews；自由段改为combat_reviews，每段一次，含segment_id、prompt_sha256、verdict以及story_evidence/faction_power_evidence/asset_evidence/outcome_evidence/continuity_evidence/speed_evidence/color_evidence，各写具体依据；自由段不伪造cut_id，不因缺镜头时间码退回。独立性、当前快照、分数门槛、原句、关键事件、身份比例和无BGM要求不变，真实速度与实际镜头待原速视频审阅。"
   }
 }

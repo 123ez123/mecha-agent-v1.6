@@ -19,6 +19,7 @@ from .stages import STAGES, resolve, COMMON_SYS, QC_DIMENSIONS, QC_SEG_MIN, QC_A
 from .skill_spec import SKILL, MUSIC_LOCK
 from . import hard_qc
 from . import director_policy
+from . import free_combat
 from .project_profile import load as load_project, from_run as project_from_run
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -703,6 +704,8 @@ def evaluate_run(run_id: str, prompt_dir: str | None = None) -> dict:
                'dialogue_baseline': b['dialogue'], 'bound_assets': c['bound_assets'], 'aspect_ratio': c['aspect_ratio'],
                'spatial_strict': bool(c.get('spatial_strict', False)), 'spatial_rules': c.get('spatial_rules', 'legacy'),
                'legacy_world': profile is None,
+               'allow_free_combat': free_combat.enabled(c.get('director_policy')),
+               'continuity': cont.get(s['id']) or {},
                'transitions': (cont.get(s['id']) or {}).get('transitions') or []}
         txt = (d / prompt_dir / f'S{s["id"]:03d}.txt').read_text(encoding='utf-8-sig') if prompt_dir else prompt_text_of(run_id, p)
         texts[s['id']] = txt
